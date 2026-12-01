@@ -1,4 +1,4 @@
-import { GoogleGenAI, Type, type Schema } from '@google/genai';
+import { GoogleGenAI, ThinkingLevel, Type, type Schema } from '@google/genai';
 import {
   GeminiBriefOutputSchema,
   NewsCategorySchema,
@@ -7,7 +7,7 @@ import {
 import type { VerifiedCandidate } from './rss-fetcher.ts';
 import { getTaipeiEditionInfo } from './time-tw.ts';
 
-export const GEMINI_MODEL = 'gemini-2.5-flash';
+export const GEMINI_MODEL = process.env.GEMINI_MODEL?.trim() || 'gemini-3.8-flash';
 
 const CATEGORY_ENUM = [...NewsCategorySchema.options];
 
@@ -116,7 +116,9 @@ ${formatCandidatesForPrompt(glCandidates)}
     contents: userPrompt,
     config: {
       systemInstruction,
-      temperature: 0.2,
+      thinkingConfig: {
+        thinkingLevel: ThinkingLevel.LOW,
+      },
       responseMimeType: 'application/json',
       responseSchema: BRIEF_RESPONSE_SCHEMA,
     },

@@ -9,7 +9,7 @@
 - **防 AI 幻覺的真實性架構**
   1. 僅從 [config/sources.json](config/sources.json) 定義的白名單媒體 RSS 抓取候選文章（中央社、公視新聞、經濟日報、科技新報、BBC News、The Guardian、NPR、NHK）。
   2. 程式端先清理追蹤參數（`utm_*`、`fbclid`、`from` 等）、驗證網域白名單與 **HTTP 200 直連可用性**，並指派唯一 `refId`。
-  3. 透過 `@google/genai`（`gemini-2.5-flash` Structured Output）進行跨媒體事件聚類、繁體中文條列摘要與「背景脈絡」撰寫；**Schema 嚴格不含 URL 欄位，AI 僅能回傳 `sourceRefIds`**。
+  3. 透過 `@google/genai`（預設 `gemini-3.8-flash` Structured Output，支援以環境變數 `GEMINI_MODEL` 覆寫）進行跨媒體事件聚類、繁體中文條列摘要與「背景脈絡」撰寫；**Schema 嚴格不含 URL 欄位，AI 僅能回傳 `sourceRefIds`**。
   4. 程式端由 `refId` 映射表反查並回填真實原媒體 URL（優先並列 2–3 家不同媒體做交叉查證），通過共用 [src/types/news.ts](src/types/news.ts) Zod Schema 驗證後以原子寫入更新 `public/data/latest.json`。任一步驟失敗均不覆蓋既有晨報。
 - **質感編輯晨報閱讀體驗**
   - 溫潤米白紙底（`#F8F5EF`）＋深墨字（`#1B1917`）＋報刊朱紅點綴（`#B5432A`），`Noto Serif TC` 標題搭配 `Noto Sans TC` 內文，支援深色護眼模式切換與跟隨系統。

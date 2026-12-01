@@ -73,9 +73,9 @@ export type MorningBrief = z.infer<typeof MorningBriefSchema>;
  */
 export const GeminiClusteredStorySchema = z.object({
   category: NewsCategorySchema,
-  title: z.string().min(6).max(52),
-  summaryBullets: z.array(z.string().min(10).max(160)).min(2).max(3),
-  context: z.string().min(30).max(420),
+  title: z.string().min(6).max(60),
+  summaryBullets: z.array(z.string().min(10).max(200)).min(2).max(3),
+  context: z.string().min(30).max(500),
   sourceRefIds: z.array(z.string().min(1)).min(1).max(4),
 });
 export type GeminiClusteredStory = z.infer<typeof GeminiClusteredStorySchema>;
