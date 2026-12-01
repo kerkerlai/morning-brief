@@ -1,0 +1,104 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { MorningBriefSchema } from '../src/types/news.ts';
+import { assembleMorningBrief } from './lib/assemble-brief.ts';
+import { curateBriefWithGemini, GEMINI_MODEL } from './lib/gemini-curator.ts';
+import { fetchAndVerifyCandidates } from './lib/rss-fetcher.ts';
+
+const OUTPUT_PATH = path.resolve(process.cwd(), 'public/data/latest.json');
+const TEMP_PATH = `${OUTPUT_PATH}.tmp`;
+
+async function main(): Promise<void> {
+  const apiKey = process.env.GEMINI_API_KEY?.trim();
+  if (!apiKey) {
+    console.error(
+      '[update-news] GEMINI_API_KEY environment variable is missing. Aborting without modifying public/data/latest.json.',
+    );
+    process.exit(1);
+  }
+
+  console.log('[update-news] Step 1/3: Fetching whitelisted RSS feeds and verifying HTTP 200 URLs...');
+  const { candidates, refMap, stats } = await fetchAndVerifyCandidates();
+
+  const twCount = candidates.filter((c) => c.region === 'taiwan').length;
+  const glCount = candidates.filter((c) => c.region === 'world').length;
+
+  console.log(
+    `[update-news] Feeds: ${stats.succeededFeeds}/${stats.feedCount} succeeded | Candidates: ${stats.totalCandidatesFetched} fetched -> ${stats.totalVerifiedUrls} verified HTTP 200 (TW=${twCount}, GL=${glCount})`,
+  );
+
+  if (stats.failedFeeds.length > 0) {
+    console.warn(`[update-news] Failed feeds (${stats.failedFeeds.length}): ${stats.failedFeeds.join(', ')}`);
+  }
+
+  if (twCount < 5 || glCount < 5) {
+    throw new Error(
+      `Insufficient verified candidates to build 5+5 brief (TW=${twCount}, GL=${glCount}). Existing latest.json preserved.`,
+    );
+  }
+
+  console.log(`[update-news] Step 2/3: Clustering and summarizing with Gemini (${GEMINI_MODEL})...`);
+
+  let brief;
+  let lastError: unknown;
+  const maxAttempts = 2;
+
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      const geminiOutput = await curateBriefWithGemini(candidates, apiKey);
+      brief = assembleMorningBrief(geminiOutput, refMap, {
+        model: GEMINI_MODEL,
+        totalCandidatesFetched: stats.totalCandidatesFetched,
+        totalVerifiedUrls: stats.totalVerifiedUrls,
+        feedCount: stats.feedCount,
+      });
+      break;
+    } catch (err) {
+      lastError = err;
+      console.warn(
+        `[update-news] Attempt ${attempt}/${maxAttempts} failed: ${err instanceof Error ? err.message : String(err)}`,
+      );
+      if (attempt < maxAttempts) {
+        await new Promise((r) => setTimeout(r, 2000));
+      }
+    }
+  }
+
+  if (!brief) {
+    throw lastError instanceof Error
+      ? lastError
+      : new Error('Gemini curation failed after retries. Existing latest.json preserved.');
+  }
+
+  console.log('[update-news] Step 3/3: Validating and atomically writing public/data/latest.json...');
+  fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
+
+  const serialized = `${JSON.stringify(brief, null, 2)}\n`;
+  fs.writeFileSync(TEMP_PATH, serialized, 'utf-8');
+
+  // Re-parse written temp file via shared Zod schema before atomic swap
+  MorningBriefSchema.parse(JSON.parse(fs.readFileSync(TEMP_PATH, 'utf-8')));
+  fs.renameSync(TEMP_PATH, OUTPUT_PATH);
+
+  const multiTw = brief.taiwan.filter((i) => i.distinctOutletCount >= 2).length;
+  const multiGl = brief.world.filter((i) => i.distinctOutletCount >= 2).length;
+
+  console.log(
+    `[update-news] Success! Edition ${brief.editionDate} (${brief.editionLabel}) written to public/data/latest.json | Cross-verified stories: TW=${multiTw}/5, World=${multiGl}/5`,
+  );
+}
+
+main().catch((error) => {
+  if (fs.existsSync(TEMP_PATH)) {
+    try {
+      fs.unlinkSync(TEMP_PATH);
+    } catch {
+      // Ignore cleanup error
+    }
+  }
+  console.error(
+    `[update-news] ERROR: ${error instanceof Error ? error.message : String(error)}`,
+  );
+  console.error('[update-news] Existing public/data/latest.json was NOT overwritten.');
+  process.exit(1);
+});

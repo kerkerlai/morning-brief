@@ -1,0 +1,94 @@
+name: Morning Brief Daily Update & Deploy
+
+on:
+  schedule:
+    # Daily 06:30 Asia/Taipei (UTC+8) = 22:30 UTC
+    - cron: '30 22 * * *'
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      skip_fetch:
+        description: 'Skip RSS + Gemini update and only rebuild/redeploy Pages'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-build:
+    name: Update News & Build PWA
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch verified RSS news & summarize with Gemini
+        if: >-
+          github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.skip_fetch != true)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run update-news
+
+      - name: Commit & push updated brief to main
+        if: >-
+          github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.skip_fetch != true)
+        run: |
+          if git diff --quiet public/data/latest.json; then
+            echo "No changes to public/data/latest.json; skipping commit."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            EDITION_DATE=$(TZ=Asia/Taipei date +%Y-%m-%d)
+            git add public/data/latest.json
+            git commit -m "chore(brief): update morning brief ${EDITION_DATE} [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: Validate brief data against shared Zod schema
+        run: npm run validate-data
+
+      - name: Build production PWA bundle
+        run: npm run build
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: update-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

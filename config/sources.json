@@ -1,0 +1,203 @@
+{
+  "version": "1.0",
+  "description": "「早安三分鐘」白名單新聞 RSS 來源設定（嚴格限定可信主流新聞與財經科技媒體）",
+  "trackingParamsToStrip": [
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_term",
+    "utm_content",
+    "utm_id",
+    "fbclid",
+    "gclid",
+    "yclid",
+    "mc_cid",
+    "mc_eid",
+    "at_medium",
+    "at_campaign",
+    "at_custom1",
+    "at_custom2",
+    "at_custom3",
+    "at_custom4",
+    "from",
+    "ch",
+    "ocid",
+    "ns_mchannel",
+    "ns_source",
+    "ns_campaign",
+    "ns_linkname",
+    "ns_fee"
+  ],
+  "sources": [
+    {
+      "id": "cna-politics",
+      "outletKey": "cna",
+      "outletName": "中央社",
+      "region": "taiwan",
+      "topic": "政治",
+      "rssUrl": "https://feeds.feedburner.com/rsscna/politics",
+      "allowedDomains": ["www.cna.com.tw", "cna.com.tw"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "cna-finance",
+      "outletKey": "cna",
+      "outletName": "中央社",
+      "region": "taiwan",
+      "topic": "財經",
+      "rssUrl": "https://feeds.feedburner.com/rsscna/finance",
+      "allowedDomains": ["www.cna.com.tw", "cna.com.tw"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "cna-technology",
+      "outletKey": "cna",
+      "outletName": "中央社",
+      "region": "taiwan",
+      "topic": "科技",
+      "rssUrl": "https://feeds.feedburner.com/rsscna/technology",
+      "allowedDomains": ["www.cna.com.tw", "cna.com.tw"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "cna-lifehealth",
+      "outletKey": "cna",
+      "outletName": "中央社",
+      "region": "taiwan",
+      "topic": "生活",
+      "rssUrl": "https://feeds.feedburner.com/rsscna/lifehealth",
+      "allowedDomains": ["www.cna.com.tw", "cna.com.tw"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "pts-news",
+      "outletKey": "pts",
+      "outletName": "公視新聞",
+      "region": "taiwan",
+      "topic": "綜合",
+      "rssUrl": "https://news.pts.org.tw/xml/newsfeed.xml",
+      "allowedDomains": ["news.pts.org.tw"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "udn-money-headlines",
+      "outletKey": "udn-money",
+      "outletName": "經濟日報",
+      "region": "taiwan",
+      "topic": "要聞",
+      "rssUrl": "https://money.udn.com/rssfeed/news/1001/10846?ch=money",
+      "allowedDomains": ["money.udn.com"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "udn-money-industry",
+      "outletKey": "udn-money",
+      "outletName": "經濟日報",
+      "region": "taiwan",
+      "topic": "產業財經",
+      "rssUrl": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
+      "allowedDomains": ["money.udn.com"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "technews-tw",
+      "outletKey": "technews",
+      "outletName": "科技新報",
+      "region": "taiwan",
+      "topic": "科技產業",
+      "rssUrl": "https://technews.tw/tn-rss/",
+      "allowedDomains": ["technews.tw", "finance.technews.tw", "ccc.technews.tw"],
+      "language": "zh-TW"
+    },
+    {
+      "id": "bbc-world",
+      "outletKey": "bbc",
+      "outletName": "BBC News",
+      "region": "world",
+      "topic": "World",
+      "rssUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "allowedDomains": ["www.bbc.com", "www.bbc.co.uk", "bbc.com", "bbc.co.uk"],
+      "language": "en"
+    },
+    {
+      "id": "bbc-business",
+      "outletKey": "bbc",
+      "outletName": "BBC News",
+      "region": "world",
+      "topic": "Business",
+      "rssUrl": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "allowedDomains": ["www.bbc.com", "www.bbc.co.uk", "bbc.com", "bbc.co.uk"],
+      "language": "en"
+    },
+    {
+      "id": "bbc-technology",
+      "outletKey": "bbc",
+      "outletName": "BBC News",
+      "region": "world",
+      "topic": "Technology",
+      "rssUrl": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "allowedDomains": ["www.bbc.com", "www.bbc.co.uk", "bbc.com", "bbc.co.uk"],
+      "language": "en"
+    },
+    {
+      "id": "guardian-world",
+      "outletKey": "guardian",
+      "outletName": "The Guardian",
+      "region": "world",
+      "topic": "World",
+      "rssUrl": "https://www.theguardian.com/world/rss",
+      "allowedDomains": ["www.theguardian.com", "theguardian.com"],
+      "language": "en"
+    },
+    {
+      "id": "guardian-business",
+      "outletKey": "guardian",
+      "outletName": "The Guardian",
+      "region": "world",
+      "topic": "Business",
+      "rssUrl": "https://www.theguardian.com/uk/business/rss",
+      "allowedDomains": ["www.theguardian.com", "theguardian.com"],
+      "language": "en"
+    },
+    {
+      "id": "npr-world",
+      "outletKey": "npr",
+      "outletName": "NPR",
+      "region": "world",
+      "topic": "World",
+      "rssUrl": "https://feeds.npr.org/1004/rss.xml",
+      "allowedDomains": ["www.npr.org", "npr.org"],
+      "language": "en"
+    },
+    {
+      "id": "npr-business",
+      "outletKey": "npr",
+      "outletName": "NPR",
+      "region": "world",
+      "topic": "Business",
+      "rssUrl": "https://feeds.npr.org/1006/rss.xml",
+      "allowedDomains": ["www.npr.org", "npr.org"],
+      "language": "en"
+    },
+    {
+      "id": "nhk-world",
+      "outletKey": "nhk",
+      "outletName": "NHK",
+      "region": "world",
+      "topic": "國際",
+      "rssUrl": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
+      "allowedDomains": ["news.web.nhk", "www3.nhk.or.jp"],
+      "language": "ja"
+    },
+    {
+      "id": "cna-intworld",
+      "outletKey": "cna",
+      "outletName": "中央社",
+      "region": "world",
+      "topic": "國際",
+      "rssUrl": "https://feeds.feedburner.com/rsscna/intworld",
+      "allowedDomains": ["www.cna.com.tw", "cna.com.tw"],
+      "language": "zh-TW"
+    }
+  ]
+}

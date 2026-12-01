@@ -1,0 +1,36 @@
+{
+  "name": "morning-brief",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "早安三分鐘 — 每日自動更新台灣與世界精選新聞 PWA",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "update-news": "tsx scripts/update-news.ts",
+    "fetch-candidates": "tsx scripts/fetch-candidates.ts",
+    "validate-data": "tsx scripts/validate-data.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^1.85.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@google/genai": "^3.6.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^6.3.0",
+    "rss-parser": "^3.13.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
