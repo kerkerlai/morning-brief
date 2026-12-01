@@ -2,11 +2,11 @@
   "schemaVersion": "1.0",
   "editionDate": "2026-12-01",
   "editionLabel": "2026年12月1日 週二",
-  "generatedAt": "2026-12-01T19:53:36+08:00",
+  "generatedAt": "2026-12-01T21:26:08+08:00",
   "generator": {
-    "model": "gemini-2.5-flash (verified-rss-seed)",
+    "model": "gemini-3.5-flash-lite",
     "totalCandidatesFetched": 204,
-    "totalVerifiedUrls": 171,
+    "totalVerifiedUrls": 204,
     "feedCount": 17
   },
   "taiwan": [
@@ -15,183 +15,152 @@
       "rank": 1,
       "region": "taiwan",
       "category": "科技",
-      "title": "輝達推新世代模組化 AI 工廠，鴻海率先於美投產、台鏈同步卡位",
+      "title": "輝達攜手台積電鴻海等夥伴擴大美國製造，鴻海明年將交付模組化AI工廠",
       "summaryBullets": [
-        "輝達（NVIDIA）宣布攜手供應鏈夥伴擴大美國運算系統與關鍵組件生產，推動新世代模組化 AI 工廠架構落地。",
-        "鴻海董事長劉揚偉表示，鴻海已做好規模化量產準備，將率先於美國投產 DSX POD 模組化系統。",
-        "台灣記憶體控制晶片廠慧榮科技同步宣布加入輝達 MGX AI 工廠生態系，以企業級 PCIe NVMe SSD 方案深化資料中心布局。"
+        "NVIDIA宣布與台積電、美光、鴻海、緯創等供應鏈夥伴合作，擴大在美國的運算系統與零組件生產規模。",
+        "鴻海集團成為首家採用NVIDIA DSX POD參考設計的製造商，預計在美國生產模組化AI工廠專用貨櫃，並於2027年初交付。"
       ],
-      "context": "隨全球大型雲端業者加速擴充算力，AI 資料中心正從零散採購走向高度整合的「整機櫃與模組化工廠」模式，以縮短建置週期並壓低能耗。台灣代工與儲存控制晶片廠深度嵌入輝達 MGX 與美國在地化量產體系，不僅鞏固高階 AI 伺服器市占，也展現台廠因應美國製造政策的彈性調度能力；後續可關注美國廠實際量產進度與毛利率變化。",
+      "context": "隨著全球對人工智慧與資料中心算力需求持續攀升，AI晶片龍頭輝達積極推動供應鏈在地化布局。此次與台灣科技巨頭如台積電、鴻海及緯創等深度合作擴大美國製造，不僅有助於緩解地緣政治帶來的供應鏈風險，也象徵AI硬體基礎設施正加速邁向模組化與高效率量產的新時代。",
       "sources": [
         {
-          "refId": "TW-028",
+          "refId": "TW-006",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "輝達推出新世代模組化 AI 工廠 劉揚偉：鴻海已做好規模化量產準備",
-          "url": "https://money.udn.com/money/story/5612/9913763",
-          "publishedAt": "2026-12-01T18:20:23+08:00",
-          "verifiedAt": "2026-12-01T19:46:40+08:00"
+          "articleTitle": "NVIDIA 宣布與夥伴美光、台積電、鴻海、緯創等擴大美國製造規模",
+          "url": "https://money.udn.com/money/story/5612/9914002",
+          "publishedAt": "2026-12-01T20:54:50+08:00",
+          "verifiedAt": "2026-12-01T21:25:33+08:00"
         },
         {
-          "refId": "TW-018",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
-          "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
-          "publishedAt": "2026-12-01T18:47:57+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
-        },
-        {
-          "refId": "TW-021",
+          "refId": "TW-039",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "慧榮加入輝達MGX AI工廠生態系 深化儲存布局",
-          "url": "https://www.cna.com.tw/news/afe/202612010290.aspx",
-          "publishedAt": "2026-12-01T18:44:28+08:00",
-          "verifiedAt": "2026-12-01T19:46:41+08:00"
+          "articleTitle": "輝達擴大美國製造 鴻海：模組化AI工廠明年初交付",
+          "url": "https://www.cna.com.tw/news/afe/202612010320.aspx",
+          "publishedAt": "2026-12-01T20:12:34+08:00",
+          "verifiedAt": "2026-12-01T21:25:35+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-01T18:47:57+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-01T20:54:50+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "財經",
-      "title": "CPI 連動減稅上路：基本生活費與遺贈稅免稅額齊升，減稅利益達 233 億",
+      "category": "政策",
+      "title": "公路局嚴管客運脫班，收回國光客運台北至新竹路線經營權",
       "summaryBullets": [
-        "財政部公告今年度每人基本生活費調升新台幣 7,000 元，連同綜所稅免稅額與標準扣除額依消費者物價指數（CPI）連動調整，整體減稅利益估達 233 億元。",
-        "明年發生的繼承與贈與案件同樣受惠 CPI 漲幅達標，遺產稅免稅額調升至 1,492 萬元（增加 159 萬元）、贈與稅免稅額升至 273 萬元（增加 29 萬元）。"
+        "因應近期駕駛人力不足導致頻繁減班與脫班，交通部公路局針對國光客運40條路線進行審議。",
+        "公路局正式決定收回「1822台北－新竹」國道路線經營權，另有6條北部重要通勤路線則被限期改善並僅核發1年續營期。"
       ],
-      "context": "依據現行稅法，當累計 CPI 漲幅達法定調整門檻時，財政部須主動調高各項免稅額與扣除額，藉此避免通膨造成「實質增稅」效應。此次涵蓋綜所稅基本生活費與明年遺贈稅免稅門檻，對雙薪家庭、受薪族與資產傳承規劃皆具減輕稅負效果；民眾明年報稅及進行年度贈與安排時，可直接適用調整後的新額度。",
+      "context": "客運業長期面臨司機荒與營運成本壓力，國光客運日前因駕駛請假及人力不足接連發生無預警減班與嚴重脫班，引發民怨。公路局此次重手收回黃金路線經營權並對多條路線祭出留校察看，突顯政府對大眾運輸服務品質與乘客權益的嚴格把關，也為客運業敲響缺工危機的警鐘。",
       "sources": [
         {
-          "refId": "TW-002",
+          "refId": "TW-020",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "綜所稅免稅額、基本生活費等調升 財部：減稅利益233億",
-          "url": "https://money.udn.com/money/story/5612/9913842",
-          "publishedAt": "2026-12-01T19:31:23+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
+          "articleTitle": "國光客運「1822台北－新竹」經營權遭收回 北部6重要路線限期改善",
+          "url": "https://money.udn.com/money/story/122328/9913766",
+          "publishedAt": "2026-12-01T20:32:52+08:00",
+          "verifiedAt": "2026-12-01T21:25:34+08:00"
         },
         {
-          "refId": "TW-053",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "減稅利多 財部：明年遺產稅免稅額升至1492萬元",
-          "url": "https://www.cna.com.tw/news/ahel/202612010256.aspx",
-          "publishedAt": "2026-12-01T17:22:14+08:00",
-          "verifiedAt": "2026-12-01T19:46:42+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T19:31:23+08:00"
-    },
-    {
-      "id": "tw-3",
-      "rank": 3,
-      "region": "taiwan",
-      "category": "產業",
-      "title": "11 月台灣製造業 PMI 回落至 58.6% 創 8 個月低點，中經院：AI 需求基本面無憂",
-      "summaryBullets": [
-        "中經院公布 11 月經季調製造業採購經理人指數（PMI）回跌 3.9 個百分點至 58.6%，雖仍高於 50% 榮枯線，但為近 8 個月來最低水準。",
-        "中經院院長連賢明指出，先前 AI 產業高速擴張衝勁猶如「蠻牛」，屬非常態高檔表現，現階段增速略微放緩屬健康修正。",
-        "他強調，儘管 AI 應用落地節奏仍有外部變數，但從訂單能見度來看，整體需求面無須過度擔憂。"
-      ],
-      "context": "製造業 PMI 站穩 50% 以上代表景氣仍處於擴張區間，58.6% 在歷史上仍屬偏強表現，主要反映台灣半導體與伺服器出口動能居高不下。此次指數自高檔回檔，提醒市場需留意非 AI 傳統製造業復甦分化與美國關稅、科技監管等不確定因素；後續應持續追蹤新增訂單與存貨指標，確認明年第一季淡季拉貨力道。",
-      "sources": [
-        {
-          "refId": "TW-031",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "11月PMI擴張趨緩 中經院：AI發展存變數但需求面無憂",
-          "url": "https://www.cna.com.tw/news/afe/202612010282.aspx",
-          "publishedAt": "2026-12-01T18:14:10+08:00",
-          "verifiedAt": "2026-12-01T19:46:41+08:00"
-        },
-        {
-          "refId": "TW-027",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "11月PMI擴張趨緩 中經院：AI發展存變數但需求面無憂",
-          "url": "https://money.udn.com/money/story/7307/9913767",
-          "publishedAt": "2026-12-01T18:21:43+08:00",
-          "verifiedAt": "2026-12-01T19:46:40+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T18:21:43+08:00"
-    },
-    {
-      "id": "tw-4",
-      "rank": 4,
-      "region": "taiwan",
-      "category": "民生",
-      "title": "衛福部「健康幣」正式開放兌換，累計 96 萬人參與、1.5 萬據點啟用",
-      "summaryBullets": [
-        "衛福部自 10 月推動「健康幣」政策，截至 11 月 27 日累計達 96 萬人同意加入，其中已有近 30 萬人達成 1,000 幣兌換門檻。",
-        "即日起正式開放兌換與折抵，民眾透過施打疫苗、癌症篩檢等指定健康任務集點，即可於全台超過 1.5 萬家合作據點使用。",
-        "首波合作通路橫跨超商、大賣場、社區藥局、運動場館、醫療機構與壽險業者，擴大預防醫學與消費生態串聯。"
-      ],
-      "context": "台灣邁入超高齡社會，健保財務長期面臨慢性病與癌症治療支出攀升的壓力。衛福部藉由「健康幣」將原本被動的公衛宣導轉化為具體誘因，鼓勵民眾提早篩檢與規律運動，同時導入民間零售與保險通路分攤誘因成本。這項政策能否長期維持參與黏著度，關鍵在於後續兌換品項多樣性與個資安全治理。",
-      "sources": [
-        {
-          "refId": "TW-004",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "衛福部「健康幣」上路 近百萬人響應 1.5萬家通路開放兌換商機",
-          "url": "https://money.udn.com/money/story/7307/9913826",
-          "publishedAt": "2026-12-01T19:21:50+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
-        },
-        {
-          "refId": "TW-078",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "健康幣今起開放兌換 可至超商、運動場館使用",
-          "url": "https://news.pts.org.tw/article/838082",
-          "publishedAt": "2026-12-01T13:58:02+08:00",
-          "verifiedAt": "2026-12-01T19:46:53+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T19:21:50+08:00"
-    },
-    {
-      "id": "tw-5",
-      "rank": 5,
-      "region": "taiwan",
-      "category": "社會",
-      "title": "公路局收回國光客運台北—新竹線經營權，6 條北部通勤線列一年觀察期",
-      "summaryBullets": [
-        "交通部公路局完成國光客運 40 條國道客運路線續營審議，決議正式收回「1822 台北—新竹」路線經營權。",
-        "針對其餘 6 條北部重要通勤路線，公路局僅核給 1 年續營觀察期，要求業者限期改善班次與營運缺失。",
-        "公路局明言，若觀察期內未達改善標準，將視通勤旅運需求評估開放第 2 家業者進場共同經營。"
-      ],
-      "context": "疫後國道客運普遍面臨駕駛缺工、油電成本上漲與高鐵台鐵競爭等結構性壓力，導致部分黃金通勤路線脫班或減班，引發雙北與桃竹通勤族不滿。公路局此次罕見祭出收回路線與縮短續營期處分，象徵監理機關不再無限度容忍服務縮水；對北竹與基隆、桃園通勤族而言，後續替代運能銜接與班距穩定性將是觀察重點。",
-      "sources": [
-        {
-          "refId": "TW-017",
+          "refId": "TW-062",
           "outletKey": "cna",
           "outletName": "中央社",
           "articleTitle": "公路局收回國光客運1路線經營權 6路線留校察看",
           "url": "https://www.cna.com.tw/news/ahel/202612010293.aspx",
           "publishedAt": "2026-12-01T18:49:34+08:00",
-          "verifiedAt": "2026-12-01T19:46:40+08:00"
-        },
-        {
-          "refId": "TW-012",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "公路局收回國光客運1路線經營權 6路線留校察看",
-          "url": "https://money.udn.com/money/story/5648/9913801",
-          "publishedAt": "2026-12-01T19:00:50+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
+          "verifiedAt": "2026-12-01T21:25:36+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T19:00:50+08:00"
+      "latestPublishedAt": "2026-12-01T20:32:52+08:00"
+    },
+    {
+      "id": "tw-3",
+      "rank": 3,
+      "region": "taiwan",
+      "category": "財經",
+      "title": "金管會推動TISA第2階段租稅優惠修法，目標2027年上路",
+      "summaryBullets": [
+        "金管會預告投信投顧法修法，積極推動TISA第2階段租稅優惠，目標於2027年1月1日正式上路。",
+        "民眾自2027年至2046年間開立專戶投資，每年可依投資金額自綜合所得總額中最高減除2.4萬元。"
+      ],
+      "context": "為鼓勵國人長期紀律投資、強化資產配置並健全資本市場，金管會持續推動台灣個人投資儲蓄帳戶（TISA）政策。本次修法祭出實質的綜所稅減免優惠，不僅能引導更多民間資金投入長期投資，也預期能提升年輕與中產族群的理財參與度，為資本市場注入穩定動能。",
+      "sources": [
+        {
+          "refId": "TW-051",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "TISA租稅優惠修法拚2027年上路 所得總額最高減2.4萬",
+          "url": "https://money.udn.com/money/story/5612/9913855",
+          "publishedAt": "2026-12-01T19:36:39+08:00",
+          "verifiedAt": "2026-12-01T21:25:35+08:00"
+        },
+        {
+          "refId": "TW-054",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "TISA租稅優惠修法拚2027年上路 所得總額最高減2.4萬",
+          "url": "https://www.cna.com.tw/news/afe/202612010304.aspx",
+          "publishedAt": "2026-12-01T19:25:59+08:00",
+          "verifiedAt": "2026-12-01T21:25:36+08:00"
+        }
+      ],
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-01T19:36:39+08:00"
+    },
+    {
+      "id": "tw-4",
+      "rank": 4,
+      "region": "taiwan",
+      "category": "社會",
+      "title": "新莊建案連續壁坍塌釀3死重大工安事故，營造商經理20萬交保",
+      "summaryBullets": [
+        "新北市新莊區傳出重大工安意外，建案進行中發生連續壁坍塌，不幸造成3名施工工人死亡。",
+        "檢方複訊後，將肇事營建廠江姓經理及承包工程行陳姓負責人分別依過失致死罪嫌諭令20萬元及5萬元交保。"
+      ],
+      "context": "近年各地密集進行營建工程，施工安全與基礎結構穩定性成為主管機關與社會大眾關注的焦點。此次新莊建案發生的連續壁坍塌悲劇暴露出施工風險控管的漏洞，檢調單位已介入釐清責任歸屬，這也再次警示營造業在追求工進的同時，絕對不能鬆懈對工地安全防護與地質風險的評估。",
+      "sources": [
+        {
+          "refId": "TW-017",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "新莊新建案重大工安意外 連續壁坍塌3死 營造商經理20萬交保",
+          "url": "https://money.udn.com/money/story/5648/9913877",
+          "publishedAt": "2026-12-01T20:35:36+08:00",
+          "verifiedAt": "2026-12-01T21:25:34+08:00"
+        }
+      ],
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-01T20:35:36+08:00"
+    },
+    {
+      "id": "tw-5",
+      "rank": 5,
+      "region": "taiwan",
+      "category": "科技",
+      "title": "資策會舉辦AI Tech Day，聚焦可信任AI與實體AI技術布局",
+      "summaryBullets": [
+        "資策會人工智慧研究院舉辦年度技術成果展，以「可信任AI：從資安防護到AI評測」為核心主題。",
+        "活動展現資策會在AI資安、AI Agent及實體AI等關鍵領域的技術能量，協助企業安全導入AI應用。"
+      ],
+      "context": "隨著生成式AI與企業數位轉型深度結合，AI系統的安全性、隱私保護與模型可解釋性已成為全球產業痛點。資策會透過此次技術成果發表，向產官學界展示我國在可信任AI評測與資安防護上的自主研發能力，有助於推動台灣企業在兼顧資安與合規的前提下，加速跨域AI應用落地。",
+      "sources": [
+        {
+          "refId": "TW-009",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "資策會 AI Tech Day 2026展現可信任技術布局與跨域應用",
+          "url": "https://money.udn.com/money/story/7307/9913992",
+          "publishedAt": "2026-12-01T20:49:14+08:00",
+          "verifiedAt": "2026-12-01T21:25:34+08:00"
+        }
+      ],
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-01T20:49:14+08:00"
     }
   ],
   "world": [
@@ -199,212 +168,198 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "科技",
-      "title": "Anthropic 揭露次世代加密潛在弱點，同步暫緩新模型開發至 2027 年",
+      "category": "國際",
+      "title": "北韓領導人金正恩抵達北京進行國是訪問，與習近平舉行首腦會談",
       "summaryBullets": [
-        "美國 AI 公司 Anthropic 公布最新研究成果，指出已在專為抵禦量子電腦設計的次世代加密技術中發現潛在脆弱性，引發資安界高度關注。",
-        "該公司強調，相關突破目前對現有線上安全系統尚未構成立即威脅，但已為未來長期資料防護架構敲響警鐘。",
-        "Anthropic 執行長同步宣布將優先強化安全防護機制，把次世代前沿 AI 模型的開發進程推遲至 2027 年 1 月。"
+        "北韓領導人金正恩搭乘專列抵達北京，展開北韓最高領導人睽違44年的正式國是訪問。",
+        "中國國家主席習近平給予高規格接待並舉行雙邊峰會，北京官方將中朝關係定調為邁入新的歷史時期。"
       ],
-      "context": "後量子密碼學（Post-Quantum Cryptography）原本被全球金融與政府機關視為未來十年的網路安全基石。Anthropic 罕見同時拋出「加密演算法潛在破口」與「主動放慢新模型開發腳步」兩大訊息，凸顯頂尖 AI 實驗室在資安攻防能力已逼近關鍵臨界點。隨著各國政府接連通報疑似 AI 輔助網路攻擊，全球科技監管與企業資安升級的急迫性正迅速升高。",
+      "context": "在當前複雜的地緣政治局勢下，金正恩此次訪問北京備受國際社會矚目。分析認為，北韓在持續鞏固與北京及莫斯科戰略軸心的同時，意圖藉此拉抬對外談話籌碼。中國則透過深化中朝傳統友誼，在區域安全與未來可能的大國對話中持續發揮關鍵影響力。",
       "sources": [
         {
-          "refId": "GL-042",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Anthropic says it has found potential flaws in encryption technology",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
-          "publishedAt": "2026-12-01T16:40:34+08:00",
-          "verifiedAt": "2026-12-01T19:46:42+08:00"
+          "refId": "TW-031",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "金正恩抵中展開睽違44年國是訪問 北京定調中朝關係邁入新時期",
+          "url": "https://news.pts.org.tw/article/838186",
+          "publishedAt": "2026-12-01T20:30:16+08:00",
+          "verifiedAt": "2026-12-01T21:25:34+08:00"
         },
         {
-          "refId": "GL-059",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Anthropic says it has cracked form of advanced data protection encryption",
-          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-          "publishedAt": "2026-12-01T08:00:21+08:00",
-          "verifiedAt": "2026-12-01T19:47:01+08:00"
-        },
-        {
-          "refId": "GL-048",
+          "refId": "GL-003",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "アンソロピック 次世代暗号の脆弱性発見「現実的脅威なし」",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84366",
-          "publishedAt": "2026-12-01T14:55:00+08:00",
-          "verifiedAt": "2026-12-01T19:46:52+08:00"
+          "articleTitle": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+          "publishedAt": "2026-12-01T21:07:14+08:00",
+          "verifiedAt": "2026-12-01T21:25:33+08:00"
+        },
+        {
+          "refId": "GL-004",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+          "publishedAt": "2026-12-01T20:57:05+08:00",
+          "verifiedAt": "2026-12-01T21:25:33+08:00"
+        },
+        {
+          "refId": "GL-062",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "publishedAt": "2026-12-01T09:47:24+08:00",
+          "verifiedAt": "2026-12-01T21:25:39+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-01T16:40:34+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-01T21:07:14+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "政經",
-      "title": "黃仁勳赴美國國會閉門作證，美政府罕見示警企業在中國經商風險",
+      "category": "科技",
+      "title": "AI大廠Anthropic發現次世代暗號脆弱性訊號，宣佈延遲新模型開發",
       "summaryBullets": [
-        "輝達（NVIDIA）執行長黃仁勳本週赴美國國會山莊接受眾議院與參議院委員會閉門聽證，就高階 AI 晶片流向中國及國安疑慮接受質詢。",
-        "美國政府官員同步向在中國營運的美國企業發出罕見警告，指出當地營商風險顯著升高，所有涉中業務企業都應高度警覺。",
-        "外界分析，儘管川普政府近期試圖維持與北京高層對話，此波國會調查與官方示警仍為美中科技貿易關係增添政治變數。"
+        "美國AI獨角獸Anthropic發布密碼學研究，指出其開發的演算法對後量子加密標準的長期信心下降。",
+        "基於安全考量與風險預防，Anthropic宣布將先進新模型的推出時程延後，且下一款模型的預訓練至少延後6週。"
       ],
-      "context": "作為全球 AI 算力核心供應商，輝達始終處於美中晶片出口管制的風暴中心，其高階晶片經由第三地流向受管制地區的爭議已成為美國兩黨焦點。此次聽證會與白宮同步升級在中國營運風險警示，意味華府對科技供應鏈與合規審查的執法力道短期內不會鬆手，台灣半導體與伺服器上下游廠商亦須密切留意後續出口管制細則變化。",
+      "context": "這項研究揭示了人工智慧在密碼學與資安領域可能帶來的雙面刃效應，雖然專家強調目前尚未構成實際威脅，但已引起科技界對未來加密標準安全性的高度警惕。Anthropic主動放慢開發腳步、優先進行安全審查的舉措，也反映出頂尖AI企業在面對強大算力與潛在系統風險時，正轉趨審慎。",
       "sources": [
         {
-          "refId": "GL-044",
+          "refId": "TW-008",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "憂加密方法被找出弱點 美AI大廠Anthropic延遲推新模型",
+          "url": "https://news.pts.org.tw/article/838203",
+          "publishedAt": "2026-12-01T20:50:12+08:00",
+          "verifiedAt": "2026-12-01T21:25:33+08:00"
+        },
+        {
+          "refId": "GL-050",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo",
-          "publishedAt": "2026-12-01T15:59:30+08:00",
-          "verifiedAt": "2026-12-01T19:46:51+08:00"
+          "articleTitle": "Anthropic says it has found potential flaws in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+          "publishedAt": "2026-12-01T16:40:34+08:00",
+          "verifiedAt": "2026-12-01T21:25:37+08:00"
         },
         {
-          "refId": "GL-028",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-          "publishedAt": "2026-12-01T18:00:00+08:00",
-          "verifiedAt": "2026-12-01T19:46:40+08:00"
+          "refId": "GL-055",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "アンソロピック 次世代暗号の脆弱性発見「現実的脅威なし」",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84366",
+          "publishedAt": "2026-12-01T14:55:00+08:00",
+          "verifiedAt": "2026-12-01T21:25:38+08:00"
         },
         {
-          "refId": "GL-062",
+          "refId": "GL-063",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Trump officials warn US companies of China risks amid Nvidia scandal",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-          "publishedAt": "2026-12-01T05:23:57+08:00",
-          "verifiedAt": "2026-12-01T19:47:01+08:00"
+          "articleTitle": "Anthropic says it has cracked form of advanced data protection encryption",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+          "publishedAt": "2026-12-01T08:00:21+08:00",
+          "verifiedAt": "2026-12-01T21:25:39+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-01T18:00:00+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-01T20:50:12+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "國際",
-      "title": "金正恩首度以國賓身分訪中，於北京與習近平舉行首腦會談",
+      "category": "產業",
+      "title": "受中國電動車競爭與轉型衝擊，福特汽車將結束德國百年汽車生產",
       "summaryBullets": [
-        "北韓領導人金正恩應中國國家主席習近平邀請，搭乘專列抵達北京展開國賓級訪問，並於 1 日傍晚與習近平舉行正式首腦會談。",
-        "這是繼習近平今年 6 月訪問平壤後，中朝領導人年內第二次會面，雙方就共同關切的區域與雙邊議題交換意見。",
-        "在金正恩近年大幅深化對俄羅斯合作之際，此次高規格訪中引發外界關注中朝關係再平衡及潛在美朝互動動向。"
+        "美國汽車巨擘福特宣布將關閉位於德國科隆的百年車廠，結束長達近一世紀的德國汽車製造歷史。",
+        "此波廠房關閉預計將導致約2300名員工失業，主因來自低價中國競爭壓力與電動車轉型速度放緩。"
       ],
-      "context": "中國長期是北韓最主要的經濟命脈與外交後盾，但近年隨平壤轉向與莫斯科建立緊密軍事與經貿連結，中朝互動一度顯得降溫。如今金正恩罕見以國賓規格回訪北京，且恰逢美國對東亞安全與美朝接觸動向備受揣測之際，北京藉此展現對朝鮮半島局勢仍握有關鍵籌碼；後續會談公報是否涉及經貿援助或半島安全表態值得留意。",
+      "context": "歐洲傳統汽車製造業正遭遇嚴峻的結構性轉型考驗。面對中國車企以高性價比電動車積極進軍歐洲市場，加上自身電動車轉型步調面臨市場需求不如預期的挑戰，老牌車廠被迫透過產能縮編與成本撙節來止血，這也突顯出全球汽車產業供應鏈與市場版圖正經歷劇烈重組。",
       "sources": [
         {
-          "refId": "GL-013",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-          "publishedAt": "2026-12-01T18:46:38+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
-        },
-        {
-          "refId": "GL-010",
+          "refId": "GL-005",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-          "publishedAt": "2026-12-01T18:58:57+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
-        },
-        {
-          "refId": "GL-020",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-          "publishedAt": "2026-12-01T18:38:00+08:00",
-          "verifiedAt": "2026-12-01T19:46:40+08:00"
+          "articleTitle": "Ford to end German car production after nearly a century",
+          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+          "publishedAt": "2026-12-01T20:52:57+08:00",
+          "verifiedAt": "2026-12-01T21:25:33+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-01T18:58:57+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-01T20:52:57+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "市場",
-      "title": "英國泰晤士水務債權人端出 100 億英鎊最終紓困案，擬減記四成債務",
+      "category": "財經",
+      "title": "歐元區製造業創四年半來最快成長速度，通膨率回落至百分之三點七",
       "summaryBullets": [
-        "深陷財務危機的英國最大供水商泰晤士水務（Thames Water）獲債權人提出總額 100 億英鎊的「最終紓困方案」，力圖避免遭政府接管。",
-        "債權人承諾直接減記約 40%（約 64 億英鎊）的現有債務，並額外注資與提撥 15 億英鎊預備金以支應未來監管罰款。",
-        "方案同時提出賦予英國政府「黃金股」權限，盼換取監管機關與工黨政府放行重整計畫。"
+        "最新調查顯示，受國防與AI相關支出帶動，歐元區11月製造業活動擴張速度創下四年半來新高。",
+        "同時間，歐元區整體通膨率進一步滑落至3.7%，顯示經濟活動回溫與物價壓力緩解出現正面訊號。"
       ],
-      "context": "泰晤士水務服務大倫敦地區約 1,600 萬人口，近年因長期高槓桿舉債、管線老舊與污水排入河川屢遭重罰，背負高達 170 億英鎊債務，成為英國公用事業私有化模式最受爭議的指標案例。這份最終重整提案考驗英國政府在「避免納稅人承擔國有化成本」與「嚴格問責基礎設施投資」之間的平衡，也牽動全球基礎設施債券市場信心。",
+      "context": "在經歷長時間的升息循環與經濟停滯風險後，歐元區製造業展現出乎預期的復甦動能。國防支出增加與AI科技基礎設施投資成為主要的成長引擎，加上通膨降溫讓歐洲央行在貨幣政策的調控上擁有更多彈性，為歐洲經濟注入一劑強心針。",
       "sources": [
         {
-          "refId": "GL-014",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Thames Water's lenders submit last ditch rescue plan",
-          "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
-          "publishedAt": "2026-12-01T18:46:08+08:00",
-          "verifiedAt": "2026-12-01T19:46:39+08:00"
-        },
-        {
-          "refId": "GL-043",
+          "refId": "GL-009",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
-          "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
-          "publishedAt": "2026-12-01T16:10:02+08:00",
-          "verifiedAt": "2026-12-01T19:46:51+08:00"
+          "articleTitle": "British factories boosted by spending on AI and defence, survey shows - business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+          "publishedAt": "2026-12-01T20:32:56+08:00",
+          "verifiedAt": "2026-12-01T21:25:34+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T18:46:08+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-01T20:32:56+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "國際",
-      "title": "菲律賓前總統杜特蒂海牙受審，否認「反毒戰爭」危害人類罪指控",
+      "title": "加拿大政府遭受疑似AI輔助網路攻擊，警告部分公部門網站可能離線",
       "summaryBullets": [
-        "高齡 81 歲的菲律賓前總統杜特蒂（Rodrigo Duterte）在荷蘭海牙國際刑事法院（ICC）正式出庭受審，成為史上首位在 ICC 受審的亞洲前國家元首。",
-        "檢方針對其執政期間推動「反毒戰爭」造成大量法外處決提起危害人類罪起訴，杜特蒂當庭拒絕認罪。",
-        "此案為 ICC 成立以來最具指標性的高層審判之一，被視為檢驗國際司法機制能否對現任或卸任領袖究責的關鍵試金石。"
+        "加拿大政府表示，其數位網路在日前偵測到未經授權的異常活動，且明顯涉及人工智慧工具的應用。",
+        "為防範後續風險，官方已發出安全警告，指出部分公共網站與數位服務可能會暫時性下線。"
       ],
-      "context": "杜特蒂於 2016 至 2022 年主政期間以鐵腕掃毒著稱，雖在國內一度保有高支持度，但人權團體估計行動造成數千至數萬名嫌疑人喪命，菲律賓甚至為此在 2019 年退出 ICC《羅馬規約》。隨著現任小馬可仕政府與杜特蒂家族徹底決裂並配合司法移交，這場世紀審判不僅深刻影響菲律賓政局與 2028 大選版圖，也重塑外界對國際刑事正義執行力的評估。",
+      "context": "隨著駭客組織與惡意行為者越來越常利用生成式AI工具來自動化搜尋系統漏洞及發動網路攻擊，政府機關與關鍵基礎設施的資安防護面臨前所未有的挑戰。加拿大此次公開示警並採取預防性離線措施，凸顯出國家級資安防禦正全面升級，防範AI驅動的網路威脅已成全球當務之急。",
       "sources": [
         {
-          "refId": "GL-064",
+          "refId": "GL-006",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-          "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo",
-          "publishedAt": "2026-12-01T04:30:14+08:00",
-          "verifiedAt": "2026-12-01T19:47:02+08:00"
+          "articleTitle": "Canada warns some public websites may go offline after AI cyber threats",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+          "publishedAt": "2026-12-01T20:44:26+08:00",
+          "verifiedAt": "2026-12-01T21:25:34+08:00"
         },
         {
-          "refId": "GL-078",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-          "publishedAt": "2026-11-30T20:03:53+08:00",
-          "verifiedAt": "2026-12-01T19:47:03+08:00"
-        },
-        {
-          "refId": "GL-082",
+          "refId": "GL-056",
           "outletKey": "npr",
           "outletName": "NPR",
-          "articleTitle": "Can Duterte's 'drug war' trial restore faith in international justice?",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-          "publishedAt": "2026-11-30T18:00:00+08:00",
-          "verifiedAt": "2026-12-01T19:47:03+08:00"
+          "articleTitle": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "publishedAt": "2026-12-01T14:21:51+08:00",
+          "verifiedAt": "2026-12-01T21:25:38+08:00"
+        },
+        {
+          "refId": "GL-060",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "publishedAt": "2026-12-01T11:19:08+08:00",
+          "verifiedAt": "2026-12-01T21:25:38+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-01T04:30:14+08:00"
+      "latestPublishedAt": "2026-12-01T20:44:26+08:00"
     }
   ]
 }
