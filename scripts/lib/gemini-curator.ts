@@ -7,7 +7,17 @@ import {
 import type { VerifiedCandidate } from './rss-fetcher.ts';
 import { getTaipeiEditionInfo } from './time-tw.ts';
 
-export const GEMINI_MODEL = process.env.GEMINI_MODEL?.trim() || 'gemini-3.8-flash';
+export const DEFAULT_GEMINI_MODELS = [
+  'gemini-3.8-flash',
+  'gemini-3.5-flash-lite',
+  'gemini-3.1-flash-lite',
+] as const;
+
+export function getGeminiModelCandidates(): string[] {
+  const override = process.env.GEMINI_MODEL?.trim();
+  if (!override) return [...DEFAULT_GEMINI_MODELS];
+  return [override, ...DEFAULT_GEMINI_MODELS.filter((m) => m !== override)];
+}
 
 const CATEGORY_ENUM = [...NewsCategorySchema.options];
 
@@ -79,6 +89,7 @@ function formatCandidatesForPrompt(candidates: VerifiedCandidate[]): string {
 export async function curateBriefWithGemini(
   candidates: VerifiedCandidate[],
   apiKey: string,
+  model: string = DEFAULT_GEMINI_MODELS[0],
 ): Promise<GeminiBriefOutput> {
   const ai = new GoogleGenAI({ apiKey });
   const { editionLabel } = getTaipeiEditionInfo(new Date());
@@ -112,7 +123,7 @@ ${formatCandidatesForPrompt(glCandidates)}
 請嚴格遵守 JSON Schema 輸出，且每個 sourceRefIds 元素都必須逐字存在於上述候選池的 [refId] 中。`;
 
   const response = await ai.models.generateContent({
-    model: GEMINI_MODEL,
+    model,
     contents: userPrompt,
     config: {
       systemInstruction,
@@ -126,14 +137,14 @@ ${formatCandidatesForPrompt(glCandidates)}
 
   const rawText = response.text?.trim();
   if (!rawText) {
-    throw new Error('Gemini API returned empty response text');
+    throw new Error(`Gemini API (${model}) returned empty response text`);
   }
 
   let parsedJson: unknown;
   try {
     parsedJson = JSON.parse(rawText);
   } catch (err) {
-    throw new Error(`Failed to parse Gemini JSON output: ${(err as Error).message}`);
+    throw new Error(`Failed to parse Gemini JSON output (${model}): ${(err as Error).message}`);
   }
 
   return GeminiBriefOutputSchema.parse(parsedJson);
