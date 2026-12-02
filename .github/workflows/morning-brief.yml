@@ -2,8 +2,14 @@ name: Morning Brief Daily Update & Deploy
 
 on:
   schedule:
-    # Daily 06:30 Asia/Taipei (UTC+8) = 22:30 UTC
-    - cron: '30 22 * * *'
+    # Off-peak UTC slots avoid :00/:30 GitHub scheduler congestion and act as automatic fallbacks.
+    # Duplicate scheduled runs exit cleanly in seconds once today's Taiwan edition is published.
+    # 22:17 UTC = 06:17 Asia/Taipei (primary)
+    # 22:37 UTC = 06:37 Asia/Taipei (backup 1)
+    # 23:07 UTC = 07:07 Asia/Taipei (backup 2)
+    - cron: '17 22 * * *'
+    - cron: '37 22 * * *'
+    - cron: '07 23 * * *'
   push:
     branches:
       - main
@@ -28,33 +34,53 @@ jobs:
   update-and-build:
     name: Update News & Build PWA
     runs-on: ubuntu-latest
+    outputs:
+      should_deploy: ${{ steps.check_edition.outputs.should_run }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Check if today's Taiwan edition already exists
+        id: check_edition
+        run: |
+          TODAY_TW=$(TZ=Asia/Taipei date +%Y-%m-%d)
+          CURRENT_EDITION=$(jq -r '.editionDate // ""' public/data/latest.json 2>/dev/null || echo "")
+          echo "Today (Asia/Taipei): ${TODAY_TW}"
+          echo "Current editionDate: ${CURRENT_EDITION}"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${CURRENT_EDITION}" = "${TODAY_TW}" ]; then
+            echo "Edition ${TODAY_TW} is already published. Skipping duplicate scheduled run."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup Node.js 22
+        if: steps.check_edition.outputs.should_run == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
+        if: steps.check_edition.outputs.should_run == 'true'
         run: npm ci
 
       - name: Fetch verified RSS news & summarize with Gemini
         if: >-
-          github.event_name == 'schedule' ||
-          (github.event_name == 'workflow_dispatch' && inputs.skip_fetch != true)
+          steps.check_edition.outputs.should_run == 'true' &&
+          (github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.skip_fetch != true))
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: npm run update-news
 
       - name: Commit & push updated brief to main
         if: >-
-          github.event_name == 'schedule' ||
-          (github.event_name == 'workflow_dispatch' && inputs.skip_fetch != true)
+          steps.check_edition.outputs.should_run == 'true' &&
+          (github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.skip_fetch != true))
         run: |
           if git diff --quiet public/data/latest.json; then
             echo "No changes to public/data/latest.json; skipping commit."
@@ -63,20 +89,24 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             EDITION_DATE=$(TZ=Asia/Taipei date +%Y-%m-%d)
             git add public/data/latest.json
-            git commit -m "chore(brief): update morning brief ${EDITION_DATE} [skip ci]"
+            git commit -m "chore(brief): update morning brief ${EDITION_DATE}"
             git push origin HEAD:main
           fi
 
       - name: Validate brief data against shared Zod schema
+        if: steps.check_edition.outputs.should_run == 'true'
         run: npm run validate-data
 
       - name: Build production PWA bundle
+        if: steps.check_edition.outputs.should_run == 'true'
         run: npm run build
 
       - name: Setup GitHub Pages
+        if: steps.check_edition.outputs.should_run == 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
+        if: steps.check_edition.outputs.should_run == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -84,6 +114,7 @@ jobs:
   deploy:
     name: Deploy to GitHub Pages
     needs: update-and-build
+    if: needs.update-and-build.outputs.should_deploy == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
