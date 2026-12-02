@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-01",
-  "editionLabel": "2026年12月1日 週二",
-  "generatedAt": "2026-12-01T21:26:08+08:00",
+  "editionDate": "2026-12-02",
+  "editionLabel": "2026年12月2日 週三",
+  "generatedAt": "2026-12-02T22:17:08+08:00",
   "generator": {
     "model": "gemini-3.5-flash-lite",
-    "totalCandidatesFetched": 204,
-    "totalVerifiedUrls": 204,
+    "totalCandidatesFetched": 214,
+    "totalVerifiedUrls": 214,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,153 +14,176 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "科技",
-      "title": "輝達攜手台積電鴻海等夥伴擴大美國製造，鴻海明年將交付模組化AI工廠",
+      "category": "財經",
+      "title": "國銀新南向授信前10月大增近6273億 澳洲越南成主力",
       "summaryBullets": [
-        "NVIDIA宣布與台積電、美光、鴻海、緯創等供應鏈夥伴合作，擴大在美國的運算系統與零組件生產規模。",
-        "鴻海集團成為首家採用NVIDIA DSX POD參考設計的製造商，預計在美國生產模組化AI工廠專用貨櫃，並於2027年初交付。"
+        "截至今年10月底，本國銀行對新南向國家授信餘額達新台幣2兆6267億元，月增1178億元。",
+        "前10月累計增加6273億元，已達原目標值800億元的7.84倍，全年增額有望創下史上新高紀錄。",
+        "觀察地區別，澳洲增加1972億元居最大成長市場，越南則增加1482億元居次。"
       ],
-      "context": "隨著全球對人工智慧與資料中心算力需求持續攀升，AI晶片龍頭輝達積極推動供應鏈在地化布局。此次與台灣科技巨頭如台積電、鴻海及緯創等深度合作擴大美國製造，不僅有助於緩解地緣政治帶來的供應鏈風險，也象徵AI硬體基礎設施正加速邁向模組化與高效率量產的新時代。",
+      "context": "金管會公布最新統計顯示，國銀積極拓展新南向市場成效顯著，前10月累計授信金額大幅超越預期目標。隨著全球供應鏈重組及企業南向布局需求增加，澳洲與越南成為資金主要流向的兩大主力市場，顯示台灣金融業在支援海外台商及當地企業融資扮演關鍵角色，後續應持續關注地緣政治與匯率波動對授信風險的影響。",
       "sources": [
         {
-          "refId": "TW-006",
+          "refId": "TW-012",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "NVIDIA 宣布與夥伴美光、台積電、鴻海、緯創等擴大美國製造規模",
-          "url": "https://money.udn.com/money/story/5612/9914002",
-          "publishedAt": "2026-12-01T20:54:50+08:00",
-          "verifiedAt": "2026-12-01T21:25:33+08:00"
+          "articleTitle": "國銀新南向授信前10月大增6273億元 澳洲越南成主力",
+          "url": "https://money.udn.com/money/story/5612/9916478",
+          "publishedAt": "2026-12-02T21:12:30+08:00",
+          "verifiedAt": "2026-12-02T22:16:36+08:00"
         },
         {
-          "refId": "TW-039",
+          "refId": "TW-015",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "輝達擴大美國製造 鴻海：模組化AI工廠明年初交付",
-          "url": "https://www.cna.com.tw/news/afe/202612010320.aspx",
-          "publishedAt": "2026-12-01T20:12:34+08:00",
-          "verifiedAt": "2026-12-01T21:25:35+08:00"
+          "articleTitle": "國銀新南向授信前10月大增6273億元 澳洲越南成主力",
+          "url": "https://www.cna.com.tw/news/afe/202612020322.aspx",
+          "publishedAt": "2026-12-02T21:03:03+08:00",
+          "verifiedAt": "2026-12-02T22:16:36+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T20:54:50+08:00"
+      "latestPublishedAt": "2026-12-02T21:12:30+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
       "category": "政策",
-      "title": "公路局嚴管客運脫班，收回國光客運台北至新竹路線經營權",
+      "title": "內政部：警大警專生津貼明年增3920元 替代役加給調升",
       "summaryBullets": [
-        "因應近期駕駛人力不足導致頻繁減班與脫班，交通部公路局針對國光客運40條路線進行審議。",
-        "公路局正式決定收回「1822台北－新竹」國道路線經營權，另有6條北部重要通勤路線則被限期改善並僅核發1年續營期。"
+        "中央警察大學及台灣警察專科學校學生生活津貼自明年1月1日起，每月將調增3920元，調幅達22.7%。",
+        "替代役專業加給及管理加給也將分別調增2000元，調幅達8.4%。",
+        "相關替代役加給調整方案將追溯自今年7月1日正式生效。"
       ],
-      "context": "客運業長期面臨司機荒與營運成本壓力，國光客運日前因駕駛請假及人力不足接連發生無預警減班與嚴重脫班，引發民怨。公路局此次重手收回黃金路線經營權並對多條路線祭出留校察看，突顯政府對大眾運輸服務品質與乘客權益的嚴格把關，也為客運業敲響缺工危機的警鐘。",
+      "context": "為強化基層警政人才培育並照顧服役青年，內政部調整相關生活津貼與專業加給。此舉不僅實質提升警校生與替代役男的待遇，也有助於在缺工與物價波動環境下穩定人才招募與士氣，展現政府對公共安全及兵役福利的重視。",
       "sources": [
         {
-          "refId": "TW-020",
+          "refId": "TW-011",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "國光客運「1822台北－新竹」經營權遭收回 北部6重要路線限期改善",
-          "url": "https://money.udn.com/money/story/122328/9913766",
-          "publishedAt": "2026-12-01T20:32:52+08:00",
-          "verifiedAt": "2026-12-01T21:25:34+08:00"
+          "articleTitle": "警大、警專學生明年起每月津貼增3920元 替代役加給調升追溯7月生效",
+          "url": "https://money.udn.com/money/story/7307/9916256",
+          "publishedAt": "2026-12-02T21:13:25+08:00",
+          "verifiedAt": "2026-12-02T22:16:36+08:00"
         },
         {
-          "refId": "TW-062",
+          "refId": "TW-049",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "公路局收回國光客運1路線經營權 6路線留校察看",
-          "url": "https://www.cna.com.tw/news/ahel/202612010293.aspx",
-          "publishedAt": "2026-12-01T18:49:34+08:00",
-          "verifiedAt": "2026-12-01T21:25:36+08:00"
+          "articleTitle": "警校生津貼明年增3920元 替代役加給各調升2000元",
+          "url": "https://www.cna.com.tw/news/aipl/202612020307.aspx",
+          "publishedAt": "2026-12-02T19:47:29+08:00",
+          "verifiedAt": "2026-12-02T22:16:38+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T20:32:52+08:00"
+      "latestPublishedAt": "2026-12-02T21:13:25+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "財經",
-      "title": "金管會推動TISA第2階段租稅優惠修法，目標2027年上路",
+      "category": "政策",
+      "title": "陸談金廈大橋與翔安機場 陸委會重申無跨境建設規劃",
       "summaryBullets": [
-        "金管會預告投信投顧法修法，積極推動TISA第2階段租稅優惠，目標於2027年1月1日正式上路。",
-        "民眾自2027年至2046年間開立專戶投資，每年可依投資金額自綜合所得總額中最高減除2.4萬元。"
+        "中國大陸國台辦稱金廈大橋通車後將與廈門翔安機場建構立體交通新格局，並形塑同城生活圈。",
+        "陸委會嚴正回應，兩岸公共工程建設涉及國家安全與政府公權力行使，並非陸方可片面決定。",
+        "為確保國家安全與整體利益，政府目前並無推動任何跨境基礎建設的政策及規劃。"
       ],
-      "context": "為鼓勵國人長期紀律投資、強化資產配置並健全資本市場，金管會持續推動台灣個人投資儲蓄帳戶（TISA）政策。本次修法祭出實質的綜所稅減免優惠，不僅能引導更多民間資金投入長期投資，也預期能提升年輕與中產族群的理財參與度，為資本市場注入穩定動能。",
+      "context": "針對陸方頻頻隔空喊話推動金廈通橋與機場聯結，我方政府基於國安考量多次表達保留與反對立場。此議題不僅牽涉兩岸交通便利性，更核心的是國家主權與防衛安全底線，顯示台北在面對統戰融台措施時採取高度謹慎與堅定拒絕的態度。",
       "sources": [
         {
-          "refId": "TW-051",
+          "refId": "TW-023",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "TISA租稅優惠修法拚2027年上路 所得總額最高減2.4萬",
-          "url": "https://money.udn.com/money/story/5612/9913855",
-          "publishedAt": "2026-12-01T19:36:39+08:00",
-          "verifiedAt": "2026-12-01T21:25:35+08:00"
+          "articleTitle": "翔安機場將啟用 陸稱構建金廈交通新格局 陸委會：無跨境基礎建設規劃",
+          "url": "https://money.udn.com/money/story/7307/9916442",
+          "publishedAt": "2026-12-02T20:45:34+08:00",
+          "verifiedAt": "2026-12-02T22:16:37+08:00"
         },
         {
-          "refId": "TW-054",
+          "refId": "TW-033",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "TISA租稅優惠修法拚2027年上路 所得總額最高減2.4萬",
-          "url": "https://www.cna.com.tw/news/afe/202612010304.aspx",
-          "publishedAt": "2026-12-01T19:25:59+08:00",
-          "verifiedAt": "2026-12-01T21:25:36+08:00"
+          "articleTitle": "陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃",
+          "url": "https://www.cna.com.tw/news/acn/202612020315.aspx",
+          "publishedAt": "2026-12-02T20:34:47+08:00",
+          "verifiedAt": "2026-12-02T22:16:38+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-01T19:36:39+08:00"
+      "latestPublishedAt": "2026-12-02T20:45:34+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "社會",
-      "title": "新莊建案連續壁坍塌釀3死重大工安事故，營造商經理20萬交保",
+      "category": "產業",
+      "title": "生策會發布醫療科技10年白皮書 盼串聯產業進軍海外",
       "summaryBullets": [
-        "新北市新莊區傳出重大工安意外，建案進行中發生連續壁坍塌，不幸造成3名施工工人死亡。",
-        "檢方複訊後，將肇事營建廠江姓經理及承包工程行陳姓負責人分別依過失致死罪嫌諭令20萬元及5萬元交保。"
+        "生策會正式發布醫療科技未來10年策略白皮書，提出以疾病需求整合產業等5大發展策略。",
+        "規劃自2027年至2036年分3階段推動，串聯國內醫療機構與科技企業。",
+        "期望協助台灣從單純的醫療科技產品供應者，轉型為提供完整疾病照護方案的國際合作夥伴。"
       ],
-      "context": "近年各地密集進行營建工程，施工安全與基礎結構穩定性成為主管機關與社會大眾關注的焦點。此次新莊建案發生的連續壁坍塌悲劇暴露出施工風險控管的漏洞，檢調單位已介入釐清責任歸屬，這也再次警示營造業在追求工進的同時，絕對不能鬆懈對工地安全防護與地質風險的評估。",
+      "context": "台灣擁有優異的資通訊與醫療水準，生策會此次推出的長期白皮書旨在結合兩大優勢產業，深化跨界合作。透過系統性布局，台灣生醫產業正積極尋求從代工與零組件供應走向高附加價值的國際醫療解決方案輸出，為未來十年產業成長尋找新引擎。",
       "sources": [
         {
           "refId": "TW-017",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "新莊新建案重大工安意外 連續壁坍塌3死 營造商經理20萬交保",
-          "url": "https://money.udn.com/money/story/5648/9913877",
-          "publishedAt": "2026-12-01T20:35:36+08:00",
-          "verifiedAt": "2026-12-01T21:25:34+08:00"
+          "articleTitle": "生策會提10年醫療科技白皮書 整合疾病照護產業進軍海外",
+          "url": "https://money.udn.com/money/story/5612/9916452",
+          "publishedAt": "2026-12-02T20:54:53+08:00",
+          "verifiedAt": "2026-12-02T22:16:36+08:00"
+        },
+        {
+          "refId": "TW-022",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "生策會提10年醫療科技白皮書 整合疾病照護產業進軍海外",
+          "url": "https://www.cna.com.tw/news/afe/202612020318.aspx",
+          "publishedAt": "2026-12-02T20:45:54+08:00",
+          "verifiedAt": "2026-12-02T22:16:37+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-01T20:35:36+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-02T20:54:53+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
       "category": "科技",
-      "title": "資策會舉辦AI Tech Day，聚焦可信任AI與實體AI技術布局",
+      "title": "將捷四磺子坪2期地熱電廠獲籌設許可 居全台最大案場",
       "summaryBullets": [
-        "資策會人工智慧研究院舉辦年度技術成果展，以「可信任AI：從資安防護到AI評測」為核心主題。",
-        "活動展現資策會在AI資安、AI Agent及實體AI等關鍵領域的技術能量，協助企業安全導入AI應用。"
+        "將捷集團宣布旗下子公司結元能源規劃的四磺子坪2期地熱電廠，正式取得能源署電業籌設許可。",
+        "該案場歷時近5年深耕開發，裝置容量達19.8MW。",
+        "此一許可讓其成為目前台灣立案中最大裝置容量的地熱發電案場。"
       ],
-      "context": "隨著生成式AI與企業數位轉型深度結合，AI系統的安全性、隱私保護與模型可解釋性已成為全球產業痛點。資策會透過此次技術成果發表，向產官學界展示我國在可信任AI評測與資安防護上的自主研發能力，有助於推動台灣企業在兼顧資安與合規的前提下，加速跨域AI應用落地。",
+      "context": "隨著淨零碳排與綠能需求日益殷切，地熱能因不受天候影響具備基載電力特性，成為台灣再生能源發展的重要方向。四磺子坪2期案場獲得籌設許可標誌著國內地熱開發邁入規模化新階段，對於提升台灣在地綠能自主性具有示範指標意義。",
       "sources": [
         {
-          "refId": "TW-009",
+          "refId": "TW-040",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "資策會 AI Tech Day 2026展現可信任技術布局與跨域應用",
-          "url": "https://money.udn.com/money/story/7307/9913992",
-          "publishedAt": "2026-12-01T20:49:14+08:00",
-          "verifiedAt": "2026-12-01T21:25:34+08:00"
+          "articleTitle": "全台最大地熱案場 將捷四磺子坪2期電廠獲籌設許可",
+          "url": "https://money.udn.com/money/story/5612/9916416",
+          "publishedAt": "2026-12-02T20:22:09+08:00",
+          "verifiedAt": "2026-12-02T22:16:37+08:00"
+        },
+        {
+          "refId": "TW-043",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "全台最大地熱案場 將捷四磺子坪2期電廠獲籌設許可",
+          "url": "https://www.cna.com.tw/news/afe/202612020312.aspx",
+          "publishedAt": "2026-12-02T20:14:40+08:00",
+          "verifiedAt": "2026-12-02T22:16:38+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-01T20:49:14+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-02T20:22:09+08:00"
     }
   ],
   "world": [
@@ -168,198 +191,203 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "國際",
-      "title": "北韓領導人金正恩抵達北京進行國是訪問，與習近平舉行首腦會談",
+      "category": "財經",
+      "title": "華爾街傳奇投資人巴菲特辭世享壽96歲 全球政商深切哀悼",
       "summaryBullets": [
-        "北韓領導人金正恩搭乘專列抵達北京，展開北韓最高領導人睽違44年的正式國是訪問。",
-        "中國國家主席習近平給予高規格接待並舉行雙邊峰會，北京官方將中朝關係定調為邁入新的歷史時期。"
+        "被譽為「投資之神」的波克夏海瑟威掌舵者華爾街傳奇投資人華倫·巴菲特安詳辭世，享壽96歲。",
+        "巴菲特生前承諾將捐出超過99%的個人財富投入慈善事業，其價值投資哲學影響數代人。",
+        "美國前總統與全球企業巨頭紛紛表達敬意，推崇其為市場恐慌時的冷靜聲音與無私奉獻的慈善家。"
       ],
-      "context": "在當前複雜的地緣政治局勢下，金正恩此次訪問北京備受國際社會矚目。分析認為，北韓在持續鞏固與北京及莫斯科戰略軸心的同時，意圖藉此拉抬對外談話籌碼。中國則透過深化中朝傳統友誼，在區域安全與未來可能的大國對話中持續發揮關鍵影響力。",
+      "context": "巴菲特的離去標誌著一個時代的結束。他以樸實無華的奧馬哈風格、長期的價值投資理念以及對慈善事業的巨大貢獻聞名於世。他生前建立的商業帝國與管理智慧不僅創造了巨大的財富，更為全球資本市場樹立了長期主義與道德標準的典範。",
       "sources": [
         {
-          "refId": "TW-031",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "金正恩抵中展開睽違44年國是訪問 北京定調中朝關係邁入新時期",
-          "url": "https://news.pts.org.tw/article/838186",
-          "publishedAt": "2026-12-01T20:30:16+08:00",
-          "verifiedAt": "2026-12-01T21:25:34+08:00"
+          "refId": "GL-011",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96 – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
+          "publishedAt": "2026-12-02T21:06:32+08:00",
+          "verifiedAt": "2026-12-02T22:16:36+08:00"
         },
         {
-          "refId": "GL-003",
+          "refId": "GL-025",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-          "publishedAt": "2026-12-01T21:07:14+08:00",
-          "verifiedAt": "2026-12-01T21:25:33+08:00"
+          "articleTitle": "“投資の神様”バフェット氏 死去 96歳 国内外から追悼",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+          "publishedAt": "2026-12-02T18:45:36+08:00",
+          "verifiedAt": "2026-12-02T22:16:39+08:00"
         },
         {
-          "refId": "GL-004",
+          "refId": "GL-063",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-          "publishedAt": "2026-12-01T20:57:05+08:00",
-          "verifiedAt": "2026-12-01T21:25:33+08:00"
-        },
-        {
-          "refId": "GL-062",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "publishedAt": "2026-12-01T09:47:24+08:00",
-          "verifiedAt": "2026-12-01T21:25:39+08:00"
+          "articleTitle": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+          "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
+          "publishedAt": "2026-12-02T08:09:36+08:00",
+          "verifiedAt": "2026-12-02T22:16:42+08:00"
         }
       ],
-      "distinctOutletCount": 4,
-      "latestPublishedAt": "2026-12-01T21:07:14+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-02T21:06:32+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "科技",
-      "title": "AI大廠Anthropic發現次世代暗號脆弱性訊號，宣佈延遲新模型開發",
+      "category": "國際",
+      "title": "金正恩歷史性國是訪問北京 習近平與其會談深化戰略合作",
       "summaryBullets": [
-        "美國AI獨角獸Anthropic發布密碼學研究，指出其開發的演算法對後量子加密標準的長期信心下降。",
-        "基於安全考量與風險預防，Anthropic宣布將先進新模型的推出時程延後，且下一款模型的預訓練至少延後6週。"
+        "北韓領導人金正恩抵達北京進行國是訪問，與中國國家主席習近平舉行高峰會談。",
+        "雙方定調今年為中朝關係具特殊重要意義年份，金正恩稱發展兩國關係為北韓首要戰略任務。",
+        "外界分析認為，金正恩此行可能意在為即將到來的第四次美朝元首會晤及地緣政治布局預作鋪路。"
       ],
-      "context": "這項研究揭示了人工智慧在密碼學與資安領域可能帶來的雙面刃效應，雖然專家強調目前尚未構成實際威脅，但已引起科技界對未來加密標準安全性的高度警惕。Anthropic主動放慢開發腳步、優先進行安全審查的舉措，也反映出頂尖AI企業在面對強大算力與潛在系統風險時，正轉趨審慎。",
+      "context": "在國際地緣政治詭譎多變之際，中朝兩國高層互動備受國際社會高度關注。雙方藉由此次會晤強調鞏固傳統友誼與維護主權安全。隨著美國總統川普動向與G20峰會鄰近，金正恩的北京行被視為平壤調整對外戰略、尋求外交籌碼的重要一環。",
       "sources": [
         {
-          "refId": "TW-008",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "憂加密方法被找出弱點 美AI大廠Anthropic延遲推新模型",
-          "url": "https://news.pts.org.tw/article/838203",
-          "publishedAt": "2026-12-01T20:50:12+08:00",
-          "verifiedAt": "2026-12-01T21:25:33+08:00"
-        },
-        {
-          "refId": "GL-050",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Anthropic says it has found potential flaws in encryption technology",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
-          "publishedAt": "2026-12-01T16:40:34+08:00",
-          "verifiedAt": "2026-12-01T21:25:37+08:00"
-        },
-        {
-          "refId": "GL-055",
+          "refId": "GL-008",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "アンソロピック 次世代暗号の脆弱性発見「現実的脅威なし」",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84366",
-          "publishedAt": "2026-12-01T14:55:00+08:00",
-          "verifiedAt": "2026-12-01T21:25:38+08:00"
+          "articleTitle": "北朝鮮キム総書記 訪中 米朝首脳会談の可能性は 専門家に聞く",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de85304",
+          "publishedAt": "2026-12-02T21:22:20+08:00",
+          "verifiedAt": "2026-12-02T22:16:37+08:00"
         },
         {
-          "refId": "GL-063",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Anthropic says it has cracked form of advanced data protection encryption",
-          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-          "publishedAt": "2026-12-01T08:00:21+08:00",
-          "verifiedAt": "2026-12-01T21:25:39+08:00"
+          "refId": "GL-026",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "金正恩訪北京會習近平 北韓官媒：共同維護主權安全",
+          "url": "https://www.cna.com.tw/news/aopl/202612020283.aspx",
+          "publishedAt": "2026-12-02T18:41:39+08:00",
+          "verifiedAt": "2026-12-02T22:16:40+08:00"
+        },
+        {
+          "refId": "GL-028",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "publishedAt": "2026-12-02T18:22:26+08:00",
+          "verifiedAt": "2026-12-02T22:16:39+08:00"
         }
       ],
-      "distinctOutletCount": 4,
-      "latestPublishedAt": "2026-12-01T20:50:12+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-02T21:22:20+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "產業",
-      "title": "受中國電動車競爭與轉型衝擊，福特汽車將結束德國百年汽車生產",
+      "category": "科技",
+      "title": "輝達執行長黃仁勳赴美議會閉門質詢 坦承部分晶片流入中國",
       "summaryBullets": [
-        "美國汽車巨擘福特宣布將關閉位於德國科隆的百年車廠，結束長達近一世紀的德國汽車製造歷史。",
-        "此波廠房關閉預計將導致約2300名員工失業，主因來自低價中國競爭壓力與電動車轉型速度放緩。"
+        "輝達執行長黃仁勳接受美國國會委員會長達數小時的閉門約談與嚴格質詢。",
+        "美國民主黨議員透露，黃仁勳在聽證會中承認確實有部分輝達先進晶片遭到轉運至中國。",
+        "多位國會議員批評其說詞閃爍並展現「故意視而不見」態度，引發市場對出口管制漏洞的強烈憂慮。"
       ],
-      "context": "歐洲傳統汽車製造業正遭遇嚴峻的結構性轉型考驗。面對中國車企以高性價比電動車積極進軍歐洲市場，加上自身電動車轉型步調面臨市場需求不如預期的挑戰，老牌車廠被迫透過產能縮編與成本撙節來止血，這也突顯出全球汽車產業供應鏈與市場版圖正經歷劇烈重組。",
+      "context": "此事件凸顯了美國對人工智慧關鍵技術與半導體出口管制的嚴厲審查態度。隨著輝達先進晶片透過各種管道流入中國市場的爭議持續發酵，華府正加大對科技巨頭合規審查的壓力，這不僅牽動美中科技戰的走向，也對全球AI供應鏈帶來不確定性。",
       "sources": [
         {
-          "refId": "GL-005",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Ford to end German car production after nearly a century",
-          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
-          "publishedAt": "2026-12-01T20:52:57+08:00",
-          "verifiedAt": "2026-12-01T21:25:33+08:00"
+          "refId": "GL-019",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "publishedAt": "2026-12-02T20:06:30+08:00",
+          "verifiedAt": "2026-12-02T22:16:37+08:00"
+        },
+        {
+          "refId": "GL-024",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+          "publishedAt": "2026-12-02T18:51:48+08:00",
+          "verifiedAt": "2026-12-02T22:16:39+08:00"
+        },
+        {
+          "refId": "GL-031",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國",
+          "url": "https://www.cna.com.tw/news/aopl/202612020266.aspx",
+          "publishedAt": "2026-12-02T17:47:02+08:00",
+          "verifiedAt": "2026-12-02T22:16:40+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-01T20:52:57+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-02T20:06:30+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "財經",
-      "title": "歐元區製造業創四年半來最快成長速度，通膨率回落至百分之三點七",
+      "category": "國際",
+      "title": "英國遭遇惡性AI網路攻擊 官員建議民眾預備第二個銀行帳戶",
       "summaryBullets": [
-        "最新調查顯示，受國防與AI相關支出帶動，歐元區11月製造業活動擴張速度創下四年半來新高。",
-        "同時間，歐元區整體通膨率進一步滑落至3.7%，顯示經濟活動回溫與物價壓力緩解出現正面訊號。"
+        "英國政府部門與福利系統日前遭到具備AI技術的高強度網路攻擊，導致部分線上服務暫時癱瘓。",
+        "英國內閣人工智慧大臣公開呼籲民眾，為防範未來可能發生的網路癱瘓危機，應考慮開立第二個銀行帳戶作為預防措施。",
+        "此事件引發英政壇對基礎設施資安防護及人工智慧安全風險的強烈重視與辯論。"
       ],
-      "context": "在經歷長時間的升息循環與經濟停滯風險後，歐元區製造業展現出乎預期的復甦動能。國防支出增加與AI科技基礎設施投資成為主要的成長引擎，加上通膨降溫讓歐洲央行在貨幣政策的調控上擁有更多彈性，為歐洲經濟注入一劑強心針。",
+      "context": "這起由AI驅動的網攻事件凸顯了先進國家數位化基礎設施的高度脆弱性。英國政府高層罕見公開建議公民分散金融風險，反映出混合戰與網路恐攻已從企業層面擴大至國家整體安全與民生經濟的重大威脅，歐洲各國正全面檢討其關鍵資訊系統的防禦韌性。",
       "sources": [
         {
-          "refId": "GL-009",
+          "refId": "GL-003",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Open second bank account in case of cyber shutdown, Britons told",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o",
+          "publishedAt": "2026-12-02T21:59:59+08:00",
+          "verifiedAt": "2026-12-02T22:16:36+08:00"
+        },
+        {
+          "refId": "GL-046",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "British factories boosted by spending on AI and defence, survey shows - business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-          "publishedAt": "2026-12-01T20:32:56+08:00",
-          "verifiedAt": "2026-12-01T21:25:34+08:00"
+          "articleTitle": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+          "publishedAt": "2026-12-02T15:00:26+08:00",
+          "verifiedAt": "2026-12-02T22:16:40+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-01T20:32:56+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-02T21:59:59+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "國際",
-      "title": "加拿大政府遭受疑似AI輔助網路攻擊，警告部分公部門網站可能離線",
+      "title": "巴布亞紐幾內亞國會正式否決 拒絕布干維爾自治區獨立公投",
       "summaryBullets": [
-        "加拿大政府表示，其數位網路在日前偵測到未經授權的異常活動，且明顯涉及人工智慧工具的應用。",
-        "為防範後續風險，官方已發出安全警告，指出部分公共網站與數位服務可能會暫時性下線。"
+        "巴布亞紐幾內亞國會以81票對25票的懸殊結果，正式拒絕承認布干維爾自治區的獨立公投結果。",
+        "布干維爾居民曾在2019年的非具約束力公投中，以高達97.7%的壓倒性票數贊成獨立。",
+        "由於公投結果依法須獲得國會四分之三議員支持才能生效，此次投票受挫讓該地區長達數十年的獨立追求遭遇重大阻礙。"
       ],
-      "context": "隨著駭客組織與惡意行為者越來越常利用生成式AI工具來自動化搜尋系統漏洞及發動網路攻擊，政府機關與關鍵基礎設施的資安防護面臨前所未有的挑戰。加拿大此次公開示警並採取預防性離線措施，凸顯出國家級資安防禦正全面升級，防範AI驅動的網路威脅已成全球當務之急。",
+      "context": "這場投票被視為南太平洋地緣政治與國家統一的重要分水嶺。布干維爾長期尋求脫離巴布亞紐幾內亞獨立，但中央政府基於國家完整與資源分配考量予以否決。此決定不僅牽動當地政局穩定，也引發國際社會對區域分離主義與太平洋島國安全情勢的關注。",
       "sources": [
         {
-          "refId": "GL-006",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Canada warns some public websites may go offline after AI cyber threats",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
-          "publishedAt": "2026-12-01T20:44:26+08:00",
-          "verifiedAt": "2026-12-01T21:25:34+08:00"
+          "refId": "GL-037",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "布干維爾獨立受挫 巴布亞紐幾內亞國會不承認公投結果",
+          "url": "https://www.cna.com.tw/news/aopl/202612020244.aspx",
+          "publishedAt": "2026-12-02T17:15:13+08:00",
+          "verifiedAt": "2026-12-02T22:16:40+08:00"
         },
         {
           "refId": "GL-056",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "Canadian government detects suspected AI-assisted cyberattack",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-          "publishedAt": "2026-12-01T14:21:51+08:00",
-          "verifiedAt": "2026-12-01T21:25:38+08:00"
-        },
-        {
-          "refId": "GL-060",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-          "publishedAt": "2026-12-01T11:19:08+08:00",
-          "verifiedAt": "2026-12-01T21:25:38+08:00"
+          "articleTitle": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+          "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+          "publishedAt": "2026-12-02T12:11:43+08:00",
+          "verifiedAt": "2026-12-02T22:16:41+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-01T20:44:26+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-02T17:15:13+08:00"
     }
   ]
 }
