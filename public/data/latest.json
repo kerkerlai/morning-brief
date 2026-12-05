@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-04",
-  "editionLabel": "2026年12月4日 週五",
-  "generatedAt": "2026-12-04T19:10:43+08:00",
+  "editionDate": "2026-12-05",
+  "editionLabel": "2026年12月5日 週六",
+  "generatedAt": "2026-12-05T11:42:18+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 210,
-    "totalVerifiedUrls": 210,
+    "totalCandidatesFetched": 208,
+    "totalVerifiedUrls": 208,
     "feedCount": 17
   },
   "taiwan": [
@@ -15,179 +15,175 @@
       "rank": 1,
       "region": "taiwan",
       "category": "科技",
-      "title": "台積電斥資18.8億美元結盟Sony 在日合資攻影像感測器",
+      "title": "台積電亞利桑那新廠擴建動土 川普親赴致詞稱最大工業投資",
       "summaryBullets": [
-        "經濟部投資審議會核准台積電以2820億日圓（約18.8億美元）與Sony合資設立日本新公司。",
-        "該合資案專注於高階影像感測器的研發與製造業務，持續深化台日半導體關鍵技術鏈結。"
+        "台積電美國亞利桑那州Fab21 P5新廠舉行擴建動土典禮，董事長魏哲家強調受AI強勁需求帶動，產能持續供不應求。",
+        "美國總統川普出席動土並盛讚此案為美國史上最大工業投資；蘋果、超微、博通與高通等高層齊聚，積極爭取晶圓產能。",
+        "台積電澄清在美累計投資額仍為2,650億美元，現場並未隨川普喊價提高至3,650億美元。"
       ],
-      "context": "此項對外投資案由經濟部投審會正式核准，為台積電在日本布局成熟與特殊製程的重要一步。透過與影像感測晶片巨頭Sony深化合作，台積電不僅能鎖定車用與消費電子感測模組的代工訂單，更強化了雙方在先進封裝與特殊晶片技術上的互補結構，為後續車載與物聯網晶片產能提供穩定支撐。",
-      "sources": [
-        {
-          "refId": "TW-040",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "台積電獲准赴日投資18.8億美元 與Sony合攻影像感測器",
-          "url": "https://money.udn.com/money/story/5612/9920717",
-          "publishedAt": "2026-12-04T17:09:00+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
-        },
-        {
-          "refId": "TW-045",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "台積電獲准赴日投資18.8億美元 與Sony合攻影像感測器",
-          "url": "https://www.cna.com.tw/news/afe/202612040198.aspx",
-          "publishedAt": "2026-12-04T16:58:00+08:00",
-          "verifiedAt": "2026-12-04T19:06:35+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-04T17:09:00+08:00"
-    },
-    {
-      "id": "tw-2",
-      "rank": 2,
-      "region": "taiwan",
-      "category": "產業",
-      "title": "美光桃園廠勞資調解三度破局 資方祭高額獎酬籲下週初回覆",
-      "summaryBullets": [
-        "美光與桃園工會召開第3次調解仍未獲共識，美光要求工會於12月7日前回覆最新獎酬方案。",
-        "美光提出逾八成員工總薪酬有機會增至近2.7倍之新制，工會則預告7日起赴市府前絕食抗議。"
-      ],
-      "context": "記憶體大廠美光在台擴產關鍵期面臨內部勞資對立，工會不滿資方溝通機制並抗議關係企業工會申請受阻；資方則釋出產線人員總薪酬上看200萬、工程師最高可達600萬元的留才條件以利發放首季利潤獎金。雙方將於12月18日舉行第四次調解，後續衝突是否波及記憶體廠區排班與產能調度值得密切關注。",
-      "sources": [
-        {
-          "refId": "TW-016",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "美光勞資調解再破局 提獎酬新方案、八成員工總薪酬有望增至2.7倍",
-          "url": "https://money.udn.com/money/story/5612/9920870",
-          "publishedAt": "2026-12-04T18:17:36+08:00",
-          "verifiedAt": "2026-12-04T19:06:33+08:00"
-        },
-        {
-          "refId": "TW-022",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "美光勞資爭議3度協調 工會修正10點內容",
-          "url": "https://news.pts.org.tw/article/838589",
-          "publishedAt": "2026-12-04T17:56:48+08:00",
-          "verifiedAt": "2026-12-04T19:06:33+08:00"
-        },
-        {
-          "refId": "TW-071",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
-          "url": "https://technews.tw/2026/12/04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations/",
-          "publishedAt": "2026-12-04T15:50:56+08:00",
-          "verifiedAt": "2026-12-04T19:06:36+08:00"
-        }
-      ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-04T18:17:36+08:00"
-    },
-    {
-      "id": "tw-3",
-      "rank": 3,
-      "region": "taiwan",
-      "category": "民生",
-      "title": "普栓達健保砍價七成引基層反彈 藥界憂明年元旦爆缺藥潮",
-      "summaryBullets": [
-        "預防中風重要用藥普栓達健保給付大砍近7成，社區藥局反映單盒恐面臨1400元虧損壓力。",
-        "立委要求建立價差補償機制；健保署則強調今年調整金額與項目創歷年新低，不敷成本可申復。"
-      ],
-      "context": "預防中風抗凝血藥品「普栓達」遭健保大規模砍價，引發基層藥局擔憂庫存大幅跌價而趨向保守進藥，甚至影響慢性病患領藥穩定度。雖然健保署指出藥價調整為依法行政且今年整體調整額度低於往年，但醫藥界呼籲未來應提早三個月預告並落實補償措施，以防醫療院所與藥局出現結構性缺藥斷鏈。",
-      "sources": [
-        {
-          "refId": "TW-007",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "普栓達砍價7成藥界苦 健保署：明年才暫停藥價調查、砍價項目今年創低",
-          "url": "https://money.udn.com/money/story/7307/9920823",
-          "publishedAt": "2026-12-04T18:38:22+08:00",
-          "verifiedAt": "2026-12-04T19:06:33+08:00"
-        },
-        {
-          "refId": "TW-074",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "預防中風藥普栓達健保價砍7成 2027年1月初恐缺藥",
-          "url": "https://www.cna.com.tw/news/ahel/202612040164.aspx",
-          "publishedAt": "2026-12-04T15:40:47+08:00",
-          "verifiedAt": "2026-12-04T19:06:37+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-04T18:38:22+08:00"
-    },
-    {
-      "id": "tw-4",
-      "rank": 4,
-      "region": "taiwan",
-      "category": "科技",
-      "title": "高通斥資25.74億收購見臻科技 布局智慧眼動追蹤研發",
-      "summaryBullets": [
-        "投審會核准美商高通以約25.74億元新台幣取得台灣新創見臻科技全數股權。",
-        "高通將藉此跨足眼動追蹤模組與演算法設計，深耕次世代擴增實境與智慧裝置平台。"
-      ],
-      "context": "見臻科技為台灣在視線追蹤技術領域極具代表性的微型化模組新創，本次獲晶片設計龍頭高通全資收購，反映全球科技巨頭在穿戴裝置、AI邊緣運算與空間運算人機介面的戰略布局。投審會的通過顯示外資對台灣本土精密感知與演算法研發技術之高度肯定。",
-      "sources": [
-        {
-          "refId": "TW-027",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "投審會核准高通25.74億收購見臻科技 布局眼動追蹤技術",
-          "url": "https://money.udn.com/money/story/5612/9920796",
-          "publishedAt": "2026-12-04T17:37:20+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
-        },
-        {
-          "refId": "TW-031",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "投審會核准高通25.74億收購見臻科技 布局眼動追蹤技術",
-          "url": "https://www.cna.com.tw/news/afe/202612040224.aspx",
-          "publishedAt": "2026-12-04T17:29:57+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-04T17:37:20+08:00"
-    },
-    {
-      "id": "tw-5",
-      "rank": 5,
-      "region": "taiwan",
-      "category": "產業",
-      "title": "中鋼開出明年首季平高盤 國際成本推升汽車用鋼每噸漲500元",
-      "summaryBullets": [
-        "中鋼開出明年1月及第1季盤價，多數鋼品維持平盤，僅4項產品每公噸調升300至500元。",
-        "月盤熱軋鋼捲調漲300元，季盤鍍鋅品項漲300元、汽車用料則每公噸調升500元。"
-      ],
-      "context": "考量全球鋼市復甦節奏、下游加工廠年末庫存水位及原料煉鋼成本，中鋼以平高盤定調新一季盤價。汽車用鋼調漲反映出車用精密鋼材需求的相對韌性，而多數品項持平則有助於穩定國內用鋼產業競爭力，後續觀察重點在於全球基礎建設與終端製造業景氣回溫力道。",
+      "context": "台積電加速布局先進製程海外版圖，美國鳳凰城廠區成為支撐全球AI與高效能運算晶片供應鏈的核心支柱。在美中科技對抗與半導體在地化政策推動下，美國政府高度重視該案進展，然而面對地緣政治喊話與擴建資本支出壓力，台積電在維持穩健資本分配的同時，也展現出對全球客戶晶片供應的主導權。",
       "sources": [
         {
           "refId": "TW-020",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "中鋼明年元月及首季多品項維持平盤 汽車鋼材漲500元",
-          "url": "https://money.udn.com/money/story/5612/9920836",
-          "publishedAt": "2026-12-04T18:00:59+08:00",
-          "verifiedAt": "2026-12-04T19:06:33+08:00"
+          "articleTitle": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
+          "url": "https://money.udn.com/money/story/5612/9921675",
+          "publishedAt": "2026-12-05T10:22:07+08:00",
+          "verifiedAt": "2026-12-05T11:41:18+08:00"
         },
         {
           "refId": "TW-023",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "中鋼明年元月及首季多品項維持平盤 汽車鋼材漲500元",
-          "url": "https://www.cna.com.tw/news/afe/202612040232.aspx",
-          "publishedAt": "2026-12-04T17:52:14+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
+          "articleTitle": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
+          "url": "https://www.cna.com.tw/news/aopl/202612050037.aspx",
+          "publishedAt": "2026-12-05T10:15:10+08:00",
+          "verifiedAt": "2026-12-05T11:41:20+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-04T18:00:59+08:00"
+      "latestPublishedAt": "2026-12-05T10:22:07+08:00"
+    },
+    {
+      "id": "tw-2",
+      "rank": 2,
+      "region": "taiwan",
+      "category": "財經",
+      "title": "台灣主權基金草案年底出爐 產學聚焦戰略資源與治理機制",
+      "summaryBullets": [
+        "面對全球供應鏈重組及各國搶奪關鍵戰略資產，台灣主權基金草案預計將於今年底前正式出爐。",
+        "該基金戰略方向擬聚焦海外關鍵能源、稀土戰略物資獲取，以及海外通路購併，以鞏固台灣優勢產業。",
+        "學者指出主權基金有助國家長線戰略布局，但必須建立高度透明的治理架構並妥善控管跨境投資風險。"
+      ],
+      "context": "隨著各國加速以國家資本介入關鍵產業供應鏈，台灣研擬設立主權基金引發各界高度關注。如何借鏡國際經驗、在維持央行外匯存底流動性與安全性的前提下，兼顧國家戰略韌性與資本投資報酬，並建立獨立專業的治理制度，將是立法院與財經部會後續審議的重要焦點。",
+      "sources": [
+        {
+          "refId": "TW-003",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "搶稀土能源、併海外通路 台灣主權基金操盤戰略與挑戰一次看",
+          "url": "https://money.udn.com/money/story/5612/9921804",
+          "publishedAt": "2026-12-05T11:13:12+08:00",
+          "verifiedAt": "2026-12-05T11:41:17+08:00"
+        },
+        {
+          "refId": "TW-005",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "搶稀土能源、併海外通路 台灣主權基金操盤戰略與挑戰一次看",
+          "url": "https://www.cna.com.tw/news/afe/202612050067.aspx",
+          "publishedAt": "2026-12-05T11:07:13+08:00",
+          "verifiedAt": "2026-12-05T11:41:18+08:00"
+        }
+      ],
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-05T11:13:12+08:00"
+    },
+    {
+      "id": "tw-3",
+      "rank": 3,
+      "region": "taiwan",
+      "category": "市場",
+      "title": "盤中零股交易新制12月7日上路 委託與撮合時間雙雙提前",
+      "summaryBullets": [
+        "台灣證券交易所優化盤中零股交易制度，委託申報開始時間由上午9時提前至8時30分。",
+        "首次撮合開盤時間由上午9時10分提前至9時整，正式與整股交易時間同步接軌。",
+        "證交所期盼透過撮合時程提前，提升零股交易效率並滿足小資族與年輕投資人的盤中配置需求。"
+      ],
+      "context": "台股盤中零股交易上線以來大幅降低青年與散戶參與資本市場的門檻，成為台股活化流動性的重要機制。此次撮合機制全面提早，使零股與整股能在開盤第一時間反映市場資訊，減少價差扭曲並擴大盤中流動性，進一步推動台股交易機制朝國際標準靠攏。",
+      "sources": [
+        {
+          "refId": "TW-028",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "盤中零股新制7日上路 提前上午8時30分委託、9時開盤",
+          "url": "https://money.udn.com/money/story/5612/9921602",
+          "publishedAt": "2026-12-05T09:45:50+08:00",
+          "verifiedAt": "2026-12-05T11:41:19+08:00"
+        },
+        {
+          "refId": "TW-029",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "盤中零股新制7日上路 提前上午8時30分委託、9時開盤",
+          "url": "https://www.cna.com.tw/news/afe/202612050029.aspx",
+          "publishedAt": "2026-12-05T09:34:52+08:00",
+          "verifiedAt": "2026-12-05T11:41:20+08:00"
+        }
+      ],
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-05T09:45:50+08:00"
+    },
+    {
+      "id": "tw-4",
+      "rank": 4,
+      "region": "taiwan",
+      "category": "政策",
+      "title": "癌症新藥基金延伸給付 健保署預估每年逾萬名病患受惠",
+      "summaryBullets": [
+        "健保署自12月1日起大幅放寬肺癌與乳癌新藥給付，給付範圍正式延伸至早期癌症治療階段。",
+        "健康台灣推動委員會副召集人陳志鴻指出，今年癌症新藥基金規模達100億元，明年將再編列60億元。",
+        "擴大給付預估每年將新增約1萬名病患受惠，大幅減輕罹癌病友家庭在自費昂貴新藥上的沉重財務負擔。"
+      ],
+      "context": "台灣邁向超高齡化社會，癌症連續數十年蟬聯國人死因首位。過去許多突破性癌症新藥因昂貴而難以迅速納入健保，導致早期治療黃金期錯失。行政院透過設立專項癌症新藥基金並擴大適應症範疇，有助於加速創新醫療科技落地並降低因病致貧的社會成本。",
+      "sources": [
+        {
+          "refId": "TW-011",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "癌症新藥擴大給付 陳志鴻：估每年新增萬人受惠",
+          "url": "https://money.udn.com/money/story/7307/9921719",
+          "publishedAt": "2026-12-05T10:45:44+08:00",
+          "verifiedAt": "2026-12-05T11:41:18+08:00"
+        },
+        {
+          "refId": "TW-015",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "癌症新藥擴大給付 陳志鴻：估每年新增萬人受惠",
+          "url": "https://www.cna.com.tw/news/ahel/202612050047.aspx",
+          "publishedAt": "2026-12-05T10:38:31+08:00",
+          "verifiedAt": "2026-12-05T11:41:19+08:00"
+        }
+      ],
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-05T10:45:44+08:00"
+    },
+    {
+      "id": "tw-5",
+      "rank": 5,
+      "region": "taiwan",
+      "category": "政策",
+      "title": "政院強化中小微企業支援 明年起每年常態挹注250億元",
+      "summaryBullets": [
+        "總統賴清德宣布，配合520提出的千億成長基金，明年起每年將常態挹注約250億元協助中小微企業。",
+        "政府將透過推動「AI新十大建設」與企業支持方案，重點輔導企業落實數位轉型與淨零碳排升級。",
+        "政策旨在協助內需型服務業與連鎖加盟品牌跨越轉型門檻，深化國際經貿接軌並布局全球市場。"
+      ],
+      "context": "台灣中小微企業占全體企業九成以上，更是就業市場與社會穩定的主力。但在全球淨零碳排要求與AI技術浪潮夾擊下，中小企業面臨沉重的資本與技術落差。政府制度化編列預算提供轉型輔導基金，將直接影響台灣內需服務業與傳產供應鏈的長期生存競爭力。",
+      "sources": [
+        {
+          "refId": "TW-002",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
+          "url": "https://news.pts.org.tw/article/838735",
+          "publishedAt": "2026-12-05T11:17:19+08:00",
+          "verifiedAt": "2026-12-05T11:41:17+08:00"
+        },
+        {
+          "refId": "TW-062",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "賴總統挺中小微企業 明年起每年挹注約250億元",
+          "url": "https://www.cna.com.tw/news/aipl/202612040302.aspx",
+          "publishedAt": "2026-12-04T21:51:49+08:00",
+          "verifiedAt": "2026-12-05T11:41:26+08:00"
+        }
+      ],
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-05T11:17:19+08:00"
     }
   ],
   "world": [
@@ -196,206 +192,175 @@
       "rank": 1,
       "region": "world",
       "category": "科技",
-      "title": "黃仁勳赴美參院聽證會 坦言晶片遭走私銷往中國引國安質疑",
+      "title": "輝達涉出口管制延後遞交財報 執行長黃仁勳國會作證掀波",
       "summaryBullets": [
-        "輝達執行長黃仁勳出席美參院聽證會，首次承認旗下高階AI晶片曾遭非法走私流入中國境內。",
-        "美參議員強烈質疑晶片外流與資安風險，馬斯克則批評國會聽證會淪為製造話題的作秀行動。"
+        "晶片巨擘輝達宣布因董事會正調查執行長黃仁勳與公司可能違反出口管制情事，延後向美SEC提交季度財報，股價重挫近8%。",
+        "美國國會公布黃仁勳長達253頁閉門作證逐字稿，內容詳審先進AI晶片轉運中國及黃仁勳私人關係等國安隱憂。",
+        "市場對半導體監管收緊與調查擴大產生強烈避險情緒，拖累那斯達克指數與整體AI科技股同步大幅修正。"
       ],
-      "context": "美國國會兩黨對半導體輸往中國的防堵力道急遽升級，輝達在美國出口管制與全球商業市場之間的平衡面臨嚴峻挑戰。黃仁勳在聽證會上面臨個人私德與晶片出口漏洞的嚴厲質問，此事件不僅凸顯美中科技圍堵政策在實務執行上的盲點，也加劇市場對AI供應鏈未來面臨更嚴苛出口管制的擔憂。",
+      "context": "輝達作為全球生成式AI運算的核心硬體霸主，其一舉一動牽動整體科技股與地緣政治神經。美國國會跨黨派對高階半導體流入中國展開嚴格審查，加上公司治理內部統制出現延遲疑慮，顯示在美中科技圍堵的大架構下，跨國晶片巨頭面臨前所未有的國安與法規合規壓力。",
       "sources": [
         {
-          "refId": "TW-067",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看",
-          "url": "https://news.pts.org.tw/article/838614",
-          "publishedAt": "2026-12-04T16:08:33+08:00",
-          "verifiedAt": "2026-12-04T19:06:36+08:00"
-        },
-        {
-          "refId": "TW-070",
+          "refId": "GL-015",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題",
-          "url": "https://www.cna.com.tw/news/aopl/202612040168.aspx",
-          "publishedAt": "2026-12-04T15:51:56+08:00",
-          "verifiedAt": "2026-12-04T19:06:37+08:00"
+          "articleTitle": "黃仁勳眾院作證逐字稿253頁 揭隨川普訪中後曾見黃樂",
+          "url": "https://www.cna.com.tw/news/aopl/202612050035.aspx",
+          "publishedAt": "2026-12-05T10:12:06+08:00",
+          "verifiedAt": "2026-12-05T11:41:20+08:00"
         },
         {
-          "refId": "GL-030",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-          "publishedAt": "2026-12-04T15:16:32+08:00",
-          "verifiedAt": "2026-12-04T19:06:36+08:00"
-        },
-        {
-          "refId": "GL-063",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-          "publishedAt": "2026-12-04T03:17:02+08:00",
-          "verifiedAt": "2026-12-04T19:06:38+08:00"
+          "refId": "GL-004",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+          "publishedAt": "2026-12-05T11:20:14+08:00",
+          "verifiedAt": "2026-12-05T11:41:18+08:00"
         }
       ],
-      "distinctOutletCount": 4,
-      "latestPublishedAt": "2026-12-04T16:08:33+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-05T11:20:14+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
       "category": "財經",
-      "title": "OECD上修今年全球經濟成長至3.2% 警示AI泡沫與中東衝突風險",
+      "title": "美11月非農就業意外萎縮 聯準會利率決策前經濟雜音驟升",
       "summaryBullets": [
-        "OECD將今年全球經濟成長率預估上修至3.2%，指出多國經濟擴張展現強大韌性。",
-        "報告同時示警AI資產估值過高恐引發市場修正風險，且能源成本與地緣政治依然構成通膨威脅。"
+        "美國11月非農就業人口意外減少6,000人，遠低於市場原先預估的新增9萬人，引發市場對勞動市場降溫的憂慮。",
+        "數據公布時機適逢聯準會即將召開貨幣政策會議前夕，凸顯美國高利率環境對實體就業造成的累積壓力。",
+        "避險情緒促使美股與原油價格承壓下挫，金融市場對降息路徑與經濟放緩風險的重新定價趨於劇烈。"
       ],
-      "context": "經濟合作暨發展組織（OECD）發布最新經濟展望，儘管全球面臨中東戰事能源波動與貿易摩擦，整體經濟表現仍優於原先悲觀預期。然而，OECD特別強調人工智慧題材推升的金融估值若無法兌現回報，市場恐面臨劇烈資產重估，各國央行在降息節奏與防範通膨反撲之間仍需保持高度警戒。",
+      "context": "就業市場數據一向是聯準會評估降息節奏與軟著陸前景的關鍵核心。在經歷長期的緊縮週期後，非農數據由正轉負為勞動市場敲響警鐘，市場預期聯準會內部鷹鴿兩派將在即將登場的利率決策會議上激烈角力，後續將牽動全球股匯市與資金流向。",
       "sources": [
         {
-          "refId": "GL-001",
+          "refId": "GL-054",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "OECD upgrades UK growth outlook but says inflation risks remain",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-          "publishedAt": "2026-12-04T18:51:22+08:00",
-          "verifiedAt": "2026-12-04T19:06:32+08:00"
+          "articleTitle": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+          "publishedAt": "2026-12-04T22:59:42+08:00",
+          "verifiedAt": "2026-12-05T11:41:25+08:00"
         },
         {
-          "refId": "GL-002",
+          "refId": "TW-046",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美伊戰爭能源衝擊下 OECD仍上修今年全球經濟成長至3.2%",
-          "url": "https://www.cna.com.tw/news/aopl/202612040252.aspx",
-          "publishedAt": "2026-12-04T18:50:58+08:00",
-          "verifiedAt": "2026-12-04T19:06:33+08:00"
-        },
-        {
-          "refId": "GL-003",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "World economy at risk of AI-driven market crash, OECD warns; encryption fears hurt bitcoin – business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-          "publishedAt": "2026-12-04T18:47:19+08:00",
-          "verifiedAt": "2026-12-04T19:06:32+08:00"
+          "articleTitle": "股市受挫及年末交投清淡構成壓力 油價跌",
+          "url": "https://www.cna.com.tw/news/afe/202612050008.aspx",
+          "publishedAt": "2026-12-05T05:23:02+08:00",
+          "verifiedAt": "2026-12-05T11:41:25+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-04T18:51:22+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-05T05:23:02+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "科技",
-      "title": "OpenAI第4季營收未達內部標的 引發AI科技股獲利擔憂而走跌",
+      "category": "國際",
+      "title": "中資駭客疑以先進AI入侵美機構 中情局與聯邦調查局在列",
       "summaryBullets": [
-        "外媒報導OpenAI第四季營收成長放緩，未能達到公司內部設定的營運目標。",
-        "市場對人工智慧商業化變現速度產生疑慮，衝擊亞洲與全球科技股的反彈行情。"
+        "美媒披露中資相關駭客集團近期疑似運用先進人工智慧工具，接連侵入中情局（CIA）、聯邦調查局（FBI）及農業部等機關。",
+        "美國政府官員評估這類攻擊顯示網路戰技術正在質變，AI已成為國家級駭客發動高度複雜滲透的新興武器。",
+        "中國官方維持一貫否認態度，但相關事件已促使美方資安情報體系全面拉高防禦警戒。"
       ],
-      "context": "OpenAI作為本輪生成式AI浪潮的領頭羊，其營收未達標的消息迅速打擊投資人信心，使市場對高昂伺服器算力投資與實際營收轉化率的落差重新產生檢視。隨著OpenAI傳出籌備IPO上市，獲利模式的可持續性與企業端導入成本效益，正成為左右全球科技板塊估值的關鍵焦點。",
+      "context": "地緣政治對抗已全面延伸至網路空間與演算法層次。國家級駭客利用AI模型大幅降低網路滲透門檻、提高攻擊隱蔽性，並直接鎖定美國最高層級情報與安全機構，標誌著美中戰略角力已進入AI軍備競賽與關鍵基礎設施資安攻防的新階段。",
       "sources": [
         {
-          "refId": "TW-030",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "華爾街日報：OpenAI第4季營收低於內部目標",
-          "url": "https://www.cna.com.tw/news/aopl/202612040225.aspx",
-          "publishedAt": "2026-12-04T17:29:59+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
+          "refId": "GL-003",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "CIAやFBIへのサイバー攻撃 中国系ハッカー集団関与か 米紙報道",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86721",
+          "publishedAt": "2026-12-05T11:30:00+08:00",
+          "verifiedAt": "2026-12-05T11:41:18+08:00"
         },
         {
-          "refId": "GL-024",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "publishedAt": "2026-12-04T17:02:39+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
+          "refId": "GL-019",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "中資駭客據稱利用AI入侵美國機構 中情局與FBI赫然在列",
+          "url": "https://www.cna.com.tw/news/aopl/202612050030.aspx",
+          "publishedAt": "2026-12-05T09:41:55+08:00",
+          "verifiedAt": "2026-12-05T11:41:20+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-04T17:29:59+08:00"
+      "latestPublishedAt": "2026-12-05T11:30:00+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
       "category": "國際",
-      "title": "俄羅斯西部機密核設施突發火災釀5死 當局宣稱無輻射外洩風險",
+      "title": "俄造假英法領袖通話記錄 英法譴責莫斯科藉偽資訊阻撓和談",
       "summaryBullets": [
-        "俄羅斯閉鎖城市薩羅夫的機密核研究中心發生火災事故，官方證實造成5人死亡。",
-        "俄國國營媒體與地方政府對外強調事故已被控制，對周邊居民環境及生態無輻射外洩威脅。"
+        "俄羅斯當局公開一份指稱英法兩國領袖密謀延長烏克蘭戰事的通話逐字稿，並為此正式召見英法大使。",
+        "英國與法國政府同步嚴厲駁斥該通話記錄純屬偽造，痛批莫斯科使出「新下限」拖延戰術轉移和平談判焦點。",
+        "外交官員分析俄方此舉旨在分化西方盟友對烏克蘭的軍事與外交支持，並打擊國際社會推動停火的努力。"
       ],
-      "context": "薩羅夫市（Sarov）為俄羅斯重要的核物理與武器研發重鎮，屬於高度保密的軍事科研禁區。在俄烏戰事延燒且烏克蘭持續對俄境內軍工設施發動無人機深處打擊之際，這起重大傷亡事件引發國際地緣政治與核安全監控機構的高度關注，後續調查與設施安全備受考驗。",
+      "context": "俄烏戰爭陷入漫長消耗戰之際，外交博弈與資訊戰愈演愈烈。俄羅斯透過釋出偽造的元首通話文件製造假象，意圖裂解歐盟與北約內部的團結；英法兩國迅速且強烈反擊，突顯西方國家在應對俄羅斯混合戰與認知作戰上的高度防禦姿態。",
       "sources": [
         {
-          "refId": "GL-007",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "“ロシア西部の核関連施設で火災 5人死亡” 国営通信",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536",
-          "publishedAt": "2026-12-04T18:28:00+08:00",
-          "verifiedAt": "2026-12-04T19:06:33+08:00"
+          "refId": "GL-010",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "英法批俄造假領袖通話逐字稿 藉機阻撓烏克蘭和談",
+          "url": "https://www.cna.com.tw/news/aopl/202612050044.aspx",
+          "publishedAt": "2026-12-05T10:26:25+08:00",
+          "verifiedAt": "2026-12-05T11:41:19+08:00"
         },
         {
-          "refId": "GL-020",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Five dead in serious incident at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
-          "publishedAt": "2026-12-04T17:21:24+08:00",
-          "verifiedAt": "2026-12-04T19:06:34+08:00"
-        }
-      ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-04T18:28:00+08:00"
-    },
-    {
-      "id": "world-5",
-      "rank": 5,
-      "region": "world",
-      "category": "政經",
-      "title": "流亡西班牙逾兩年 委內瑞拉反對派大選勝選人岡薩雷斯返國",
-      "summaryBullets": [
-        "被國際廣泛承認贏得2024年委內瑞拉總統大選的岡薩雷斯，流亡西班牙兩年多後正式返回首都。",
-        "岡薩雷斯曾遭馬杜洛政權發布通緝，其突襲返國使委內瑞拉國內政局再度陷入高度緊張。"
-      ],
-      "context": "委內瑞拉在爭議性大選後，馬杜洛政權長期遭受西方國家經濟制裁與合法性質疑，反對派領袖岡薩雷斯選擇結束流亡返國，直接向現有政權施加政治壓力。現階段馬杜洛當局是否會實施拘捕或採取法律打壓，將成為左右拉美地緣政局穩定與委國能源出口政策的重要轉折點。",
-      "sources": [
-        {
-          "refId": "GL-036",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-          "publishedAt": "2026-12-04T14:32:22+08:00",
-          "verifiedAt": "2026-12-04T19:06:37+08:00"
-        },
-        {
-          "refId": "GL-038",
+          "refId": "GL-013",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "亡命のベネズエラ野党大統領候補が帰国 政権側の対応焦点",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86262",
-          "publishedAt": "2026-12-04T14:12:00+08:00",
-          "verifiedAt": "2026-12-04T19:06:37+08:00"
+          "articleTitle": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+          "publishedAt": "2026-12-05T10:15:00+08:00",
+          "verifiedAt": "2026-12-05T11:41:19+08:00"
         },
         {
           "refId": "GL-044",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Exiled opposition leader Edmundo González returns to Venezuela",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
-          "publishedAt": "2026-12-04T12:22:31+08:00",
-          "verifiedAt": "2026-12-04T19:06:37+08:00"
+          "articleTitle": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+          "publishedAt": "2026-12-05T02:34:47+08:00",
+          "verifiedAt": "2026-12-05T11:41:25+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-04T14:32:22+08:00"
+      "latestPublishedAt": "2026-12-05T10:26:25+08:00"
+    },
+    {
+      "id": "world-5",
+      "rank": 5,
+      "region": "world",
+      "category": "市場",
+      "title": "日本出境退稅新制首月衝擊 百貨銷售下滑引發外國旅客反彈",
+      "summaryBullets": [
+        "日本於11月1日起全面改採出境時退稅新制，上路滿月即對零售業造成衝擊，六大百貨公司中有四家業績較去年同期下滑。",
+        "新制要求旅客於機場辦理手續，繁複耗時的流程與退款手續費縮水引發國際旅客廣泛反彈與抱怨。",
+        "日本政府推行該制原意在防止逃漏稅與境內轉售牟利，但成效尚未顯現已先重挫訪日觀光客的高端購物意願。"
+      ],
+      "context": "觀光消費與免稅購物是支撐日本疫後內需復甦的重要動能，但為防堵免稅品境內轉售逃稅漏洞，官方調整制度改為出境退稅。新措施在機場海關配套與排隊動線未臻完善下倉促上路，不僅重擊百貨業旺季營收，也對日本觀光購物形象帶來負面連鎖反應。",
+      "sources": [
+        {
+          "refId": "GL-005",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "日本退稅新制上路首月 6大百貨4家業績下滑、旅客怨聲載道",
+          "url": "https://www.cna.com.tw/news/aopl/202612050066.aspx",
+          "publishedAt": "2026-12-05T11:06:11+08:00",
+          "verifiedAt": "2026-12-05T11:41:18+08:00"
+        }
+      ],
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-05T11:06:11+08:00"
     }
   ]
 }
