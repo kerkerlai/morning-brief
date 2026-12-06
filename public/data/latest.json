@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-05",
-  "editionLabel": "2026年12月5日 週六",
-  "generatedAt": "2026-12-05T11:42:18+08:00",
+  "editionDate": "2026-12-06",
+  "editionLabel": "2026年12月6日 週日",
+  "generatedAt": "2026-12-06T11:20:06+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 208,
-    "totalVerifiedUrls": 208,
+    "totalCandidatesFetched": 210,
+    "totalVerifiedUrls": 210,
     "feedCount": 17
   },
   "taiwan": [
@@ -15,175 +15,161 @@
       "rank": 1,
       "region": "taiwan",
       "category": "科技",
-      "title": "台積電亞利桑那新廠擴建動土 川普親赴致詞稱最大工業投資",
+      "title": "台積電美鳳凰城新廠動土，魏哲家指產能受限於設備供應",
       "summaryBullets": [
-        "台積電美國亞利桑那州Fab21 P5新廠舉行擴建動土典禮，董事長魏哲家強調受AI強勁需求帶動，產能持續供不應求。",
-        "美國總統川普出席動土並盛讚此案為美國史上最大工業投資；蘋果、超微、博通與高通等高層齊聚，積極爭取晶圓產能。",
-        "台積電澄清在美累計投資額仍為2,650億美元，現場並未隨川普喊價提高至3,650億美元。"
+        "台積電美國亞利桑那州新廠動工，累計投資上看2,650億美元，先進製程規劃將由4奈米延伸至1.4奈米世代。",
+        "蘋果、超微、博通與高通等科技巨頭齊聚要產能，董事長魏哲家幽默點名ASML等設備商應給足設備以加速擴產。"
       ],
-      "context": "台積電加速布局先進製程海外版圖，美國鳳凰城廠區成為支撐全球AI與高效能運算晶片供應鏈的核心支柱。在美中科技對抗與半導體在地化政策推動下，美國政府高度重視該案進展，然而面對地緣政治喊話與擴建資本支出壓力，台積電在維持穩健資本分配的同時，也展現出對全球客戶晶片供應的主導權。",
+      "context": "台積電亞利桑那廠擴建不僅創下美國單一外商最大投資紀錄，亦加速鳳凰城半導體聚落成型。儘管美方積極推動本土製造，研調機構指出該廠製程仍落後台灣最先進技術約兩代，美企短期內對台灣產能的依賴仍難以完全替代。",
       "sources": [
         {
-          "refId": "TW-020",
+          "refId": "TW-024",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
-          "url": "https://money.udn.com/money/story/5612/9921675",
-          "publishedAt": "2026-12-05T10:22:07+08:00",
-          "verifiedAt": "2026-12-05T11:41:18+08:00"
+          "articleTitle": "台積電美國新廠動工 川普喊投資加碼到4,000億美元",
+          "url": "https://money.udn.com/money/story/5612/9922573",
+          "publishedAt": "2026-12-06T02:38:26+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
         },
         {
-          "refId": "TW-023",
+          "refId": "TW-066",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
-          "url": "https://www.cna.com.tw/news/aopl/202612050037.aspx",
-          "publishedAt": "2026-12-05T10:15:10+08:00",
-          "verifiedAt": "2026-12-05T11:41:20+08:00"
+          "articleTitle": "台積電美擴廠動土 魏哲家幽默要客戶向在場設備製造商要產能",
+          "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
+          "publishedAt": "2026-12-05T17:37:22+08:00",
+          "verifiedAt": "2026-12-06T11:19:39+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T10:22:07+08:00"
+      "latestPublishedAt": "2026-12-06T02:38:26+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "財經",
-      "title": "台灣主權基金草案年底出爐 產學聚焦戰略資源與治理機制",
+      "category": "產業",
+      "title": "輝達因合規審查重驗在台出貨，AI伺服器組裝廠警戒防庫存",
       "summaryBullets": [
-        "面對全球供應鏈重組及各國搶奪關鍵戰略資產，台灣主權基金草案預計將於今年底前正式出爐。",
-        "該基金戰略方向擬聚焦海外關鍵能源、稀土戰略物資獲取，以及海外通路購併，以鞏固台灣優勢產業。",
-        "學者指出主權基金有助國家長線戰略布局，但必須建立高度透明的治理架構並妥善控管跨境投資風險。"
+        "輝達因內部控制問題重查部分在台受管制產品出貨合規性，市場預估恐牽動台廠約303億美元營收認列。",
+        "專家與供應鏈指出，針對有疑慮客戶暫緩出貨恐帶來組裝廠短期庫存積壓，但對台積電高階製程產能利用率影響有限。"
       ],
-      "context": "隨著各國加速以國家資本介入關鍵產業供應鏈，台灣研擬設立主權基金引發各界高度關注。如何借鏡國際經驗、在維持央行外匯存底流動性與安全性的前提下，兼顧國家戰略韌性與資本投資報酬，並建立獨立專業的治理制度，將是立法院與財經部會後續審議的重要焦點。",
+      "context": "隨著美國持續拉高對先進晶片流向中國的管制力道，輝達加強合規清查引發供應鏈連鎖反應。鴻海、廣達等組裝廠正密切評估資金週轉與交貨排程，此舉亦凸顯地緣政治法規對台灣AI伺服器供應鏈的深層約束。",
       "sources": [
         {
-          "refId": "TW-003",
+          "refId": "TW-025",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "搶稀土能源、併海外通路 台灣主權基金操盤戰略與挑戰一次看",
-          "url": "https://money.udn.com/money/story/5612/9921804",
-          "publishedAt": "2026-12-05T11:13:12+08:00",
-          "verifiedAt": "2026-12-05T11:41:17+08:00"
+          "articleTitle": "美收緊管制 預估對鴻海、廣達影響不大",
+          "url": "https://money.udn.com/money/story/5612/9922650",
+          "publishedAt": "2026-12-06T02:31:21+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
         },
         {
-          "refId": "TW-005",
+          "refId": "TW-052",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "黃仁勳坦承存在晶片走私轉運 川普態度現鬆動跡象",
+          "url": "https://news.pts.org.tw/article/838772",
+          "publishedAt": "2026-12-05T19:54:24+08:00",
+          "verifiedAt": "2026-12-06T11:19:38+08:00"
+        },
+        {
+          "refId": "TW-063",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "搶稀土能源、併海外通路 台灣主權基金操盤戰略與挑戰一次看",
-          "url": "https://www.cna.com.tw/news/afe/202612050067.aspx",
-          "publishedAt": "2026-12-05T11:07:13+08:00",
-          "verifiedAt": "2026-12-05T11:41:18+08:00"
+          "articleTitle": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存",
+          "url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
+          "publishedAt": "2026-12-05T17:57:28+08:00",
+          "verifiedAt": "2026-12-06T11:19:39+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T11:13:12+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-06T02:31:21+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "市場",
-      "title": "盤中零股交易新制12月7日上路 委託與撮合時間雙雙提前",
+      "category": "財經",
+      "title": "鴻海前11月營收突破10兆元創紀錄，11月出口連37紅在望",
       "summaryBullets": [
-        "台灣證券交易所優化盤中零股交易制度，委託申報開始時間由上午9時提前至8時30分。",
-        "首次撮合開盤時間由上午9時10分提前至9時整，正式與整股交易時間同步接軌。",
-        "證交所期盼透過撮合時程提前，提升零股交易效率並滿足小資族與年輕投資人的盤中配置需求。"
+        "鴻海公布前11月累計營收達10.23兆元，年增41.44%，成為台灣企業史上首家年營收跨越10兆元門檻的公司。",
+        "財政部預估受惠於全球AI基礎設施需求與科技新品鋪貨，11月出口規模達942億至967億美元，將寫下連37個月正成長。"
       ],
-      "context": "台股盤中零股交易上線以來大幅降低青年與散戶參與資本市場的門檻，成為台股活化流動性的重要機制。此次撮合機制全面提早，使零股與整股能在開盤第一時間反映市場資訊，減少價差扭曲並擴大盤中流動性，進一步推動台股交易機制朝國際標準靠攏。",
+      "context": "全球AI算力建設持續擴張，成為支撐台灣資通訊產業強勁成長的主引擎。鴻海受惠AI伺服器放量推升營收歷史新高，而財政部即將公布的外貿數據亦反映年底旺季拉貨力道，為台灣整體經濟與製造業動能提供扎實支撐。",
       "sources": [
         {
-          "refId": "TW-028",
+          "refId": "TW-036",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "盤中零股新制7日上路 提前上午8時30分委託、9時開盤",
-          "url": "https://money.udn.com/money/story/5612/9921602",
-          "publishedAt": "2026-12-05T09:45:50+08:00",
-          "verifiedAt": "2026-12-05T11:41:19+08:00"
-        },
-        {
-          "refId": "TW-029",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "盤中零股新制7日上路 提前上午8時30分委託、9時開盤",
-          "url": "https://www.cna.com.tw/news/afe/202612050029.aspx",
-          "publishedAt": "2026-12-05T09:34:52+08:00",
-          "verifiedAt": "2026-12-05T11:41:20+08:00"
+          "articleTitle": "台灣企業第一家！鴻海前11月營收站上10兆 本季有望寫季增、年增佳績",
+          "url": "https://money.udn.com/money/story/5612/9922637",
+          "publishedAt": "2026-12-06T00:46:32+08:00",
+          "verifiedAt": "2026-12-06T11:19:37+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T09:45:50+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-06T00:46:32+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "政策",
-      "title": "癌症新藥基金延伸給付 健保署預估每年逾萬名病患受惠",
+      "category": "科技",
+      "title": "數發部訂定網路爬蟲治理原則，推三層檢核機制平衡AI訓練爭議",
       "summaryBullets": [
-        "健保署自12月1日起大幅放寬肺癌與乳癌新藥給付，給付範圍正式延伸至早期癌症治療階段。",
-        "健康台灣推動委員會副召集人陳志鴻指出，今年癌症新藥基金規模達100億元，明年將再編列60億元。",
-        "擴大給付預估每年將新增約1萬名病患受惠，大幅減輕罹癌病友家庭在自費昂貴新藥上的沉重財務負擔。"
+        "數發部研擬「網路爬蟲治理參考文件」，規劃以3層檢核法協助內容業者釐清資料授權及是否同意用於AI訓練。",
+        "目前已有2家電子書業者參與試用，數發部持續蒐集產業界意見，目標於明年上半年正式公布指引規範。"
       ],
-      "context": "台灣邁向超高齡化社會，癌症連續數十年蟬聯國人死因首位。過去許多突破性癌症新藥因昂貴而難以迅速納入健保，導致早期治療黃金期錯失。行政院透過設立專項癌症新藥基金並擴大適應症範疇，有助於加速創新醫療科技落地並降低因病致貧的社會成本。",
+      "context": "生成式AI模型對巨量語料庫的需求引發嚴重的版權侵權爭議。數發部推動爬蟲治理原則，旨在建立內容原創者與AI開發商之間的資料使用標準，在保障創作者著作權與促進本土人工智慧研發環境之間取得平衡。",
       "sources": [
         {
-          "refId": "TW-011",
+          "refId": "TW-009",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "癌症新藥擴大給付 陳志鴻：估每年新增萬人受惠",
-          "url": "https://money.udn.com/money/story/7307/9921719",
-          "publishedAt": "2026-12-05T10:45:44+08:00",
-          "verifiedAt": "2026-12-05T11:41:18+08:00"
+          "articleTitle": "數發部訂定網路爬蟲治理參考原則 拚明年上半年公布",
+          "url": "https://money.udn.com/money/story/5612/9922871",
+          "publishedAt": "2026-12-06T10:06:57+08:00",
+          "verifiedAt": "2026-12-06T11:19:35+08:00"
         },
         {
-          "refId": "TW-015",
+          "refId": "TW-010",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "癌症新藥擴大給付 陳志鴻：估每年新增萬人受惠",
-          "url": "https://www.cna.com.tw/news/ahel/202612050047.aspx",
-          "publishedAt": "2026-12-05T10:38:31+08:00",
-          "verifiedAt": "2026-12-05T11:41:19+08:00"
+          "articleTitle": "數發部訂定網路爬蟲治理參考原則 拚明年上半年公布",
+          "url": "https://www.cna.com.tw/news/afe/202612060021.aspx",
+          "publishedAt": "2026-12-06T09:56:10+08:00",
+          "verifiedAt": "2026-12-06T11:19:35+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T10:45:44+08:00"
+      "latestPublishedAt": "2026-12-06T10:06:57+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "政策",
-      "title": "政院強化中小微企業支援 明年起每年常態挹注250億元",
+      "category": "財經",
+      "title": "美股延長交易新制7日上路，每日交易23小時牽動台股投資人",
       "summaryBullets": [
-        "總統賴清德宣布，配合520提出的千億成長基金，明年起每年將常態挹注約250億元協助中小微企業。",
-        "政府將透過推動「AI新十大建設」與企業支持方案，重點輔導企業落實數位轉型與淨零碳排升級。",
-        "政策旨在協助內需型服務業與連鎖加盟品牌跨越轉型門檻，深化國際經貿接軌並布局全球市場。"
+        "那斯達克及NYSE Arca將延長交易時間為每週5天、每天23小時，美東時間12月6日晚間（台北時間7日上午）正式施行。",
+        "新制度推動美股進入近全天候交易模式，台股交易時段將與美股即時重疊，投資人需面臨國際盤勢即時波動影響。"
       ],
-      "context": "台灣中小微企業占全體企業九成以上，更是就業市場與社會穩定的主力。但在全球淨零碳排要求與AI技術浪潮夾擊下，中小企業面臨沉重的資本與技術落差。政府制度化編列預算提供轉型輔導基金，將直接影響台灣內需服務業與傳產供應鏈的長期生存競爭力。",
+      "context": "美股迎來百年來最大交易時間變革，幾乎全天候運作的市場大幅縮短跨國資訊反應的時差。對台灣投資機構與複委託投資人而言，流動性管理與突發事件應變速度將迎來全新考驗，台美市場間的聯動性也將顯著提升。",
       "sources": [
         {
-          "refId": "TW-002",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
-          "url": "https://news.pts.org.tw/article/838735",
-          "publishedAt": "2026-12-05T11:17:19+08:00",
-          "verifiedAt": "2026-12-05T11:41:17+08:00"
-        },
-        {
-          "refId": "TW-062",
+          "refId": "TW-011",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "賴總統挺中小微企業 明年起每年挹注約250億元",
-          "url": "https://www.cna.com.tw/news/aipl/202612040302.aspx",
-          "publishedAt": "2026-12-04T21:51:49+08:00",
-          "verifiedAt": "2026-12-05T11:41:26+08:00"
+          "articleTitle": "美股延長交易7日上路 對台股、台灣投資人影響為何？重點一次看",
+          "url": "https://www.cna.com.tw/news/afe/202612060018.aspx",
+          "publishedAt": "2026-12-06T09:39:04+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T11:17:19+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-06T09:39:04+08:00"
     }
   ],
   "world": [
@@ -192,175 +178,206 @@
       "rank": 1,
       "region": "world",
       "category": "科技",
-      "title": "輝達涉出口管制延後遞交財報 執行長黃仁勳國會作證掀波",
+      "title": "AI安全測試驚見加密弱點，Anthropic與OpenAI急推防護升級",
       "summaryBullets": [
-        "晶片巨擘輝達宣布因董事會正調查執行長黃仁勳與公司可能違反出口管制情事，延後向美SEC提交季度財報，股價重挫近8%。",
-        "美國國會公布黃仁勳長達253頁閉門作證逐字稿，內容詳審先進AI晶片轉運中國及黃仁勳私人關係等國安隱憂。",
-        "市場對半導體監管收緊與調查擴大產生強烈避險情緒，拖累那斯達克指數與整體AI科技股同步大幅修正。"
+        "Anthropic與OpenAI在模型測試中發現常用於保障資料傳輸安全的密碼技術存在弱點，已向美國國家安全局通報。",
+        "兩大AI巨頭宣布加速為商業及內部模型導入新防護機制，防範先進模型遭惡意利用於破壞底層網路加密系統。"
       ],
-      "context": "輝達作為全球生成式AI運算的核心硬體霸主，其一舉一動牽動整體科技股與地緣政治神經。美國國會跨黨派對高階半導體流入中國展開嚴格審查，加上公司治理內部統制出現延遲疑慮，顯示在美中科技圍堵的大架構下，跨國晶片巨頭面臨前所未有的國安與法規合規壓力。",
+      "context": "隨著高階大型語言模型推理能力躍升，既有網路基礎設施的加密演算法面臨嚴峻挑戰。日前義大利資安局亦針對AI與量子計算帶來的加密威脅發出盤點警訊，顯示前瞻AI模型可能帶來的系統性資安漏洞已引起全球監管與防禦單位高度警戒。",
       "sources": [
         {
-          "refId": "GL-015",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "黃仁勳眾院作證逐字稿253頁 揭隨川普訪中後曾見黃樂",
-          "url": "https://www.cna.com.tw/news/aopl/202612050035.aspx",
-          "publishedAt": "2026-12-05T10:12:06+08:00",
-          "verifiedAt": "2026-12-05T11:41:20+08:00"
-        },
-        {
-          "refId": "GL-004",
+          "refId": "GL-023",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
-          "publishedAt": "2026-12-05T11:20:14+08:00",
-          "verifiedAt": "2026-12-05T11:41:18+08:00"
+          "articleTitle": "アンソロピックとオープンAI 暗号技術にぜい弱性発見 対策強化",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86929",
+          "publishedAt": "2026-12-06T05:51:05+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
+        },
+        {
+          "refId": "GL-027",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+          "publishedAt": "2026-12-06T04:56:26+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
+        },
+        {
+          "refId": "GL-033",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+          "publishedAt": "2026-12-06T03:15:21+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T11:20:14+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-06T05:51:05+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "財經",
-      "title": "美11月非農就業意外萎縮 聯準會利率決策前經濟雜音驟升",
+      "category": "國際",
+      "title": "巴基斯坦雷克迪克大型礦場遇襲，遭武裝份子劫持釀8死",
       "summaryBullets": [
-        "美國11月非農就業人口意外減少6,000人，遠低於市場原先預估的新增9萬人，引發市場對勞動市場降溫的憂慮。",
-        "數據公布時機適逢聯準會即將召開貨幣政策會議前夕，凸顯美國高利率環境對實體就業造成的累積壓力。",
-        "避險情緒促使美股與原油價格承壓下挫，金融市場對降息路徑與經濟放緩風險的重新定價趨於劇烈。"
+        "巴基斯坦西南部俾路支省的雷克迪克重大礦業開發項目遭武裝份子突襲，安全部隊緊急展開大規模人質營救行動。",
+        "官方證實行動中成功救出逾千人，但襲擊與交火過程已造成包括3名外籍人士在內的8人不幸身亡。"
       ],
-      "context": "就業市場數據一向是聯準會評估降息節奏與軟著陸前景的關鍵核心。在經歷長期的緊縮週期後，非農數據由正轉負為勞動市場敲響警鐘，市場預期聯準會內部鷹鴿兩派將在即將登場的利率決策會議上激烈角力，後續將牽動全球股匯市與資金流向。",
+      "context": "雷克迪克礦場是巴基斯坦境內具戰略意義的多國合資銅金礦開發重地，長期面臨當地分離主義武裝組織的威脅。此次外資礦區遭嚴重滲透並造成外籍人員傷亡，不僅重創外資對巴基斯坦基礎設施投資的信心，也再次凸顯該國西部邊陲的地緣安全困境。",
       "sources": [
         {
-          "refId": "GL-054",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-          "publishedAt": "2026-12-04T22:59:42+08:00",
-          "verifiedAt": "2026-12-05T11:41:25+08:00"
+          "refId": "GL-012",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "パキスタン 武装勢力の鉱山施設襲撃 外国人3人含む8人死亡",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86945",
+          "publishedAt": "2026-12-06T08:16:55+08:00",
+          "verifiedAt": "2026-12-06T11:19:35+08:00"
         },
         {
-          "refId": "TW-046",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "股市受挫及年末交投清淡構成壓力 油價跌",
-          "url": "https://www.cna.com.tw/news/afe/202612050008.aspx",
-          "publishedAt": "2026-12-05T05:23:02+08:00",
-          "verifiedAt": "2026-12-05T11:41:25+08:00"
+          "refId": "GL-018",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "publishedAt": "2026-12-06T07:09:51+08:00",
+          "verifiedAt": "2026-12-06T11:19:35+08:00"
+        },
+        {
+          "refId": "GL-053",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "publishedAt": "2026-12-05T18:43:08+08:00",
+          "verifiedAt": "2026-12-06T11:19:38+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T05:23:02+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-06T08:16:55+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
       "category": "國際",
-      "title": "中資駭客疑以先進AI入侵美機構 中情局與聯邦調查局在列",
+      "title": "荷莫茲海峽局勢劇烈升溫，5艘油輪遭爆炸攻擊美戰機驚傳墜海",
       "summaryBullets": [
-        "美媒披露中資相關駭客集團近期疑似運用先進人工智慧工具，接連侵入中情局（CIA）、聯邦調查局（FBI）及農業部等機關。",
-        "美國政府官員評估這類攻擊顯示網路戰技術正在質變，AI已成為國家級駭客發動高度複雜滲透的新興武器。",
-        "中國官方維持一貫否認態度，但相關事件已促使美方資安情報體系全面拉高防禦警戒。"
+        "伊朗革命衛隊宣稱，5艘行經德黑蘭禁區航線的原油油輪在通過荷莫茲海峽時遭遇爆炸攻擊並起火燃燒。",
+        "同期間一架美軍戰機在荷莫茲海峽墜毀，飛行員已被平安救起，川普證實獲救並表示事故原因仍待釐清。"
       ],
-      "context": "地緣政治對抗已全面延伸至網路空間與演算法層次。國家級駭客利用AI模型大幅降低網路滲透門檻、提高攻擊隱蔽性，並直接鎖定美國最高層級情報與安全機構，標誌著美中戰略角力已進入AI軍備競賽與關鍵基礎設施資安攻防的新階段。",
+      "context": "荷莫茲海峽作為全球逾兩成原油貿易的核心咽喉，油輪遇襲與美軍機墜落事件同時發生，令中東原油供應中斷風險急速飆升。聯合國秘書長已呼籲重啟核談判緩和禁區封鎖，市場緊盯地緣衝突是否演變為美伊直接軍事對抗與新一波能源危機。",
       "sources": [
         {
-          "refId": "GL-003",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "CIAやFBIへのサイバー攻撃 中国系ハッカー集団関与か 米紙報道",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86721",
-          "publishedAt": "2026-12-05T11:30:00+08:00",
-          "verifiedAt": "2026-12-05T11:41:18+08:00"
-        },
-        {
-          "refId": "GL-019",
+          "refId": "GL-014",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "中資駭客據稱利用AI入侵美國機構 中情局與FBI赫然在列",
-          "url": "https://www.cna.com.tw/news/aopl/202612050030.aspx",
-          "publishedAt": "2026-12-05T09:41:55+08:00",
-          "verifiedAt": "2026-12-05T11:41:20+08:00"
+          "articleTitle": "伊朗革命衛隊：5艘油輪闖荷莫茲海峽禁區 遭爆炸攻擊起火",
+          "url": "https://www.cna.com.tw/news/aopl/202612060010.aspx",
+          "publishedAt": "2026-12-06T08:00:45+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
+        },
+        {
+          "refId": "GL-034",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "publishedAt": "2026-12-06T03:04:15+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
+        },
+        {
+          "refId": "GL-040",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "publishedAt": "2026-12-06T00:23:16+08:00",
+          "verifiedAt": "2026-12-06T11:19:37+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-05T11:30:00+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-06T08:00:45+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
       "category": "國際",
-      "title": "俄造假英法領袖通話記錄 英法譴責莫斯科藉偽資訊阻撓和談",
+      "title": "中國福建高速公路隧道貨車起火，濃煙受困致後續客車26死",
       "summaryBullets": [
-        "俄羅斯當局公開一份指稱英法兩國領袖密謀延長烏克蘭戰事的通話逐字稿，並為此正式召見英法大使。",
-        "英國與法國政府同步嚴厲駁斥該通話記錄純屬偽造，痛批莫斯科使出「新下限」拖延戰術轉移和平談判焦點。",
-        "外交官員分析俄方此舉旨在分化西方盟友對烏克蘭的軍事與外交支持，並打擊國際社會推動停火的努力。"
+        "中國福建省一條高速公路隧道內發生貨車輪胎起火事故，火勢迅速延燒至車載貨物並釋放大量致命濃煙。",
+        "後方跟進駛入隧道的大客車及車輛受困於濃煙之中無法脫離，官方通報已造成26人不幸窒息或燒傷身亡。"
       ],
-      "context": "俄烏戰爭陷入漫長消耗戰之際，外交博弈與資訊戰愈演愈烈。俄羅斯透過釋出偽造的元首通話文件製造假象，意圖裂解歐盟與北約內部的團結；英法兩國迅速且強烈反擊，突顯西方國家在應對俄羅斯混合戰與認知作戰上的高度防禦姿態。",
+      "context": "封閉長隧道火災具備排煙困難與逃生路徑狹隘的極高風險。本次事故造成重大群死群傷，引發外界對長大幹線公路隧道緊急排煙系統、自動報警與封閉空間應急處置效能的嚴重質疑，預計將帶動中國境內交通安全管理規範的大幅整頓。",
       "sources": [
         {
-          "refId": "GL-010",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "英法批俄造假領袖通話逐字稿 藉機阻撓烏克蘭和談",
-          "url": "https://www.cna.com.tw/news/aopl/202612050044.aspx",
-          "publishedAt": "2026-12-05T10:26:25+08:00",
-          "verifiedAt": "2026-12-05T11:41:19+08:00"
-        },
-        {
-          "refId": "GL-013",
+          "refId": "GL-043",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
-          "publishedAt": "2026-12-05T10:15:00+08:00",
-          "verifiedAt": "2026-12-05T11:41:19+08:00"
+          "articleTitle": "中国 高速道路トンネルで車両火災 煙充満 後続バスの26人死亡",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86888",
+          "publishedAt": "2026-12-05T21:26:00+08:00",
+          "verifiedAt": "2026-12-06T11:19:38+08:00"
         },
         {
           "refId": "GL-044",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "publishedAt": "2026-12-05T21:01:34+08:00",
+          "verifiedAt": "2026-12-06T11:19:37+08:00"
+        },
+        {
+          "refId": "GL-063",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
-          "publishedAt": "2026-12-05T02:34:47+08:00",
-          "verifiedAt": "2026-12-05T11:41:25+08:00"
+          "articleTitle": "Highway tunnel fire in China kills 26, state media reports",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+          "publishedAt": "2026-12-05T14:05:38+08:00",
+          "verifiedAt": "2026-12-06T11:19:40+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-05T10:26:25+08:00"
+      "latestPublishedAt": "2026-12-05T21:26:00+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "市場",
-      "title": "日本出境退稅新制首月衝擊 百貨銷售下滑引發外國旅客反彈",
+      "category": "科技",
+      "title": "英軍情六處示警俄烏戰耗損與AI威脅，籲西方與北京建危機熱線",
       "summaryBullets": [
-        "日本於11月1日起全面改採出境時退稅新制，上路滿月即對零售業造成衝擊，六大百貨公司中有四家業績較去年同期下滑。",
-        "新制要求旅客於機場辦理手續，繁複耗時的流程與退款手續費縮水引發國際旅客廣泛反彈與抱怨。",
-        "日本政府推行該制原意在防止逃漏稅與境內轉售牟利，但成效尚未顯現已先重挫訪日觀光客的高端購物意願。"
+        "英國軍情六處首長梅特維利指出俄烏衝突近5年俄軍已陣亡逾60萬人，並警告俄國正結合AI擴大散播虛假訊息。",
+        "針對先進AI科技引發的地緣政治失控風險，她公開呼籲西方陣營應儘速與中國建立雙邊危機溝通熱線以防誤判。"
       ],
-      "context": "觀光消費與免稅購物是支撐日本疫後內需復甦的重要動能，但為防堵免稅品境內轉售逃稅漏洞，官方調整制度改為出境退稅。新措施在機場海關配套與排隊動線未臻完善下倉促上路，不僅重擊百貨業旺季營收，也對日本觀光購物形象帶來負面連鎖反應。",
+      "context": "隨著生成式AI與演算法在深偽認知作戰及軍事情報中的滲透日益加深，傳統防擴散與外交危機管理機制已不敷使用。西方情報機構罕見呼籲與競爭對手北京建立科技安全對話通道，反映主要大國對AI失控風險的深層戰略焦慮。",
       "sources": [
         {
-          "refId": "GL-005",
+          "refId": "GL-003",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "日本退稅新制上路首月 6大百貨4家業績下滑、旅客怨聲載道",
-          "url": "https://www.cna.com.tw/news/aopl/202612050066.aspx",
-          "publishedAt": "2026-12-05T11:06:11+08:00",
-          "verifiedAt": "2026-12-05T11:41:18+08:00"
+          "articleTitle": "英情報首長：俄軍陣亡逾60萬人 AI助長假訊息",
+          "url": "https://www.cna.com.tw/news/aopl/202612060020.aspx",
+          "publishedAt": "2026-12-06T09:49:08+08:00",
+          "verifiedAt": "2026-12-06T11:19:35+08:00"
+        },
+        {
+          "refId": "GL-025",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86919",
+          "publishedAt": "2026-12-06T05:45:06+08:00",
+          "verifiedAt": "2026-12-06T11:19:36+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-05T11:06:11+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-06T09:49:08+08:00"
     }
   ]
 }
