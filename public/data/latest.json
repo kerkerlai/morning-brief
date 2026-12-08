@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-07",
-  "editionLabel": "2026年12月7日 週一",
-  "generatedAt": "2026-12-07T11:37:35+08:00",
+  "editionDate": "2026-12-08",
+  "editionLabel": "2026年12月8日 週二",
+  "generatedAt": "2026-12-08T15:47:00+08:00",
   "generator": {
     "model": "gemini-3.5-flash-lite",
-    "totalCandidatesFetched": 203,
-    "totalVerifiedUrls": 203,
+    "totalCandidatesFetched": 202,
+    "totalVerifiedUrls": 202,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,171 +14,149 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "財經",
-      "title": "台股重挫逾1600點失守年線 權值股台積電跌逾4%引關注",
+      "category": "產業",
+      "title": "台灣百大集團資產與營收雙創歷史新高 AI浪潮推升四大科技新兵進榜",
       "summaryBullets": [
-        "受日韓股市震盪及美股期指翻黑影響，台股盤中大跌逾1600點，跌破多重重要均線與關卡。",
-        "權值股台積電早盤跌幅超過4%，千金股多檔表現慘綠，拖累整體大盤走勢。"
+        "CRIF中華徵信所發布2026年版台灣大型集團企業研究，2025年百大集團資產總額攀升至168兆1,972億元，營收總額達43兆7,395億元，雙創歷史新高。",
+        "在海外布局方面，百大集團呈現東協歐美加速擴張、中國大陸連三年收斂的趨勢，展現區域化全球供應鏈架構。",
+        "受惠於強勁的AI效應擴散，智邦、台光電、京元電與健鼎等四家科技集團首度擠身百大榜單。"
       ],
-      "context": "台股在美股延長交易及零股交易新制上路首日遭遇亂流，受到國際股市拉回與地緣政治及供應鏈雜音干擾，指數大幅下修。法人正密切關注後續國際資金動向以及新制對市場成交量的實質助益與波動影響。",
+      "context": "隨著全球供應鏈重組與人工智慧（AI）需求持續爆發，台灣大型集團企業在資產與營收規模上均突破歷史紀錄。這反映出台灣科技製造業在全球高科技供應鏈中的核心地位，並透過多元布局降低單一市場風險。未來應持續觀察地緣政治與全球景氣波動下，這些企業在海外擴張與獲利表現的續航力。",
       "sources": [
         {
-          "refId": "TW-013",
+          "refId": "TW-003",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "台積電挫跌、千金股慘綠 台股重挫逾1600點失守年線",
-          "url": "https://money.udn.com/money/story/5612/9924576",
-          "publishedAt": "2026-12-07T11:12:24+08:00",
-          "verifiedAt": "2026-12-07T11:36:54+08:00"
+          "articleTitle": "台灣百大集團資產營收再攀高峰 AI 帶動這四大科技集團首進榜",
+          "url": "https://money.udn.com/money/story/5612/9927413",
+          "publishedAt": "2026-12-08T15:15:17+08:00",
+          "verifiedAt": "2026-12-08T15:46:35+08:00"
         },
         {
-          "refId": "TW-047",
+          "refId": "TW-050",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4%",
-          "url": "https://www.cna.com.tw/news/afe/202612070022.aspx",
-          "publishedAt": "2026-12-07T09:22:42+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
+          "articleTitle": "台灣百大集團資產破168兆創高 AI鏈推升4新兵首度入榜",
+          "url": "https://www.cna.com.tw/news/afe/202612080111.aspx",
+          "publishedAt": "2026-12-08T13:11:04+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T11:12:24+08:00"
+      "latestPublishedAt": "2026-12-08T15:15:17+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
       "category": "政策",
-      "title": "國安基金擴增規模案立院審查 藍白要求先開公聽會後再審",
+      "title": "工研院IEKCQM預估2027年製造業產值續增13% 安全韌性帶動無人機突破百億",
       "summaryBullets": [
-        "立法院財委會審查國安基金條例修正草案，朝野對擴大基金規模至1兆或2兆元雖有共識但程序有異。",
-        "藍白立委提案要求應先召開公聽會並請行政院釐清增額細節，委員會最終決議擇期再審。"
+        "工研院舉辦製造業暨無人載具產業景氣展望記者會，預估2026年製造業產值在AI與高效能運算帶動下成長34.2%，2027年在高基期下仍可望成長13.0%。",
+        "在無人載具方面，安全韌性需求帶動無人機整機出口連四年成長，2026年1至10月累計出口值首度突破百億元，達新臺幣102.1億元。",
+        "初估2026年台灣無人機產值可達221.9億元，展現出強勁的產業發展動能與國防自主實力。"
       ],
-      "context": "面對詭譎多變的國際金融情勢與台股波動，朝野對於強化國家金融安定基金防護網具備高度共識。然而，增資規模與財源籌措機制的正當性與可行性，仍需透過公聽會廣納產官學界意見，以確保政策推動周全。",
+      "context": "工研院透過產業經濟預測模型發布最新景氣展望，凸顯出台灣在AI晶片、高效能運算及無人機等國防安全相關領域的關鍵戰略價值。面對全球供應鏈重組及地緣政治挑戰，無人載具與智慧製造正成為台灣經濟成長的新雙引擎，後續需關注地緣政治風險與關鍵零組件供應狀況。",
       "sources": [
         {
           "refId": "TW-002",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "藍白立委要求下周召開公聽會 國安基金規模擴增案擇期再審",
-          "url": "https://money.udn.com/money/story/7307/9924645",
-          "publishedAt": "2026-12-07T11:34:27+08:00",
-          "verifiedAt": "2026-12-07T11:36:54+08:00"
-        },
-        {
-          "refId": "TW-024",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "擴大國安基金規模 立院財委會召開公聽會後再審",
-          "url": "https://www.cna.com.tw/news/aipl/202612070043.aspx",
-          "publishedAt": "2026-12-07T10:52:28+08:00",
-          "verifiedAt": "2026-12-07T11:36:54+08:00"
+          "articleTitle": "IEKCQM：安全韌性需求帶動無人機出口連四年成長 今年首度突破百億元",
+          "url": "https://money.udn.com/money/story/10869/9927429",
+          "publishedAt": "2026-12-08T15:22:56+08:00",
+          "verifiedAt": "2026-12-08T15:46:35+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T11:34:27+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-08T15:22:56+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "科技",
-      "title": "美緊盯AI晶片流向 經部研議擴大高階晶片出口管制配套",
+      "category": "民生",
+      "title": "北北基計程車運價拍板自2027年4月起調漲 起跳價增至100元、夜間加成30元",
       "summaryBullets": [
-        "針對外媒報導輝達配合美國最新出口管制並檢視伺服器出貨，台灣經濟部高度重視並研議擴大管制。",
-        "經濟部依據台美對等貿易協定及貿易法授權，正與相關科技業者密切溝通防堵非法轉運。"
+        "新北市交通局與台北市公運處宣布，將自2027年4月1日起同步調整北北基3縣市計程車運價，起程1.25公里由85元調漲至100元。",
+        "續程每200公尺5元及延滯計時費率維持不變，夜間加成則由20元調高至30元，以反映營運成本。",
+        "此外，明（2027）年2月將先行調漲春節加成，由每趟30元調高至50元，提供運將合理收益。"
       ],
-      "context": "隨著美國持續封堵高階人工智慧晶片流入特定地區，台灣身為全球半導體與伺服器製造重鎮，配合國際出口管制與加強供應鏈流向查核成為當務之急，以維護台灣科技產業的合規營運環境。",
+      "context": "面對近年物價與車輛維護成本上升，北北基計程車運價經審議後拍板調整，是繼前次調幅後的又一次結構性變動。此舉有助於改善計程車司機的生計與服務品質，但也將對民眾日常通勤與交通支出帶來直接影響，相關單位將持續宣導並監督計改表執行。",
       "sources": [
         {
-          "refId": "TW-011",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "美緊盯輝達晶片流向 經部：研議擴大高階晶片等出口管制",
-          "url": "https://money.udn.com/money/story/7307/9924584",
-          "publishedAt": "2026-12-07T11:13:50+08:00",
-          "verifiedAt": "2026-12-07T11:36:54+08:00"
-        },
-        {
-          "refId": "TW-012",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "防 AI 晶片走私！路透 : 台美聯手追查「非法轉運」至中國",
-          "url": "https://technews.tw/2026/12/07/taiwan-us-chip-china/",
-          "publishedAt": "2026-12-07T11:12:50+08:00",
-          "verifiedAt": "2026-12-07T11:36:54+08:00"
+          "refId": "TW-051",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元",
+          "url": "https://news.pts.org.tw/article/839095",
+          "publishedAt": "2026-12-08T13:04:09+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T11:13:50+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-08T13:04:09+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "國際",
-      "title": "空軍首批2架MQ-9B無人機8日接裝 強化海空監偵戰力",
+      "category": "財經",
+      "title": "金管會推動網銀非約定轉帳OTP驗證明年第一季逐步退場 擬導入生物辨識",
       "summaryBullets": [
-        "國軍向美採購的首批2架MQ-9B無人機日前已運抵台灣，並於8日正式舉行接裝典禮。",
-        "待後續各項測評完成後將投入戰備序列，大幅強化台海周邊海空域的聯合情監偵效能。"
+        "為因應近期金融業接連發生的網銀盜轉與資安事件，金管會宣布預計於2027年第一季末讓網銀及行動銀行非約定轉帳的簡訊OTP驗證逐步退場。",
+        "金管會同步研議導入人臉辨識、指紋辨識等生物辨識技術，以強化金融交易身分驗證強度，防範日益猖獗的數位金融詐欺。",
+        "此舉將大幅改變民眾日常數位金融操作習慣，推動台灣銀行業資安防護規格升級。"
       ],
-      "context": "面對日益嚴峻的區域安全挑戰與共機艦頻繁擾台，國軍持續引進先進無人載具，建構不對稱作戰能力。MQ-9B的高空長滯空偵察特性，將有助於國軍即時掌握周遭海空域動態。",
+      "context": "隨著網路銀行與行動支付普及，資安防護成為金融監理的核心議題。傳統簡訊OTP容易遭受攔截或詐騙手法破解，金管會推動生物辨識取代傳統驗證，象徵台灣金融科技安全邁入新階段。未來需觀察各大行庫系統建置進度及用戶接受度。",
       "sources": [
         {
-          "refId": "TW-035",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "空軍首批2架MQ-9B無人機 8日接裝強化海空監偵",
-          "url": "https://money.udn.com/money/story/7307/9924469",
-          "publishedAt": "2026-12-07T10:45:42+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
-        },
-        {
-          "refId": "TW-037",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "空軍首批2架MQ-9B無人機 8日接裝強化海空監偵",
-          "url": "https://www.cna.com.tw/news/aipl/202612070038.aspx",
-          "publishedAt": "2026-12-07T10:38:17+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
+          "refId": "TW-058",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度",
+          "url": "https://news.pts.org.tw/article/839094",
+          "publishedAt": "2026-12-08T12:42:23+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T10:45:42+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-08T12:42:23+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
       "category": "民生",
-      "title": "軍公教116年通案調薪4% 結構調整朝向基層偏重",
+      "title": "房市寒冬全年建物移轉棟數恐險守26萬棟 房仲公會籲政府勿重股壓房",
       "summaryBullets": [
-        "行政院人事行政總處宣佈，軍公教人員待遇預計於116年1月1日起通案調增4%。",
-        "配合專業加給與主管職務加給定額調增，整體結構呈現職位愈基層調幅愈高的特色。"
+        "台北市不動產仲介經紀商業同業公會發布年度房市推估數據，預估2026年全台建物買賣移轉棟數僅約26萬棟，創下十年來新低紀錄。",
+        "房市受資金排擠效應與多空拉鋸衝擊，表現疲弱不振，市場交易動能明顯放緩。",
+        "房仲公會向政府提出呼籲，希望政策切勿「重股壓房」，應讓資金配置維持合理均衡以安定產業。"
       ],
-      "context": "為照顧基層公教人員並因應通膨壓力，政府透過通案調薪與加給調整並行的方式，具體提升基層實質所得，期望帶動民間企業跟進加薪，提振整體內需與勞動市場信心。",
+      "context": "在央行信用管制及資本市場資金磁吸效應下，2026年台灣房地產市場面臨嚴峻考驗，交易量縮至十年谷底。房仲業者的呼籲凸顯出實體房市與金融資產之間的資源分配拉鋸，後續應密切觀察總體經濟走向及房市政策的動態調整。",
       "sources": [
         {
-          "refId": "TW-040",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "人事總處：116年軍公教通案調薪4% 愈基層調愈高",
-          "url": "https://money.udn.com/money/story/7307/9924405",
-          "publishedAt": "2026-12-07T10:21:29+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
+          "refId": "TW-047",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "全台房市寒冬僅 26 萬棟創十年低！仲介公會籲檢討「重股壓房」政策",
+          "url": "https://finance.technews.tw/2026/12/08/economic-boom-bust-line/",
+          "publishedAt": "2026-12-08T13:13:11+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
         },
         {
-          "refId": "TW-041",
+          "refId": "TW-065",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "人事總處：116年軍公教通案調薪4% 愈基層調愈高",
-          "url": "https://www.cna.com.tw/news/aipl/202612070032.aspx",
-          "publishedAt": "2026-12-07T10:10:04+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
+          "articleTitle": "房仲估2026年全國建物移轉棟數險守26萬棟 創10年新低",
+          "url": "https://www.cna.com.tw/news/afe/202612080094.aspx",
+          "publishedAt": "2026-12-08T12:26:28+08:00",
+          "verifiedAt": "2026-12-08T15:46:38+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T10:21:29+08:00"
+      "latestPublishedAt": "2026-12-08T13:13:11+08:00"
     }
   ],
   "world": [
@@ -186,162 +164,185 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "國際",
-      "title": "以色列政局迎來歷史轉折 艾森科特組閣成功挑戰尼坦雅胡",
+      "category": "財經",
+      "title": "澳洲央行利率連凍維持4.85% 市場提前押注降息以緩解房貸壓力",
       "summaryBullets": [
-        "以軍前總參謀長艾森科特在組閣期限前壓線整合在野勢力，成功向總統報告完成組閣。",
-        "若國會信任投票順利過關，將正式終結現任總理尼坦雅胡長期執政，開啟政壇新局。"
+        "澳洲中央銀行在2026年最後一次利率決策會議中，一如預期將基準現金利率維持在4.85%不變，避免了今年內的第六度升息。",
+        "澳洲央行指出今年已累計升息5次，代表目前貨幣政策已具備足夠的限制性，有助於抑制通膨。",
+        "央行維持利率的決定為背負房貸的家庭帶來耶誕前的喘息空間，也促使金融市場押注央行將提前啟動降息循環。"
       ],
-      "context": "在加薩戰火延續與國內政治極化背景下，以色列政壇面臨重大洗牌。若此次在野少數政府組閣成功並通過信任投票，不僅將改寫中東地緣政治版圖，也可能為區域外交與安全政策帶來新變數。",
+      "context": "澳洲通膨與利率走勢一直是亞太地區經濟的重要觀察指標。隨著央行連續按兵不動，顯示高利率對抑制需求的效果逐漸顯現，但也讓民間消費與房市面臨壓力。市場正密切關注2027年的全球央行貨幣政策轉向時機。",
       "sources": [
         {
-          "refId": "GL-004",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Eisenkot says he's ready to form Israeli government",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-          "publishedAt": "2026-12-07T09:32:32+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
-        },
-        {
-          "refId": "GL-030",
+          "refId": "TW-041",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡",
-          "url": "https://www.cna.com.tw/news/aopl/202612070007.aspx",
-          "publishedAt": "2026-12-07T04:44:03+08:00",
-          "verifiedAt": "2026-12-07T11:36:57+08:00"
+          "articleTitle": "澳洲央行利率連凍維持4.85% 市場押注提前降息",
+          "url": "https://www.cna.com.tw/news/aopl/202612080119.aspx",
+          "publishedAt": "2026-12-08T13:26:22+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
+        },
+        {
+          "refId": "GL-006",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "publishedAt": "2026-12-08T14:48:59+08:00",
+          "verifiedAt": "2026-12-08T15:46:35+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T09:32:32+08:00"
+      "latestPublishedAt": "2026-12-08T14:48:59+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "財經",
-      "title": "華爾街股市正式啟動23/5交易模式 引領全球全天候掛鉤",
+      "category": "國際",
+      "title": "富比世公布2026全球百大權勢女性：日相高市早苗首居榜首、蘇姿丰躍升第六",
       "summaryBullets": [
-        "美國股市正式實施每週5天、每天23小時的近乎全天候「23/5」延長交易新制。",
-        "市場預期新規將使夜間即時新聞與國際資訊更快反映在股價上，改變全球資金動向。"
+        "美國富比世雜誌公布2026年度「全球百大最具權勢女性」名單，日本首相高市早苗首度躍居榜首，備受國際矚目。",
+        "美國半導體大廠超微（AMD）台裔董事長暨執行長蘇姿丰則在科技浪潮推動下，排名從去年的第10名前進至第6名。",
+        "該榜單彰顯出女性領導人在全球政壇與半導體科技產業中的關鍵影響力與決策地位。"
       ],
-      "context": "受到全球散戶交易應用普及與加密貨幣等資產24小時交易習慣的影響，傳統華爾街交易所正積極轉型，此舉將深刻影響亞洲與歐洲投資人在非美交易時段的風險管理與資金配置策略。",
+      "context": "富比世百大權勢女性榜單向來是衡量全球政治與經濟權力結構變遷的重要指標。高市早苗因在政壇展現強勢領導風格奪冠，而蘇姿丰則帶領超微在人工智慧與高效能運算晶片市場與對手競爭，反映出科技實力與地緣政治領袖在全球舞台的份量。",
       "sources": [
         {
-          "refId": "GL-001",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
-          "publishedAt": "2026-12-07T11:29:55+08:00",
-          "verifiedAt": "2026-12-07T11:36:54+08:00"
+          "refId": "GL-013",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "富比世全球百大權勢女性 高市早苗第1、蘇姿丰第6",
+          "url": "https://www.cna.com.tw/news/aopl/202612080118.aspx",
+          "publishedAt": "2026-12-08T13:26:19+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
         },
         {
-          "refId": "GL-068",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "It's called '23/5' -- and it marks a big change for stocks in the US",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-          "publishedAt": "2026-12-06T18:00:00+08:00",
-          "verifiedAt": "2026-12-07T11:36:58+08:00"
+          "refId": "GL-036",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "米誌フォーブス「世界で最も影響力ある女性」1位に高市総理",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261208de88107",
+          "publishedAt": "2026-12-08T10:04:42+08:00",
+          "verifiedAt": "2026-12-08T15:46:40+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T11:29:55+08:00"
+      "latestPublishedAt": "2026-12-08T13:26:19+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "政策",
-      "title": "美聯準會本週召開利率會議 市場預期升息以壓抑通膨",
+      "category": "科技",
+      "title": "英國政府宣布自2027年5月起正式禁止未滿16歲兒少使用社群媒體",
       "summaryBullets": [
-        "美國聯邦準備理事會（FRB）將於本週展開為期數日的金融政策決策會議。",
-        "金融市場大勢預期為防範通膨再加速將做出升息決定，並高度關注會後釋出的利率動態預測。"
+        "英國政府正式宣布，自2027年5月26日起，將立法禁止未滿16歲的青少年與兒童使用社群媒體服務。",
+        "這項禁令預計將涵蓋多達150至200個線上服務平台，包含YouTube、Facebook、Instagram、Snapchat及TikTok等。",
+        "新規將嚴格限制具備用戶內容互動與推薦演算法的社群平台，以保護兒少心理健康並防範網路成癮。"
       ],
-      "context": "面對美國國內經濟數據與物價指標的波動，聯準會的貨幣政策走向持續牽動全球資本市場敏感神經。投資人正密切評估此次利率決策對全球借貸成本、匯率市場及科技股評價帶來的連鎖效應。",
+      "context": "近年全球對於社群媒體對青少年心理健康負面影響的關注持續升高，澳洲與英國等國紛紛推動立法限制未成年人使用社群網路。這項政策將迫使科技巨頭大幅修改年齡驗證機制與平台運作模式，也為全球網路監理立下新的法規標竿。",
       "sources": [
         {
-          "refId": "GL-031",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
-          "publishedAt": "2026-12-07T04:43:46+08:00",
-          "verifiedAt": "2026-12-07T11:36:58+08:00"
+          "refId": "TW-074",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "英國明年 5 月禁未滿 16 歲兒少使用社群媒體",
+          "url": "https://technews.tw/2026/12/08/uk-to-ban-under-16s-from-social-media-starting-next-may/",
+          "publishedAt": "2026-12-08T12:00:30+08:00",
+          "verifiedAt": "2026-12-08T15:46:38+08:00"
+        },
+        {
+          "refId": "GL-044",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Social media to be banned for under-16s from May",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+          "publishedAt": "2026-12-08T06:30:03+08:00",
+          "verifiedAt": "2026-12-08T15:46:40+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-07T04:43:46+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-08T12:00:30+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "國際",
-      "title": "美軍證實荷莫茲海峽F-16墜毀 係遭另一美軍機誤鎖定",
+      "category": "科技",
+      "title": "特斯拉與SpaceX歷經數月協商宣告合併破局 執行長馬斯克整合計畫受挫",
       "summaryBullets": [
-        "美國中央軍事指揮機構公開上周荷莫茲海峽F-16戰機墜毀原因，證實為友軍誤擊事件。",
-        "初步調查顯示該戰機遭到另一架美軍機誤判為攻擊目標並進行鎖定，飛行員成功彈射獲救。"
+        "特斯拉與SpaceX歷經數月的合併協商，最終因雙方在企業價值評估及合併條件上無法達成共識，正式宣告破局。",
+        "這項原本被市場視為可能締造史上最大規模的企業合併案告吹，使得馬斯克整合旗下科技版圖的戰略計畫遭受挫折。",
+        "消息公布後引發資本市場賣壓，特斯拉股價重挫超過1成，市值大幅蒸發，SpaceX估值也受到波及同步下跌。"
       ],
-      "context": "在中東緊張局勢升溫之際，美軍內部發生友軍誤擊先進戰機的罕見事故，引發外界對高壓作戰環境下通訊識別與交戰規則執行成效的檢討，相關調查結果將作為調整區域戰備安全的重要依據。",
+      "context": "特斯拉與SpaceX若能成功合併，將誕生全球規模空前的垂直整合科技巨獸，涵蓋電動車、能源、太空衛星與人工智慧等領域。然而，龐大的估值落差與公司治理結構的複雜性最終讓談判觸礁。此事件凸顯出當前科技巨頭在資本市場高波動下的策略調整挑戰。",
       "sources": [
         {
-          "refId": "GL-006",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "「F16墜落の原因 別の米軍機が誤って攻撃目標とし捕捉か」米軍",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261207de87496",
-          "publishedAt": "2026-12-07T09:12:00+08:00",
-          "verifiedAt": "2026-12-07T11:36:57+08:00"
+          "refId": "TW-021",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "與SpaceX合併破局 特斯拉股價下跌逾10%",
+          "url": "https://news.pts.org.tw/article/839087",
+          "publishedAt": "2026-12-08T14:18:09+08:00",
+          "verifiedAt": "2026-12-08T15:46:36+08:00"
         },
         {
-          "refId": "GL-008",
+          "refId": "GL-054",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "publishedAt": "2026-12-08T02:08:42+08:00",
+          "verifiedAt": "2026-12-08T15:46:40+08:00"
+        },
+        {
+          "refId": "GL-060",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-          "publishedAt": "2026-12-07T08:45:21+08:00",
-          "verifiedAt": "2026-12-07T11:36:55+08:00"
+          "articleTitle": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "publishedAt": "2026-12-07T22:50:45+08:00",
+          "verifiedAt": "2026-12-08T15:46:40+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T09:12:00+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-08T14:18:09+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "政經",
-      "title": "歐洲右派政治版圖擴張 法國雷朋會晤義國總理梅洛尼",
+      "category": "財經",
+      "title": "輝達高層證實執行長緋聞引發內控疑慮 財報申報延遲拖累股價持續走跌",
       "summaryBullets": [
-        "法國總統大選有力參選人瑪琳·雷朋赴羅馬會晤義大利總理梅洛尼，深化右派合作。",
-        "歐洲保守與極右翼政黨正趁勢尋求跨國結盟，企圖在歐盟政策與區域政治中擴大話語權。"
+        "輝達總法律顧問在國會聽證會上證實，執行長黃仁勳的私人緋聞引發公司內部控制出現重大缺陷，導致季度財報（10-Q）被迫延遲提交。",
+        "財務申報延遲與內控疑慮引發投資人恐慌，加上市場對其庫藏股計畫及相關晶片出口監管的擔憂，導致輝達股價進一步走跌。",
+        "部分董事對於未能及時處理財務申報表達憂慮，也讓這家全球AI晶片霸主的治理機制面臨嚴格檢視。"
       ],
-      "context": "隨著多國政治生態轉向，歐洲極右派與保守勢力正透過頻繁互動凝聚政治共識。這股右傾浪潮不僅衝擊各國內政走向，也對未來歐盟的整合進程、移民政策及對外經貿關係構成深遠影響。",
+      "context": "輝達作為全球人工智慧浪潮的絕對核心，其公司治理與高層動向備受全球金融市場高度關注。此次因高層私領域事件連帶引發內控問題與財報延遲，不僅打擊投資人信心，也為美國政界對其技術出口與合規審查提供更多討論焦點，後續財務透明度將是觀察重點。",
       "sources": [
         {
-          "refId": "GL-015",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "フランス大統領選挙 有力候補ルペン氏と伊メローニ首相が接近",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261207de87469",
-          "publishedAt": "2026-12-07T07:58:00+08:00",
-          "verifiedAt": "2026-12-07T11:36:57+08:00"
+          "refId": "TW-043",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "輝達傳部分董事盼再延財報、庫藏股計畫恐受限？",
+          "url": "https://finance.technews.tw/2026/12/08/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay/",
+          "publishedAt": "2026-12-08T13:20:56+08:00",
+          "verifiedAt": "2026-12-08T15:46:37+08:00"
         },
         {
-          "refId": "GL-041",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "法國瑪琳．雷朋會晤梅洛尼 盼攜手義大利、西班牙重塑歐洲",
-          "url": "https://www.cna.com.tw/news/aopl/202612070003.aspx",
-          "publishedAt": "2026-12-07T02:02:52+08:00",
-          "verifiedAt": "2026-12-07T11:36:57+08:00"
+          "refId": "GL-039",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+          "publishedAt": "2026-12-08T09:09:29+08:00",
+          "verifiedAt": "2026-12-08T15:46:40+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-07T07:58:00+08:00"
+      "latestPublishedAt": "2026-12-08T13:20:56+08:00"
     }
   ]
 }
