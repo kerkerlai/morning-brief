@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-09",
-  "editionLabel": "2026年12月9日 週三",
-  "generatedAt": "2026-12-09T14:51:21+08:00",
+  "editionDate": "2026-12-10",
+  "editionLabel": "2026年12月10日 週四",
+  "generatedAt": "2026-12-10T18:31:13+08:00",
   "generator": {
-    "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 213,
-    "totalVerifiedUrls": 213,
+    "model": "gemini-3.5-flash-lite",
+    "totalCandidatesFetched": 208,
+    "totalVerifiedUrls": 208,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,162 +14,162 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "能源",
-      "title": "核二再運轉計畫拚年底前送件 經濟部加速推進核電重啟評估",
+      "category": "政策",
+      "title": "回應公投與產業需求 政院修法推動核安三原則入法",
       "summaryBullets": [
-        "公投通過廢除非核家園後，經濟部長龔明鑫表示核二廠燃料棒正進行移出，預計今年底前向核安會提出再運轉計畫。",
-        "核三廠再運轉計畫已通過核安會審查，目前正展開自主安全檢查，整體評估程序預計耗時18個月至2年完成。"
+        "行政院會通過《環境基本法》及《氣候變遷因應法》修正草案，將非核家園文字調整為溫室氣體淨零排放目標。",
+        "經濟部指出，重啟核電將依循核安無虞、核廢有解、社會有共識三原則，並根據科學數據進行專業判斷。"
       ],
-      "context": "台灣在11月底公投通過廢除非核家園政策，產業界如工總榮譽理事長許勝雄及和碩董事長童子賢相繼呼籲落實核能穩定基載電力。經濟部依循核安與用過核燃料乾式貯存三原則推進核二、核三再運轉程序，此舉將牽動台灣後續能源配比調整、產業減碳進程與台中電廠減煤承諾之執行節奏。",
+      "context": "針對全國性公民投票案第22案結果，並因應全球AI等新興產業發展及地緣政治情勢，行政院調整相關能源與氣候法規。此舉象徵台灣能源政策轉向多元低碳與務實檢討，後續修法進度與核廢料處理方案將是社會關注焦點。",
       "sources": [
         {
-          "refId": "TW-020",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
-          "url": "https://money.udn.com/money/story/7307/9929575",
-          "publishedAt": "2026-12-09T14:01:25+08:00",
-          "verifiedAt": "2026-12-09T14:50:02+08:00"
+          "articleTitle": "廢除非核家園下一步！政院將修法 經部：推多元能源 挺核電三原則入法",
+          "url": "https://money.udn.com/money/story/7307/9932731",
+          "publishedAt": "2026-12-10T18:25:46+08:00",
+          "verifiedAt": "2026-12-10T18:30:37+08:00"
         },
         {
-          "refId": "TW-025",
+          "refId": "TW-045",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "經長：核二燃料棒移出中 預計年底前提出再運轉計畫",
-          "url": "https://www.cna.com.tw/news/afe/202612090138.aspx",
-          "publishedAt": "2026-12-09T13:53:32+08:00",
-          "verifiedAt": "2026-12-09T14:50:03+08:00"
+          "articleTitle": "核安3原則將入法 行政院：根據科學數據做專業判斷",
+          "url": "https://www.cna.com.tw/news/aipl/202612100231.aspx",
+          "publishedAt": "2026-12-10T17:09:42+08:00",
+          "verifiedAt": "2026-12-10T18:30:40+08:00"
         },
         {
-          "refId": "TW-042",
+          "refId": "TW-067",
           "outletKey": "pts",
           "outletName": "公視新聞",
-          "articleTitle": "工總許勝雄喊話恢復核能發電 經長：盡快送出再運轉計畫",
-          "url": "https://news.pts.org.tw/article/839257",
-          "publishedAt": "2026-12-09T13:31:49+08:00",
-          "verifiedAt": "2026-12-09T14:50:03+08:00"
+          "articleTitle": "因應「廢非核家園」公投過關 政院修法改列溫室氣體淨零目標",
+          "url": "https://news.pts.org.tw/article/839434",
+          "publishedAt": "2026-12-10T15:47:28+08:00",
+          "verifiedAt": "2026-12-10T18:30:41+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-09T14:01:25+08:00"
+      "latestPublishedAt": "2026-12-10T18:25:46+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "財經",
-      "title": "觀望聯準會決策與輝達財報 台股量縮跌343點收38633點",
+      "category": "科技",
+      "title": "聯發科11月營收715億元創新高 AI加速器晶片大幅放量",
       "summaryBullets": [
-        "台股受美國聯準會利率決策及輝達財報出爐前觀望氛圍影響，盤中一度重挫653點下探38323點。",
-        "電子權值股與金融股普遍走弱，尾盤台積電獲買單拉抬收在2120元，加權指數終場下跌343.52點，成交值縮至5395億元。"
+        "IC設計大廠聯發科11月營收首度突破700億元大關，達715.05億元創下歷史新高。",
+        "營收大幅成長主因來自資料中心AI加速器特殊應用晶片（ASIC）業務顯著放量。"
       ],
-      "context": "全球金融市場正面臨關鍵政策與科技巨頭財報驗證期，市場對利率走向與AI資本支出延續力道抱持謹慎態度。台股高檔震盪整理，現貨成交量能隨買盤縮手而降溫，期貨市場亦同步呈現正逆價差波動，投資人正高度聚焦即將公布的央行會議結果與半導體供應鏈展望。",
+      "context": "受惠於全球AI基礎建設持續擴張，台灣半導體與IC設計大廠在高效能運算領域的動能強勁。聯發科此次營收突破新高，反映出其在AI ASIC市場的布局已進入收割期，成為推升整體業績的關鍵引擎。",
       "sources": [
         {
-          "refId": "TW-004",
+          "refId": "TW-017",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "觀望Fed升息及輝達財報 台股收跌343點量縮至5395億元",
-          "url": "https://www.cna.com.tw/news/afe/202612090153.aspx",
-          "publishedAt": "2026-12-09T14:35:06+08:00",
-          "verifiedAt": "2026-12-09T14:50:02+08:00"
+          "articleTitle": "聯發科11月營收715億元創歷史新高 AI ASIC大幅放量",
+          "url": "https://www.cna.com.tw/news/afe/202612100257.aspx",
+          "publishedAt": "2026-12-10T17:46:38+08:00",
+          "verifiedAt": "2026-12-10T18:30:39+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-09T14:35:06+08:00"
+      "latestPublishedAt": "2026-12-10T17:46:38+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "科技",
-      "title": "數發部建置低軌衛星專網 洽談亞馬遜Kuiper預計明年第2季收訊",
+      "category": "產業",
+      "title": "第3季全球十大晶圓代工廠產值創新高 台積電市佔74%",
       "summaryBullets": [
-        "數發部長林宜敬指出，新一代政府低軌通訊衛星專網正與亞馬遜Project Kuiper洽談合作，預計規劃建置2205個地面站點。",
-        "該專網預計最快於明年第2季具備收訊能力，旨在強化台灣緊急通訊韌性並分散單一衛星網絡之依賴與地緣政治風險。"
+        "市調機構集邦科技統計顯示，第3季全球前十大晶圓代工廠總產值達609.4億美元，季增13.9%續創歷史新高。",
+        "台積電受惠於強勁的先進製程需求，市佔率攀升至74%，穩居全球晶圓代工龍頭寶座。"
       ],
-      "context": "為防範天然災害或地緣衝突造成海纜受損等通訊中斷情境，台灣政府積極拓展非地面網絡（NTN）多元備援機制。面對國際商用衛星服務商政策考量，數位發展部轉向引進亞馬遜低軌衛星系統，透過大量布建地面微型接收站點，確保政府核心指揮體系在危機時刻仍能維持運作。",
+      "context": "全球半導體代工市場在人工智慧與高效能運算需求的強烈帶動下持續成長。台積電憑藉技術優勢拉開領先差距，不僅展現極高的市場宰制力，也凸顯台灣在全球半導體供應鏈中的核心地位。",
       "sources": [
         {
-          "refId": "TW-002",
+          "refId": "TW-035",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "數發部：Amazon Leo台明年第2季收訊 建2205站點",
-          "url": "https://money.udn.com/money/story/7307/9929695",
-          "publishedAt": "2026-12-09T14:37:03+08:00",
-          "verifiedAt": "2026-12-09T14:50:01+08:00"
+          "articleTitle": "全球十大晶圓代工廠第3季產值創高 台積電市占74%穩居龍頭",
+          "url": "https://money.udn.com/money/story/5612/9932592",
+          "publishedAt": "2026-12-10T17:30:38+08:00",
+          "verifiedAt": "2026-12-10T18:30:39+08:00"
+        },
+        {
+          "refId": "TW-043",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "全球十大晶圓代工廠第3季產值創高 台積電市占74%穩居龍頭",
+          "url": "https://www.cna.com.tw/news/afe/202612100236.aspx",
+          "publishedAt": "2026-12-10T17:17:53+08:00",
+          "verifiedAt": "2026-12-10T18:30:40+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-09T14:37:03+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-10T17:30:38+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "科技",
-      "title": "SEMI看好半導體設備需求續旺 2028年全球銷售額估達2790億美元",
+      "category": "財經",
+      "title": "前十月實質總薪資年增2.81% 創十一年來同期最高紀錄",
       "summaryBullets": [
-        "SEMI於日本國際半導體展公布報告，2026年全球半導體製造設備銷售額預估年增35.1%至1820億美元，再創新高。",
-        "受AI晶片自研浪潮及先進製程擴產推動，設備銷售額預計連續五年成長，至2028年將挑戰2790億美元規模。"
+        "主計總處公布薪資統計，今年前十月全體受僱員工實質經常性與總薪資延續正成長。",
+        "實質總薪資平均數年增2.81%，創下11年來同期最高水準，顯示薪資成長幅度超越通膨。"
       ],
-      "context": "隨著高階運算需求帶動台積電等晶圓製造大廠持續推進先進製程與先進封裝擴充，全球半導體設備市場展現強勁資本支出動能。雖然美國與盟友擬進一步收緊對中國晶片設備出口管制，但台廠設備模組代工體系受惠於非紅供應鏈重組與國際大廠委外商機，長線展望依然穩健。",
+      "context": "在國內產業受惠於AI商機與製造業擴產帶動下，整體受僱員工薪資水準呈現穩健回升。主計總處數據顯示薪資增幅超越通膨壓力，反映勞動市場實質購買力有所改善，備受外界關注。",
       "sources": [
         {
-          "refId": "TW-018",
+          "refId": "TW-031",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "SEMI：2028年全球半導體設備銷售額估達2,790億美元 連續五年創新高",
-          "url": "https://money.udn.com/money/story/5612/9929612",
-          "publishedAt": "2026-12-09T14:10:24+08:00",
-          "verifiedAt": "2026-12-09T14:50:02+08:00"
+          "articleTitle": "前10月實質總薪資年增2.81% 創11年同期最高",
+          "url": "https://money.udn.com/money/story/5612/9932615",
+          "publishedAt": "2026-12-10T17:37:51+08:00",
+          "verifiedAt": "2026-12-10T18:30:39+08:00"
+        },
+        {
+          "refId": "TW-036",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "前10月實質總薪資年增2.81% 創11年同期最高",
+          "url": "https://www.cna.com.tw/news/afe/202612100244.aspx",
+          "publishedAt": "2026-12-10T17:30:10+08:00",
+          "verifiedAt": "2026-12-10T18:30:39+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-09T14:10:24+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-10T17:37:51+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "產業",
-      "title": "航空雙雄看好2027年市況 AI運力支撐高檔且歐美客運票價有撐",
+      "category": "民生",
+      "title": "防制新興毒品流竄 教育部：毒防條例修法後校園將用唾液快篩",
       "summaryBullets": [
-        "長榮航空表示受AI伺服器與高科技貨運需求挹注，歐美航線票價不易回落，北美與歐洲貨運價格可望維持高檔運作。",
-        "華航則宣布啟動近十年最大規模機隊汰舊換新計畫，透過新機引進及航網優化，全面提升客貨運營運效率。"
+        "為防制俗稱喪屍煙彈的依托咪酯等新興毒品侵入校園，教育部規劃未來引入唾液快篩檢測。",
+        "教育部表示已完成相關人員培訓並採購試劑，待毒品危害防制條例修法完成後可立即上路。"
       ],
-      "context": "全球半導體與高階AI硬體供應鏈持續放量，促使航空貨運結構由傳統消費電子轉向高單價晶片與伺服器機櫃，帶動單位運價居高不下。另一方面，跨國商務差旅與高階旅遊需求具備防禦力，使航空雙雄在面對全球燃油波動與勞工權益協商等挑戰下，仍對中長期營收展望保持樂觀。",
+      "context": "近年新興毒品變化快速，對青少年身心健康構成嚴峻挑戰。行政部門跨部會加強防制，透過校園唾液快篩等預防與篩檢機制，期望在法規完備後第一時間堵絕毒品流入校園，維護學生安全。",
       "sources": [
         {
-          "refId": "TW-014",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "航空雙雄看旺2027年 歐美票價不降、AI 撐貨運高檔",
-          "url": "https://money.udn.com/money/story/5612/9929623",
-          "publishedAt": "2026-12-09T14:15:51+08:00",
-          "verifiedAt": "2026-12-09T14:50:01+08:00"
-        },
-        {
-          "refId": "TW-049",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "控長榮外籍空服員占比逾22% 工會憂壓縮本籍權益赴勞部陳情",
-          "url": "https://news.pts.org.tw/article/839260",
-          "publishedAt": "2026-12-09T13:26:38+08:00",
-          "verifiedAt": "2026-12-09T14:50:03+08:00"
-        },
-        {
-          "refId": "TW-063",
+          "refId": "TW-047",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "工會質疑外籍空服員衝擊工作權 長榮航：不影響就業機會",
-          "url": "https://www.cna.com.tw/news/ahel/202612090116.aspx",
-          "publishedAt": "2026-12-09T13:05:44+08:00",
-          "verifiedAt": "2026-12-09T14:50:05+08:00"
+          "articleTitle": "校園唾液快篩防毒 教部：修法完成後可立刻上路",
+          "url": "https://www.cna.com.tw/news/ahel/202612100228.aspx",
+          "publishedAt": "2026-12-10T17:01:36+08:00",
+          "verifiedAt": "2026-12-10T18:30:40+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-09T14:15:51+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-10T17:01:36+08:00"
     }
   ],
   "world": [
@@ -177,180 +177,162 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "科技",
-      "title": "防範AI破解網路安全加密技術 Anthropic限縮Claude模型使用權限",
+      "category": "財經",
+      "title": "聯準會今年第二次調升利率 儘管白宮施壓仍預告明年續升",
       "summaryBullets": [
-        "AI新創巨頭Anthropic正式發布使用限制，嚴禁旗下Claude模型被用於密碼學弱點探測與破解網路安全加密系統。",
-        "此舉源於近期AI在進階數學與密碼破譯取得顯著突破，引發各國政府與資安專家對全球通訊和交易加密防線失守之擔憂。"
+        "美國聯準會（Fed）在政策會議中投票決定將基準利率調升四分之一個百分點，以持續抑制通膨。",
+        "此舉無視美國總統川普日前公開要求降息的呼籲，並暗示明年可能進一步升息。"
       ],
-      "context": "現代金融體系、政府機密與民生通訊皆建立在公鑰加密基礎上。近期大語言模型展現出解讀複雜數學結構的潛能，令資安防線面臨前所未有的威脅。包括微軟在內的科技業高層已密集對AI安全風險發出警告，促使模型開發商在技術失控前主動祭出使用合規紅線，預防惡意黑客利用生成式模型發動大規模攻擊。",
+      "context": "美國央行獨立性再度成為市場焦點。在通膨與經濟成長權衡之下，聯準會決議緊縮貨幣政策，引發國際金融市場與匯市波動，投資人正密切評估後續對全球借貸成本與資本市場的影響。",
       "sources": [
         {
-          "refId": "TW-065",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "Anthropic 收緊 Claude 使用限制，嚴禁破解加密技術",
-          "url": "https://infosecu.technews.tw/2026/12/09/anthropic-updates-claude-s-usage-policy-and-cyber-safeguards-for-cryptanalysis/",
-          "publishedAt": "2026-12-09T12:54:38+08:00",
-          "verifiedAt": "2026-12-09T14:50:04+08:00"
-        },
-        {
-          "refId": "GL-002",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-          "publishedAt": "2026-12-09T14:36:58+08:00",
-          "verifiedAt": "2026-12-09T14:50:01+08:00"
-        },
-        {
-          "refId": "GL-040",
+          "refId": "GL-051",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Anthropic bans using Claude chatbot to crack encryption systems",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-          "publishedAt": "2026-12-09T06:37:46+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
+          "articleTitle": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "publishedAt": "2026-12-10T06:49:18+08:00",
+          "verifiedAt": "2026-12-10T18:30:44+08:00"
+        },
+        {
+          "refId": "GL-058",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+          "publishedAt": "2026-12-10T05:02:37+08:00",
+          "verifiedAt": "2026-12-10T18:30:44+08:00"
+        },
+        {
+          "refId": "GL-063",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+          "publishedAt": "2026-12-10T03:05:41+08:00",
+          "verifiedAt": "2026-12-10T18:30:44+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-09T14:36:58+08:00"
+      "latestPublishedAt": "2026-12-10T06:49:18+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "政經",
-      "title": "美司法部起訴涉案陸籍高層 控其借道新加坡非法迂迴轉運輝達晶片",
+      "category": "科技",
+      "title": "捲入中國間諜相關調查 輝達執行長黃仁勳年基本給遭砍至1美元",
       "summaryBullets": [
-        "美國司法部正式起訴三名涉及新加坡企業Megaspeed之人士，指控其串謀將搭載輝達技術的高階AI伺服器非法轉運往中國。",
-        "調查指出涉案公司幹部曾與中國情報單位接觸，顯示美方正全面升級防範AI先進晶片透過第三國走私的出口管制執法。"
+        "美國半導體大廠輝達（Nvidia）公布最新薪酬結構，將執行長黃仁勳的年基本薪資大砍至1美元。",
+        "此次薪酬調整正值輝達提交延遲的財報之際，此前黃仁勳因與涉及中國情報協力者的相關調查備受關注。"
       ],
-      "context": "美國針對中國先進半導體的出口管制持續收緊，但高階AI運算晶片的走私網絡亦日趨隱蔽複雜。此案凸顯跨國貿易仲介利用東南亞等第三地做為白手套的漏洞，已成為美方司法與情報部門鎖定重點。隨著美國可能進一步協調荷蘭ASML與日本設備廠加大出口限制作為，美中圍繞關鍵算力硬體的科技地緣博弈將更趨白熱化。",
+      "context": "這項重大人事與薪酬調整反映出科技巨頭在高風險地緣政治與合規壓力下的應對措施。隨著美國對晶片出口與安全審查日益嚴格，輝達的高層動向與營運透明度已成為市場與監管機構的焦點。",
       "sources": [
         {
-          "refId": "GL-031",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261209de88749",
-          "publishedAt": "2026-12-09T08:56:00+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
-        },
-        {
-          "refId": "GL-051",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-          "publishedAt": "2026-12-09T04:05:39+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
-        },
-        {
-          "refId": "GL-054",
+          "refId": "GL-004",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-          "publishedAt": "2026-12-09T02:58:15+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
+          "articleTitle": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+          "publishedAt": "2026-12-10T18:10:25+08:00",
+          "verifiedAt": "2026-12-10T18:30:37+08:00"
+        },
+        {
+          "refId": "GL-039",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395",
+          "publishedAt": "2026-12-10T10:17:00+08:00",
+          "verifiedAt": "2026-12-10T18:30:44+08:00"
+        },
+        {
+          "refId": "GL-047",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+          "publishedAt": "2026-12-10T07:38:18+08:00",
+          "verifiedAt": "2026-12-10T18:30:44+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-09T08:56:00+08:00"
+      "latestPublishedAt": "2026-12-10T18:10:25+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "政經",
-      "title": "德國極右翼AfD首度執掌邦政府 薩克森安哈特邦政權翻轉撼動政局",
+      "category": "政策",
+      "title": "美眾議院通過禁售中國車法案 歐洲對中國車廠擴大輸出高度警戒",
       "summaryBullets": [
-        "德國另類選擇黨（AfD）候選人齊格蒙德贏得薩克森-安哈特邦首長職位，成為二戰以來首位執掌德國邦政府的極右翼領袖。",
-        "德國總理對此公開示警，形容這是德國戰後政治史上的重大轉折點，引發歐洲主流政壇對極端勢力崛起的強烈震盪。"
+        "美國聯邦眾議院通過法案，擬禁止中國等地的汽車在美製造與銷售，以防範國家安全風險。",
+        "另一方面，今年前11個月中國汽車出口突破千萬大關，引發歐洲等市場對產能過剩與價格戰的高度警戒。"
       ],
-      "context": "受通膨壓力、能源轉型成本及移民議題衝擊，德國乃至整個歐洲的民粹主義勢力持續向地方與中央滲透。此次AfD突破長期以來主流政黨圍堵極右翼的防線，不僅重創既有執政聯盟的政治威信，亦加深了德國在歐洲聯盟內部政策協調的不確定性，為即將到來的聯邦大選投下巨大震撼彈。",
+      "context": "中國汽車產業急遽擴張與海外輸出引發美歐等主要經濟體強烈防範。從美國祭出市場禁令到歐洲面臨價格破壞壓力，全球汽車供應鏈與地緣政治的博弈正進入白熱化階段。",
       "sources": [
         {
-          "refId": "GL-061",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-          "publishedAt": "2026-12-09T00:56:50+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
-        },
-        {
-          "refId": "GL-072",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "A far-right party will lead a German state for the first time since the Nazi era",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-          "publishedAt": "2026-12-08T20:29:28+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
+          "refId": "GL-003",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "中国の自動車輸出 1000万台を突破 急増に欧州などで警戒感",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89794",
+          "publishedAt": "2026-12-10T18:11:32+08:00",
+          "verifiedAt": "2026-12-10T18:30:37+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-09T00:56:50+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-10T18:11:32+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "政策",
-      "title": "因應AI資料中心電力需求遽增 法國宣布加碼興建8座核能反應爐",
+      "category": "國際",
+      "title": "南韓憲政史首例 國會推進大法院長曹喜大彈劾案程序",
       "summaryBullets": [
-        "法國總統馬克宏宣布，除了原先規劃的6座反應爐外，政府將進一步追加興建8座全新核能反應爐。",
-        "擴建計畫主要為因應生成式AI快速普及後，大型雲端資料中心與產業電氣化對低碳基載電力的龐大消耗需求。"
+        "南韓韓國國會召開全體會議，針對大法院長曹喜大提出彈劾案進行表決。",
+        "若彈劾案順利通過，將啟動南韓司法史上首次針對最高司法首長的彈劾審判程序，曹喜大最快將被暫停職務。"
       ],
-      "context": "隨著AI算力基礎設施的大規模擴展，全球科技巨頭與已開發國家正面臨空前的電力供應瓶頸。法國仰賴既有核電技術優勢，選擇以大規模核反應爐擴建作為解方，兼顧脫碳目標與能源自主性。這項政策亦反映出歐美各國在發展AI核心競爭力時，已將核能視為穩定且具備規模效應的關鍵能源基礎支柱。",
+      "context": "此事件為南韓政壇與司法界投下震撼彈，凸顯行政與司法體系之間的緊張關係。韓國憲政史上從未有大法院長遭到彈劾，後續發展將對南韓司法獨立與政治局勢產生深遠影響。",
       "sources": [
         {
-          "refId": "GL-044",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "仏 原子炉8基を追加建設へ AIなどの電力需要増加に対応",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261209de88741",
-          "publishedAt": "2026-12-09T06:15:00+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
+          "refId": "GL-022",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "韓國司法史上首次大法院長遭彈劾 國會下午表決",
+          "url": "https://www.cna.com.tw/news/aopl/202612100165.aspx",
+          "publishedAt": "2026-12-10T14:51:24+08:00",
+          "verifiedAt": "2026-12-10T18:30:43+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-09T06:15:00+08:00"
+      "latestPublishedAt": "2026-12-10T14:51:24+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "國際",
-      "title": "美國政府停擺危機升溫 五角大廈傳恐暫停援烏並啟動歐洲撤軍",
+      "category": "能源",
+      "title": "英國氣象局預測2027恐成史上最熱年 全球均溫升幅逼近1.7度",
       "summaryBullets": [
-        "面對國會預算案卡關與政府關門危機，川普拋出若聯邦預算未過將停止對烏克蘭各項援助，並自各洲基地撤離美軍部隊。",
-        "美媒揭露五角大廈已在評估暫停對烏軍援與自歐洲調整駐軍之應變方案，引發北約盟邦與烏克蘭對防衛架構的高度焦慮。"
+        "英國氣象局發布最新預測指出，2027年極可能超越往年，成為全球有紀錄以來最熱的一年。",
+        "預估明後年全球平均氣溫將比工業化前水準高出攝氏1.7度，氣候變遷加劇引發關注。"
       ],
-      "context": "美國國會短期撥款法案面臨最後期限，預算爭端再次將聯邦政府推向停擺邊緣。此次白宮將政府停擺與對外軍援、海外駐軍重新部署相連結，不僅被視為對國會兩黨極限施壓的戰術籌碼，更反映出華府可能轉向戰略收縮的新外交方針，為歐洲區域安全與俄烏戰爭走向增添極高的地緣風險。",
+      "context": "隨著聖嬰現象與溫室氣體累積效應持續發酵，極端氣候頻率與強度正不斷刷新紀錄。科學家與國際氣象組織持續對全球升溫趨勢提出警示，敦促各國加快落實減碳與氣候調適政策。",
       "sources": [
         {
-          "refId": "TW-035",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "川普稱美國政府若停擺 將被迫停止援烏並從各洲撤軍",
-          "url": "https://news.pts.org.tw/article/839254",
-          "publishedAt": "2026-12-09T13:41:34+08:00",
-          "verifiedAt": "2026-12-09T14:50:02+08:00"
-        },
-        {
-          "refId": "GL-073",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-          "publishedAt": "2026-12-08T20:18:11+08:00",
-          "verifiedAt": "2026-12-09T14:50:08+08:00"
+          "refId": "GL-014",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "英氣象局：2027恐成史上最熱年 全球均溫升幅估達1.7度",
+          "url": "https://www.cna.com.tw/news/aopl/202612100199.aspx",
+          "publishedAt": "2026-12-10T15:57:36+08:00",
+          "verifiedAt": "2026-12-10T18:30:43+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-09T13:41:34+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-10T15:57:36+08:00"
     }
   ]
 }
