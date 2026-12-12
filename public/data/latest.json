@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-11",
-  "editionLabel": "2026年12月11日 週五",
-  "generatedAt": "2026-12-11T19:38:16+08:00",
+  "editionDate": "2026-12-12",
+  "editionLabel": "2026年12月12日 週六",
+  "generatedAt": "2026-12-12T19:54:58+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 208,
-    "totalVerifiedUrls": 205,
+    "totalCandidatesFetched": 211,
+    "totalVerifiedUrls": 211,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,174 +14,171 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "市場",
-      "title": "通膨與升息疑慮引爆股匯雙殺 台股重挫2065點新台幣走貶",
+      "category": "政策",
+      "title": "衛福部公告醫療機構設置標準修正 醫學中心三班護病比明年5月上路",
       "summaryBullets": [
-        "台股終場大跌2065.73點、跌幅達5.31%，正式失守37000點大關。",
-        "匯市同步承壓，新台幣兌美元終場收在33.096元、重貶8.8分，創逾半個月新低且週線連2黑。",
-        "金管會指出台股跌幅介於亞洲主要股市之間，主因美股科技板塊回檔及聯準會緊縮預期升溫。"
+        "衛福部修正醫療機構設置標準將三班護病比正式入法，醫學中心預計於2027年5月1日率先實施。",
+        "區域醫院與地區醫院則分別延至2028年1月與5月實施，護理團體對原訂明年底全面上路承諾跳票表示遺憾。"
       ],
-      "context": "受美股重挫與美國通膨數據居高不下影響，亞洲市場對聯準會進一步升息的擔憂加劇。外資恐慌性撤出導致台股與新台幣遭遇嚴峻修正，短線金融市場震盪加劇，後續需密切觀察外資資金動向與國際通膨指標走勢。",
+      "context": "三班護病比入法旨在緩解醫護過勞與改善照護品質，但由於各級醫院護理人力缺口與區域資源不均，主管機關採取階段性推動策略，後續各層級醫院的人力補足進度與留任政策仍為關鍵。",
       "sources": [
         {
-          "refId": "TW-007",
+          "refId": "TW-009",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "金管會：台股跌5.31%居亞洲主要股市之間 續關心國際情勢",
-          "url": "https://money.udn.com/money/story/5612/9935019",
-          "publishedAt": "2026-12-11T18:54:29+08:00",
-          "verifiedAt": "2026-12-11T19:37:34+08:00"
+          "articleTitle": "護理界遺憾⋯衛福部公告醫療法子法 3班護病比「明年底實施」正式跳票",
+          "url": "https://money.udn.com/money/story/7307/9935930",
+          "publishedAt": "2026-12-12T19:06:46+08:00",
+          "verifiedAt": "2026-12-12T19:53:36+08:00"
         },
         {
-          "refId": "TW-041",
+          "refId": "TW-044",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "三班護病比正式入法 醫學中心明年5月先實施",
+          "url": "https://news.pts.org.tw/article/839760",
+          "publishedAt": "2026-12-12T15:02:27+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
+        },
+        {
+          "refId": "TW-065",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "股匯雙殺台股重挫2千點 新台幣收33.096元逾半個月低點",
-          "url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
-          "publishedAt": "2026-12-11T17:48:38+08:00",
-          "verifiedAt": "2026-12-11T19:37:37+08:00"
+          "articleTitle": "三班護病比正式入法 醫學中心2027年5月率先上路",
+          "url": "https://www.cna.com.tw/news/ahel/202612120076.aspx",
+          "publishedAt": "2026-12-12T12:49:36+08:00",
+          "verifiedAt": "2026-12-12T19:53:38+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-11T18:54:29+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-12T19:06:46+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "科技",
-      "title": "Garmin擴大全球多元製造佈局 台灣研發與產值占比仍達9成",
+      "category": "產業",
+      "title": "因應消費與電商轉型 華航證實2027年起全面停售機上免稅品",
       "summaryBullets": [
-        "Garmin近年透過併購與供應鏈垂直整合推動全球產地多元化，但台灣仍維持核心樞紐角色。",
-        "高層指出台灣廠產值占全球比重高達九成，堪稱支撐全球供應鏈的「工廠的工廠」。"
+        "中華航空證實因應旅客購物模式轉變，規劃自2027年1月1日起正式停止販售機上免稅商品。",
+        "此舉為國籍航空首例，航司業務近年已逐步轉向地面電商模式，免稅推車服務將步入歷史。"
       ],
-      "context": "穿戴裝置與衛星導航巨頭Garmin面對全球地緣政治與供應鏈分散需求，雖在海外擴展據點，但憑藉台灣成熟的高端製造與研發聚落，仍將核心高附加價值產能牢牢扎根台灣，凸顯台灣在精密硬體製造領域的不可替代性。",
+      "context": "航機載重直接影響燃油消耗，加上行動網路與地面電商成熟，傳統機上免稅品銷售空間持續被壓縮。華航此決策有助於減輕空服員機艙作業壓力並優化燃油效率，亦反映航空零售模式的結構性轉型。",
       "sources": [
         {
-          "refId": "TW-028",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "Garmin全球製造基地多元化 台灣擔綱核心產值占9成",
-          "url": "https://money.udn.com/money/story/5612/9934966",
-          "publishedAt": "2026-12-11T18:08:12+08:00",
-          "verifiedAt": "2026-12-11T19:37:35+08:00"
+          "articleTitle": "創國籍航空首例！華航明年元旦起停賣機上免稅品",
+          "url": "https://money.udn.com/money/story/5612/9936492",
+          "publishedAt": "2026-12-12T19:10:09+08:00",
+          "verifiedAt": "2026-12-12T19:53:36+08:00"
         },
         {
-          "refId": "TW-035",
+          "refId": "TW-042",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "Garmin全球製造基地多元化 台灣擔綱核心產值占9成",
-          "url": "https://www.cna.com.tw/news/afe/202612110221.aspx",
-          "publishedAt": "2026-12-11T17:57:55+08:00",
-          "verifiedAt": "2026-12-11T19:37:39+08:00"
-        },
-        {
-          "refId": "TW-046",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "Garmin 擴張全球生產據點，台灣產值高達九成",
-          "url": "https://finance.technews.tw/2026/12/11/garmin-playground-2026/",
-          "publishedAt": "2026-12-11T17:29:14+08:00",
-          "verifiedAt": "2026-12-11T19:37:37+08:00"
+          "articleTitle": "傳2027年取消機上免稅品販售 華航：近期將公告",
+          "url": "https://www.cna.com.tw/news/ahel/202612120102.aspx",
+          "publishedAt": "2026-12-12T15:16:36+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-11T18:08:12+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-12T19:10:09+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "財經",
-      "title": "11月總稅收創歷史同期新高 財政部預估全年中央稅收恐短徵500億",
+      "category": "科技",
+      "title": "全球AI算力需求旺盛 竹科2026年營業額估增六成破2.7兆",
       "summaryBullets": [
-        "今年前11月全國賦稅實徵淨額達4兆4988億元，創歷年同期新高，年增25.6%。",
-        "11月證券交易稅實徵511億元，年增54.9%雖創同期新高，但已連續5個月呈現月減。",
-        "財政部推估全年中央政府稅收可能短徵300億至500億元，地方政府則預計超徵逾千億元。"
+        "受惠全球人工智慧發展帶動先進半導體與高速運算需求，竹科2026年營業額估達2.73兆元，年增60.6%。",
+        "新竹科學園區管理局預期產業動能將延續，2027年園區營業額目標挑戰2.95兆元。"
       ],
-      "context": "儘管全年累積稅收在AI熱潮帶動下寫下新猷，但下半年台股交投轉向震盪量縮，導致證交稅動能連月降溫。中央與地方稅收表現出現明顯結構性分歧，成為編列與執行未來財政預算的重要觀察點。",
+      "context": "全球科技巨頭持續擴建AI基礎建設，帶動台灣先進製程晶片與伺服器供應鏈維持高檔運轉。新竹科學園區的高成長顯示台灣半導體聚落的核心地位，未來供電穩定度與擴廠土地供應仍是長期挑戰。",
       "sources": [
         {
-          "refId": "TW-029",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "交投逐步降溫 11月證交稅連5個月月減、仍創同月最高",
-          "url": "https://money.udn.com/money/story/5612/9934964",
-          "publishedAt": "2026-12-11T18:08:11+08:00",
-          "verifiedAt": "2026-12-11T19:37:36+08:00"
-        },
-        {
-          "refId": "TW-036",
+          "refId": "TW-069",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "交投逐步降溫 11月證交稅連5個月月減、仍創同月最高",
-          "url": "https://www.cna.com.tw/news/afe/202612110220.aspx",
-          "publishedAt": "2026-12-11T17:57:53+08:00",
-          "verifiedAt": "2026-12-11T19:37:36+08:00"
+          "articleTitle": "先進半導體需求旺 竹科2027年營業額挑戰2.95兆元",
+          "url": "https://www.cna.com.tw/news/afe/202612120072.aspx",
+          "publishedAt": "2026-12-12T12:29:27+08:00",
+          "verifiedAt": "2026-12-12T19:53:39+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-11T18:08:11+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-12T12:29:27+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "政經",
-      "title": "花蓮縣長重新計票全數完成 張峻陣營緊咬選務缺失擬提選舉無效",
+      "category": "產業",
+      "title": "研調估明年NAND Flash供給增幅勝需求 報價恐面臨下修壓力",
       "summaryBullets": [
-        "花蓮地院歷時6個工作天完成全縣344個票箱驗票，合議庭將正式確認最終得票數據。",
-        "張峻律師團主張票數差距拉近近百票，且選務存在重大反常瑕疵，將依法提起選舉無效訴訟。",
-        "國民黨游淑貞陣營則強調重新計票仍由其勝出，雙方後續將進入司法攻防。"
+        "市調機構集邦科技預期，2027年全球NAND Flash位元供給將成長25%至30%。",
+        "因供給增幅高於終端位元需求增長，預估2027年NAND Flash市場價格將面臨修正壓力。"
       ],
-      "context": "花蓮縣長選戰以357票的極小差距落幕後引發驗票程序。雖然重新計票未翻轉當前勝負格局，但落敗方緊咬投開票程序瑕疵發動選舉無效訴訟，預期將延續地方政局與行政體系的法律不確定性。",
+      "context": "記憶體原廠產能恢復與製程推進帶動產出增加，但在消費性電子復甦力道仍顯溫和的情況下，市場可能重回供過於求態勢，相關模組廠與控制晶片業者需留意庫存調整與毛利率波動風險。",
       "sources": [
         {
-          "refId": "TW-004",
+          "refId": "TW-019",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "花蓮縣長選舉驗票完成 地院將開合議庭確認票數後對外公布",
-          "url": "https://money.udn.com/money/story/7307/9935024",
-          "publishedAt": "2026-12-11T19:01:24+08:00",
-          "verifiedAt": "2026-12-11T19:37:35+08:00"
+          "articleTitle": "市調：NAND Flash明年供給增幅勝需求 預期價格修正",
+          "url": "https://money.udn.com/money/story/5612/9936461",
+          "publishedAt": "2026-12-12T18:36:44+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
         },
         {
-          "refId": "TW-014",
+          "refId": "TW-020",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "花蓮縣長選舉重新計票作業完成 張峻陣營將提選舉無效訴訟",
-          "url": "https://www.cna.com.tw/news/aipl/202612110234.aspx",
-          "publishedAt": "2026-12-11T18:32:24+08:00",
-          "verifiedAt": "2026-12-11T19:37:35+08:00"
+          "articleTitle": "市調：NAND Flash明年供給增幅勝需求 預期價格修正",
+          "url": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "publishedAt": "2026-12-12T18:27:22+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-11T19:01:24+08:00"
+      "latestPublishedAt": "2026-12-12T18:36:44+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "產業",
-      "title": "台化南亞攜手富邦注資300億 打造80MW人工智慧運算中心",
+      "category": "財經",
+      "title": "中油宣布國內油價連13凍 創下國內汽柴油最長凍漲紀錄",
       "summaryBullets": [
-        "台化、南亞與富邦金控集團簽署合作意向書，規劃投入300億元建置80MW大型AIDC設施。",
-        "該案預計於2027年底前完成水電供應基礎設施，目標藉此吸引後續千億元算力設備進駐。"
+        "中油宣布自14日零時起國內汽柴油價格維持不變，國內油價已連續13週未調整，續寫最長凍漲紀錄。",
+        "自2月底迄今中油已累計31度凍漲，95無鉛汽油每公升維持在32.7元、柴油每公升29.9元。"
       ],
-      "context": "台塑集團積極推動資產活化與綠能高值化轉型，看準雲端與AI模型推論需求井噴，攜手金融資本跨足算力基礎建設，展現傳統石化產業轉型布局高效能運算園區的關鍵步伐。",
+      "context": "受國際油價震盪及國內平穩機制運作影響，中油持續吸收部分油價漲幅以穩定民生物價，惟長期凍漲亦對國營事業營運成本與吸收虧損額度帶來財務壓力。",
       "sources": [
         {
-          "refId": "TW-057",
+          "refId": "TW-017",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "下周國內油價連13凍 續寫最長凍漲紀錄",
+          "url": "https://money.udn.com/money/story/5612/9936401",
+          "publishedAt": "2026-12-12T18:57:26+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
+        },
+        {
+          "refId": "TW-027",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "台化南亞結盟富邦砸300億建AIDC 預計2027年底供水電",
-          "url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
-          "publishedAt": "2026-12-11T16:40:22+08:00",
-          "verifiedAt": "2026-12-11T19:37:38+08:00"
+          "articleTitle": "國際油價震盪 中油：14日起汽柴油價格不調整",
+          "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+          "publishedAt": "2026-12-12T17:21:33+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-11T16:40:22+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-12T18:57:26+08:00"
     }
   ],
   "world": [
@@ -189,199 +186,189 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "國際",
-      "title": "艾森科特接任以色列新總理 川普致賀且宣示落實加薩和平計畫",
+      "category": "政經",
+      "title": "美國參議院通過臨時撥款法案 成功化解聯邦政府停擺危機",
       "summaryBullets": [
-        "前軍事首長艾森科特籌組多元聯合政府終結尼坦雅胡掌權，正式就任以色列總理並召開首場內閣會議。",
-        "新政府宣誓將尊重並全面推進ガザ和平計畫，美國總統川普致賀並邀請其訪問白宮。",
-        "中東地緣升級風險因政權交替出現緩和跡象，國際原油價格聞訊重挫近5%。"
+        "美國聯邦參議院表決通過眾議院已批准的短期支出法案，並送交總統川普簽署。",
+        "該法案確保聯邦政府在短期內維持正常運作，及時避免了部分政府機構因資金耗盡而關門。"
       ],
-      "context": "尼坦雅胡下台宣告以色列政治版圖重組，艾森科特領導的脆弱執政聯盟需在國會未過半的局勢下穩定政局。市場對中東緊張局勢降溫的預期帶動油價顯著回調，後續觀察重點在於和平計畫能否實質執行。",
+      "context": "美國兩黨在新會期預算分配與財政支出赤字上持續拉鋸，臨時支出法案僅是爭取協商時間的權宜之計，市場後續仍將密切關注正式財政撥款法案能否在期限前達成妥協。",
       "sources": [
         {
-          "refId": "TW-039",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "以色列換總理牽動伊朗戰局 國際油價重挫近5%",
-          "url": "https://www.cna.com.tw/news/aopl/202612110216.aspx",
-          "publishedAt": "2026-12-11T17:52:45+08:00",
-          "verifiedAt": "2026-12-11T19:37:37+08:00"
-        },
-        {
-          "refId": "GL-011",
+          "refId": "GL-020",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "イスラエル新政権始動 連立拡大し政権運営安定できるか",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90393",
-          "publishedAt": "2026-12-11T18:19:00+08:00",
-          "verifiedAt": "2026-12-11T19:37:35+08:00"
+          "articleTitle": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
+          "publishedAt": "2026-12-12T15:46:00+08:00",
+          "verifiedAt": "2026-12-12T19:53:38+08:00"
         },
         {
-          "refId": "GL-018",
+          "refId": "GL-030",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-          "publishedAt": "2026-12-11T17:53:07+08:00",
-          "verifiedAt": "2026-12-11T19:37:36+08:00"
+          "articleTitle": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "publishedAt": "2026-12-12T11:54:14+08:00",
+          "verifiedAt": "2026-12-12T19:53:39+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-11T18:19:00+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-12T15:46:00+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "科技",
-      "title": "黃仁勳赴美聽證承諾強化流向管控 美議員緊盯晶片走私中國漏洞",
+      "category": "國際",
+      "title": "塞爾維亞首都近郊炸藥廠發生連環爆炸 釀數死約700人傷",
       "summaryBullets": [
-        "輝達執行長黃仁勳於美國國會作證，議員對該公司AI晶片遭走私進入中國表達強烈國安關切。",
-        "輝達宣布將加強管控措施，研擬對部分客戶保留晶片所有權並全程追蹤設備所在與使用者。"
+        "塞爾維亞貝爾格勒近郊一座炸藥工廠夜間發生強烈爆炸並引發大火，當局已宣布進入緊急狀態並疏散居民。",
+        "緊急救援部門通報爆炸造成大範圍設施毀損，已造成數人喪生，受傷人數攀升至約700人。"
       ],
-      "context": "美國對華高科技出口禁令持續收緊，但非法轉口與雲端繞道事件屢遭曝光，引發跨黨派國會議員對輝達晶片監管不力的質疑，預示著未來美方對高階晶片溯源管理機制將邁入更嚴苛的法規審查時代。",
+      "context": "該工廠為當地重要國防工業設施，突發大規模爆炸引發周邊居民恐慌與重大傷亡。塞國政府正深入調查爆炸成因是否涉及工安違規或外力介入，周邊安全防護體系亦面臨檢討。",
       "sources": [
         {
           "refId": "GL-001",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-          "publishedAt": "2026-12-11T19:15:53+08:00",
-          "verifiedAt": "2026-12-11T19:37:34+08:00"
+          "articleTitle": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+          "publishedAt": "2026-12-12T19:33:13+08:00",
+          "verifiedAt": "2026-12-12T19:53:36+08:00"
         },
         {
-          "refId": "GL-048",
+          "refId": "GL-007",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "塞爾維亞炸藥廠爆炸案增至約700傷 救難人員通報數人喪生",
+          "url": "https://www.cna.com.tw/news/aopl/202612120153.aspx",
+          "publishedAt": "2026-12-12T18:41:31+08:00",
+          "verifiedAt": "2026-12-12T19:53:36+08:00"
+        },
+        {
+          "refId": "GL-010",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
-          "publishedAt": "2026-12-11T10:30:00+08:00",
-          "verifiedAt": "2026-12-11T19:37:41+08:00"
+          "articleTitle": "セルビア 防衛産業工場で大規模な爆発 死傷者多数か",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
+          "publishedAt": "2026-12-12T18:18:30+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
+        },
+        {
+          "refId": "GL-014",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "publishedAt": "2026-12-12T17:18:01+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-11T19:15:53+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-12T19:33:13+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "國際",
-      "title": "擺脫長期情報依賴 美國盟邦加拿大宣布籌建首座對外情報機構",
+      "category": "科技",
+      "title": "白宮下令聯邦機關全面盤點資安漏洞 嚴防AI技術助長網攻風險",
       "summaryBullets": [
-        "加拿大總理卡尼宣布啟動建立類似英國軍情六處（MI6）的加拿大首座專職對外情報機構。",
-        "官方強調此舉旨在扭轉數十年來過度依賴美英等盟友情報的現狀，爭取更大的國家戰略自主性。"
+        "美國白宮發布備忘錄，要求所有聯邦非軍事機構在90天內對連網系統進行全面資安風險評估。",
+        "官方指出AI技術的快速發展已大幅降低駭客發動複雜網路攻擊的門檻，須加速防禦升級。"
       ],
-      "context": "加拿大是七大工業國組織（G7）中唯一長期缺乏專屬海外情報機構的國家。在地緣政治陣營摩擦加劇與外國干預威脅上升的背景下，渥太華政府推動情報體系獨立自主，象徵其國家安全戰略的重大轉型。",
+      "context": "近期跨國企業與各國出入境系統頻遭駭客滲透，AI生成式惡意軟體與自動化攻擊增加關鍵基礎設施風險，華府此舉顯示國家級資安防禦正加速轉向主動防範策略。",
       "sources": [
         {
-          "refId": "GL-046",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89963",
-          "publishedAt": "2026-12-11T10:35:00+08:00",
-          "verifiedAt": "2026-12-11T19:37:41+08:00"
-        },
-        {
-          "refId": "GL-062",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Canada launches first foreign spy agency ‘to determine own destiny’",
-          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-          "publishedAt": "2026-12-11T04:12:34+08:00",
-          "verifiedAt": "2026-12-11T19:37:41+08:00"
-        },
-        {
-          "refId": "GL-066",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Canada has been quietly building its first ever foreign spy service, Carney says",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
-          "publishedAt": "2026-12-11T02:01:01+08:00",
-          "verifiedAt": "2026-12-11T19:37:41+08:00"
+          "refId": "GL-018",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "AI技術發展助長網攻風險 川普下令聯邦機關盤點資安漏洞",
+          "url": "https://www.cna.com.tw/news/aopl/202612120111.aspx",
+          "publishedAt": "2026-12-12T15:51:56+08:00",
+          "verifiedAt": "2026-12-12T19:53:37+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-11T10:35:00+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-12T15:51:56+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "財經",
-      "title": "英國10月經濟意外陷入零成長 能源高漲衝擊消費且AI提振效應趨緩",
+      "category": "國際",
+      "title": "俄烏元首通話支持年節停火提議 擬推動開戰以來最大規模換俘",
       "summaryBullets": [
-        "英國官方統計顯示10月GDP呈現零成長，明顯低於市場預期的0.1%以及9月的0.2%增幅。",
-        "消費者面臨高昂能源價格抑制實體支出，市場亦開始擔憂AI熱潮對宏觀經濟的拉動效果逐漸鈍化。"
+        "俄烏兩國領導人分別與美國總統川普進行通話，對年末及東正教聖誕節期間的暫時停火方案釋出正面訊號。",
+        "雙方同時敲定將進行俄烏開戰以來最大規模的人道換俘行動，預計釋放總計3,404名戰俘。"
       ],
-      "context": "歐洲主要經濟體復甦力道依舊脆弱。在高利率與生活成本高昂的雙重壓力下，製造業與家庭消費動能受限，即便先前有數位轉型與算力投資支撐，英國經濟仍面臨成長停滯與結構性疲軟的雙重考驗。",
+      "context": "戰事延宕多年造成雙方龐大耗損，此次年節短期停火與大規模換俘雖屬局部人道措施，但被視為外交調解的關鍵突破口，後續停火落實程度將成為評估未來和平談判可能性的重要指標。",
       "sources": [
         {
-          "refId": "TW-060",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "英國10月經濟意外零成長 AI熱潮助力恐消退",
-          "url": "https://www.cna.com.tw/news/aopl/202612110175.aspx",
-          "publishedAt": "2026-12-11T16:33:15+08:00",
-          "verifiedAt": "2026-12-11T19:37:39+08:00"
-        },
-        {
-          "refId": "GL-002",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-          "publishedAt": "2026-12-11T19:14:30+08:00",
-          "verifiedAt": "2026-12-11T19:37:34+08:00"
-        },
-        {
-          "refId": "GL-013",
+          "refId": "GL-025",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "UK economy stalls in October but overall growth robust",
-          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-          "publishedAt": "2026-12-11T18:07:51+08:00",
-          "verifiedAt": "2026-12-11T19:37:35+08:00"
+          "articleTitle": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "publishedAt": "2026-12-12T14:02:14+08:00",
+          "verifiedAt": "2026-12-12T19:53:38+08:00"
+        },
+        {
+          "refId": "GL-038",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
+          "publishedAt": "2026-12-12T06:14:13+08:00",
+          "verifiedAt": "2026-12-12T19:53:41+08:00"
+        },
+        {
+          "refId": "GL-066",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "French journalist accused of making up visit to North Korea for new book",
+          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+          "publishedAt": "2026-12-11T21:29:19+08:00",
+          "verifiedAt": "2026-12-12T19:53:41+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-11T19:14:30+08:00"
+      "latestPublishedAt": "2026-12-12T14:02:14+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "科技",
-      "title": "Anthropic執行長阿莫戴獲選時代年度風雲人物 AI重塑全球產業格局",
+      "title": "歐洲多家航空與企業遭駭客入侵 數十萬名旅客個資面臨外洩",
       "summaryBullets": [
-        "美國《時代》雜誌宣布將AI新創Anthropic執行長達里奧·阿莫戴選為2026年度風雲人物。",
-        "評選反映生成式AI在重塑全球產業生態與社會結構之際，全球對前沿安全與道德倫理監管的深層焦慮。"
+        "廉航巨頭瑞安航空與英國Jet2等歐洲企業相繼通報資料外洩，總計超過57.5萬名旅客個人資料受到影響。",
+        "同期間連鎖飯店Premier Inn與分類廣告網站Gumtree亦遭受網路攻擊，資安防線面臨考驗。"
       ],
-      "context": "繼前幾年的技術爆發後，AI競爭核心已延伸至巨額資本支出可持續性與安全對齊機制。阿莫戴獲獎象徵AI已從科技實驗室徹底躍升為牽動全球地緣、經濟與勞動力分配的核心驅動力。",
+      "context": "跨國服務業對第三方數位平台的高度依賴成為資安破口，近期歐洲與澳洲連鎖零售商相繼遇駭，凸顯企業客戶個資庫與供應鏈端點防護能力亟待大幅強化。",
       "sources": [
         {
-          "refId": "GL-042",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Who is Time Person of The Year Dario Amodei?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-          "publishedAt": "2026-12-11T12:44:15+08:00",
-          "verifiedAt": "2026-12-11T19:37:40+08:00"
+          "refId": "GL-003",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+          "publishedAt": "2026-12-12T19:22:22+08:00",
+          "verifiedAt": "2026-12-12T19:53:36+08:00"
         },
         {
-          "refId": "GL-058",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "米タイム誌「ことしの人」にアンソロピックのアモデイCEO",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
-          "publishedAt": "2026-12-11T06:57:04+08:00",
-          "verifiedAt": "2026-12-11T19:37:42+08:00"
+          "refId": "GL-004",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "publishedAt": "2026-12-12T19:14:55+08:00",
+          "verifiedAt": "2026-12-12T19:53:36+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-11T12:44:15+08:00"
+      "latestPublishedAt": "2026-12-12T19:22:22+08:00"
     }
   ]
 }
