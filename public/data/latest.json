@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-12",
-  "editionLabel": "2026年12月12日 週六",
-  "generatedAt": "2026-12-12T19:54:58+08:00",
+  "editionDate": "2026-12-13",
+  "editionLabel": "2026年12月13日 週日",
+  "generatedAt": "2026-12-13T17:44:28+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 211,
-    "totalVerifiedUrls": 211,
+    "totalCandidatesFetched": 204,
+    "totalVerifiedUrls": 204,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,171 +14,153 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "政策",
-      "title": "衛福部公告醫療機構設置標準修正 醫學中心三班護病比明年5月上路",
+      "category": "財經",
+      "title": "央行17日理監事會議 學者預期升息半碼且維持房市管制",
       "summaryBullets": [
-        "衛福部修正醫療機構設置標準將三班護病比正式入法，醫學中心預計於2027年5月1日率先實施。",
-        "區域醫院與地區醫院則分別延至2028年1月與5月實施，護理團體對原訂明年底全面上路承諾跳票表示遺憾。"
+        "中央銀行將於17日召開理監事會議，市場與學者評估為穩定匯率與抑制通膨預期，升息半碼機率偏高。",
+        "學者指出升息恐加劇K型經濟下低薪族群貸款負擔，預期央行將延續審慎基調，大幅放寬房市信用管制機率低。"
       ],
-      "context": "三班護病比入法旨在緩解醫護過勞與改善照護品質，但由於各級醫院護理人力缺口與區域資源不均，主管機關採取階段性推動策略，後續各層級醫院的人力補足進度與留任政策仍為關鍵。",
+      "context": "台灣面臨通膨壓力和台美利差考驗，央行即將召開年終理監事會。儘管整體經濟受AI與半導體帶動，但傳統產業與基層勞工承受生活成本壓力，央行如何在抑制通膨預期與避免加重房貸弱勢負擔之間取得平衡，成為本次利率決策的核心觀察點。",
       "sources": [
         {
-          "refId": "TW-009",
+          "refId": "TW-044",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "護理界遺憾⋯衛福部公告醫療法子法 3班護病比「明年底實施」正式跳票",
-          "url": "https://money.udn.com/money/story/7307/9935930",
-          "publishedAt": "2026-12-12T19:06:46+08:00",
-          "verifiedAt": "2026-12-12T19:53:36+08:00"
+          "articleTitle": "學者看央行17日升息半碼機率高 房市管制維持審慎基調",
+          "url": "https://money.udn.com/money/story/5612/9937031",
+          "publishedAt": "2026-12-13T10:21:42+08:00",
+          "verifiedAt": "2026-12-13T17:43:11+08:00"
         },
         {
-          "refId": "TW-044",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "三班護病比正式入法 醫學中心明年5月先實施",
-          "url": "https://news.pts.org.tw/article/839760",
-          "publishedAt": "2026-12-12T15:02:27+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
-        },
-        {
-          "refId": "TW-065",
+          "refId": "TW-045",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "三班護病比正式入法 醫學中心2027年5月率先上路",
-          "url": "https://www.cna.com.tw/news/ahel/202612120076.aspx",
-          "publishedAt": "2026-12-12T12:49:36+08:00",
-          "verifiedAt": "2026-12-12T19:53:38+08:00"
+          "articleTitle": "學者看央行17日升息半碼機率高 房市管制維持審慎基調",
+          "url": "https://www.cna.com.tw/news/afe/202612130032.aspx",
+          "publishedAt": "2026-12-13T10:12:23+08:00",
+          "verifiedAt": "2026-12-13T17:43:11+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-12T19:06:46+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-13T10:21:42+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "產業",
-      "title": "因應消費與電商轉型 華航證實2027年起全面停售機上免稅品",
+      "category": "科技",
+      "title": "台廠搶攻AI先進封裝商機 晶呈科技氣體蝕刻打入TGV供應鏈",
       "summaryBullets": [
-        "中華航空證實因應旅客購物模式轉變，規劃自2027年1月1日起正式停止販售機上免稅商品。",
-        "此舉為國籍航空首例，航司業務近年已逐步轉向地面電商模式，免稅推車服務將步入歷史。"
+        "人工智慧推升先進封裝需求，玻璃通孔（TGV）技術成為半導體供應鏈跨域關鍵焦點。",
+        "特用化學氣體廠晶呈科技透過雷射機台搭配化學蝕刻氣體完成TGV製程並獲客戶認證，靜待產業鏈就緒放量。"
       ],
-      "context": "航機載重直接影響燃油消耗，加上行動網路與地面電商成熟，傳統機上免稅品銷售空間持續被壓縮。華航此決策有助於減輕空服員機艙作業壓力並優化燃油效率，亦反映航空零售模式的結構性轉型。",
+      "context": "隨著高階運算晶片對傳輸效能與散熱要求提高，傳統有機封裝基板面臨物理極限，玻璃基板與TGV先進封裝技術成為下一代晶片關鍵。台系特化材料廠積極切入認證，凸顯台灣半導體生態系正從晶圓代工延伸至上游先進材料與設備整合。",
       "sources": [
         {
-          "refId": "TW-001",
+          "refId": "TW-047",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "創國籍航空首例！華航明年元旦起停賣機上免稅品",
-          "url": "https://money.udn.com/money/story/5612/9936492",
-          "publishedAt": "2026-12-12T19:10:09+08:00",
-          "verifiedAt": "2026-12-12T19:53:36+08:00"
+          "articleTitle": "特化廠晶呈擴大應用 以氣體蝕刻搶攻先進封裝商機",
+          "url": "https://money.udn.com/money/story/5612/9936993",
+          "publishedAt": "2026-12-13T10:00:29+08:00",
+          "verifiedAt": "2026-12-13T17:43:11+08:00"
         },
         {
-          "refId": "TW-042",
+          "refId": "TW-049",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "傳2027年取消機上免稅品販售 華航：近期將公告",
-          "url": "https://www.cna.com.tw/news/ahel/202612120102.aspx",
-          "publishedAt": "2026-12-12T15:16:36+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
+          "articleTitle": "特化廠晶呈擴大應用 以氣體蝕刻搶攻先進封裝商機",
+          "url": "https://www.cna.com.tw/news/afe/202612130028.aspx",
+          "publishedAt": "2026-12-13T09:48:14+08:00",
+          "verifiedAt": "2026-12-13T17:43:12+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-12T19:10:09+08:00"
+      "latestPublishedAt": "2026-12-13T10:00:29+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "科技",
-      "title": "全球AI算力需求旺盛 竹科2026年營業額估增六成破2.7兆",
+      "category": "產業",
+      "title": "蘋果傳明年春季三機齊發 台灣蘋概供應鏈提前備貨衝刺首季",
       "summaryBullets": [
-        "受惠全球人工智慧發展帶動先進半導體與高速運算需求，竹科2026年營業額估達2.73兆元，年增60.6%。",
-        "新竹科學園區管理局預期產業動能將延續，2027年園區營業額目標挑戰2.95兆元。"
+        "供應鏈消息傳出蘋果將於明年春季發表iPhone 18、iPhone 18e及iPhone Air 2等三款新機。",
+        "台積電、鴻海、和碩與大立光等台灣主要蘋概供應鏈已啟動拉貨與備貨，有望挹注明年首季營收表現。"
       ],
-      "context": "全球科技巨頭持續擴建AI基礎建設，帶動台灣先進製程晶片與伺服器供應鏈維持高檔運轉。新竹科學園區的高成長顯示台灣半導體聚落的核心地位，未來供電穩定度與擴廠土地供應仍是長期挑戰。",
+      "context": "全球智慧型手機市場在經歷低迷期後，品牌大廠藉由細分產品線與輕薄規格升級刺激換機潮。由於第一代輕薄機型市場反應未如預期，第二代規格顯著升級，相關組裝與高階光學零組件拉貨動能，將直接左右台灣資通訊代工族群首季營收淡季表現。",
       "sources": [
         {
-          "refId": "TW-069",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "先進半導體需求旺 竹科2027年營業額挑戰2.95兆元",
-          "url": "https://www.cna.com.tw/news/afe/202612120072.aspx",
-          "publishedAt": "2026-12-12T12:29:27+08:00",
-          "verifiedAt": "2026-12-12T19:53:39+08:00"
+          "refId": "TW-058",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "蘋果明年春季三機齊發 台積、鴻海、和碩、大立光等供應鏈動起來",
+          "url": "https://money.udn.com/money/story/5612/9936696",
+          "publishedAt": "2026-12-13T02:29:16+08:00",
+          "verifiedAt": "2026-12-13T17:43:12+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-12T12:29:27+08:00"
+      "latestPublishedAt": "2026-12-13T02:29:16+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "產業",
-      "title": "研調估明年NAND Flash供給增幅勝需求 報價恐面臨下修壓力",
+      "category": "政策",
+      "title": "三班護病比明年5月分階上路 衛福部考量人力差異延後部分層級",
       "summaryBullets": [
-        "市調機構集邦科技預期，2027年全球NAND Flash位元供給將成長25%至30%。",
-        "因供給增幅高於終端位元需求增長，預估2027年NAND Flash市場價格將面臨修正壓力。"
+        "衛福部修正規範，醫學中心將於2027年5月先行實施三班護病比，區域及地區醫院則延後至2028年上路。",
+        "護理團體質疑全院平均計算方式難以反映第一線缺口，衛福部則回應此舉係因應各層級醫療院所人力結構差異。"
       ],
-      "context": "記憶體原廠產能恢復與製程推進帶動產出增加，但在消費性電子復甦力道仍顯溫和的情況下，市場可能重回供過於求態勢，相關模組廠與控制晶片業者需留意庫存調整與毛利率波動風險。",
+      "context": "三班護病比入法為台灣醫療改革的重要里程碑，旨在改善醫護過勞與護理師流失困境。然而，醫療體系城鄉失衡與基層醫院人力招募困難，促使主管機關採取階梯式時程，後續如何落實真實輪班監管並兼顧醫療量能，仍是勞資拉鋸焦點。",
       "sources": [
         {
-          "refId": "TW-019",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "市調：NAND Flash明年供給增幅勝需求 預期價格修正",
-          "url": "https://money.udn.com/money/story/5612/9936461",
-          "publishedAt": "2026-12-12T18:36:44+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
-        },
-        {
-          "refId": "TW-020",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "市調：NAND Flash明年供給增幅勝需求 預期價格修正",
-          "url": "https://www.cna.com.tw/news/afe/202612120150.aspx",
-          "publishedAt": "2026-12-12T18:27:22+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
+          "refId": "TW-026",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "三班護病比明年5月起分階實施 衛福部：考量不同層級人力差異",
+          "url": "https://news.pts.org.tw/article/839823",
+          "publishedAt": "2026-12-13T13:37:00+08:00",
+          "verifiedAt": "2026-12-13T17:43:09+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-12T18:36:44+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-13T13:37:00+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "財經",
-      "title": "中油宣布國內油價連13凍 創下國內汽柴油最長凍漲紀錄",
+      "category": "市場",
+      "title": "外籍散戶瘋台股遇開戶痛點 在台外人點出資訊不足與程序繁瑣",
       "summaryBullets": [
-        "中油宣布自14日零時起國內汽柴油價格維持不變，國內油價已連續13週未調整，續寫最長凍漲紀錄。",
-        "自2月底迄今中油已累計31度凍漲，95無鉛汽油每公升維持在32.7元、柴油每公升29.9元。"
+        "受AI及半導體強勁前景吸引，在台港日韓投資人參與台股熱度提升，但反映臨櫃開戶程序過於繁瑣。",
+        "投資人亦指出外語市場資訊匱乏、難以使用定期定額投資機制等問題，形成外資散戶參與台股市場的隱形門檻。"
       ],
-      "context": "受國際油價震盪及國內平穩機制運作影響，中油持續吸收部分油價漲幅以穩定民生物價，惟長期凍漲亦對國營事業營運成本與吸收虧損額度帶來財務壓力。",
+      "context": "隨著台灣科技巨頭在全球供應鏈地位提升，台股吸引力已擴散至在台外籍常住人口。然而，國內證券服務體系多數仍針對本國居民設計，數位化與雙語金融環境若能改善，將有助於擴大零售投資人基盤並深化台灣資本市場的國際化程度。",
       "sources": [
         {
-          "refId": "TW-017",
+          "refId": "TW-053",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "下周國內油價連13凍 續寫最長凍漲紀錄",
-          "url": "https://money.udn.com/money/story/5612/9936401",
-          "publishedAt": "2026-12-12T18:57:26+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
+          "articleTitle": "外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點",
+          "url": "https://money.udn.com/money/story/5612/9936967",
+          "publishedAt": "2026-12-13T09:36:45+08:00",
+          "verifiedAt": "2026-12-13T17:43:11+08:00"
         },
         {
-          "refId": "TW-027",
+          "refId": "TW-055",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "國際油價震盪 中油：14日起汽柴油價格不調整",
-          "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
-          "publishedAt": "2026-12-12T17:21:33+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
+          "articleTitle": "外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點",
+          "url": "https://www.cna.com.tw/news/afe/202612130019.aspx",
+          "publishedAt": "2026-12-13T09:27:54+08:00",
+          "verifiedAt": "2026-12-13T17:43:12+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-12T18:57:26+08:00"
+      "latestPublishedAt": "2026-12-13T09:36:45+08:00"
     }
   ],
   "world": [
@@ -187,188 +169,170 @@
       "rank": 1,
       "region": "world",
       "category": "政經",
-      "title": "美國參議院通過臨時撥款法案 成功化解聯邦政府停擺危機",
+      "title": "川習擬於G20峰會晚宴會晤 美中尋求延長貿易休戰穩定局勢",
       "summaryBullets": [
-        "美國聯邦參議院表決通過眾議院已批准的短期支出法案，並送交總統川普簽署。",
-        "該法案確保聯邦政府在短期內維持正常運作，及時避免了部分政府機構因資金耗盡而關門。"
+        "美中領導人預計於佛羅里達州G20峰會期間舉行晚餐會晤，雙方力求在變局前延長貿易休戰期。",
+        "美方官員淡化晚宴取得突破性協議的機率，會談預料聚焦雙邊貿易摩擦、地緣政治與烏克蘭局勢。"
       ],
-      "context": "美國兩黨在新會期預算分配與財政支出赤字上持續拉鋸，臨時支出法案僅是爭取協商時間的權宜之計，市場後續仍將密切關注正式財政撥款法案能否在期限前達成妥協。",
+      "context": "全球政經格局進入高不確定性週期，美中兩大強權在科技管制與關稅摩擦上博弈不斷。此次在二十國集團峰會場邊的高峰會晤，雙方重在建立防撞護欄與維持對話管道，防止新一波貿易戰提前升溫衝擊全球供應鏈復甦腳步。",
       "sources": [
         {
-          "refId": "GL-020",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
-          "publishedAt": "2026-12-12T15:46:00+08:00",
-          "verifiedAt": "2026-12-12T19:53:38+08:00"
+          "refId": "GL-024",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "G20峰會川習將共進晚餐 席間恐難有重大突破",
+          "url": "https://www.cna.com.tw/news/aopl/202612130068.aspx",
+          "publishedAt": "2026-12-13T12:31:41+08:00",
+          "verifiedAt": "2026-12-13T17:43:10+08:00"
         },
         {
-          "refId": "GL-030",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Senate passes funding bill to avert US government shutdown",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-          "publishedAt": "2026-12-12T11:54:14+08:00",
-          "verifiedAt": "2026-12-12T19:53:39+08:00"
+          "refId": "GL-048",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+          "publishedAt": "2026-12-13T04:07:00+08:00",
+          "verifiedAt": "2026-12-13T17:43:13+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-12T15:46:00+08:00"
+      "latestPublishedAt": "2026-12-13T12:31:41+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "國際",
-      "title": "塞爾維亞首都近郊炸藥廠發生連環爆炸 釀數死約700人傷",
+      "category": "財經",
+      "title": "歐洲央行17日料第3度升息 抗通膨壓力下迎高層人事交接",
       "summaryBullets": [
-        "塞爾維亞貝爾格勒近郊一座炸藥工廠夜間發生強烈爆炸並引發大火，當局已宣布進入緊急狀態並疏散居民。",
-        "緊急救援部門通報爆炸造成大範圍設施毀損，已造成數人喪生，受傷人數攀升至約700人。"
+        "歐洲中央銀行（ECB）預計於17日展開年度第三度升息，展現抑制歐元區高通膨的貨幣緊縮決心。",
+        "歐洲央行即將迎來高層人事交接，市場正密切評估緊縮政策對歐洲脆弱經濟成長帶來的潛在衝擊。"
       ],
-      "context": "該工廠為當地重要國防工業設施，突發大規模爆炸引發周邊居民恐慌與重大傷亡。塞國政府正深入調查爆炸成因是否涉及工安違規或外力介入，周邊安全防護體系亦面臨檢討。",
+      "context": "歐洲央行在通膨高懸與經濟動能趨緩之間陷入兩難。與主要經濟體貨幣政策步調相呼應，ECB持續藉由升息打擊頑固通膨，但高利率對企業融資與各國主權債務負擔形成重壓，新任領導梯隊的政策轉向節奏將牽動2027年全球匯率與債券市場走勢。",
       "sources": [
         {
-          "refId": "GL-001",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-          "publishedAt": "2026-12-12T19:33:13+08:00",
-          "verifiedAt": "2026-12-12T19:53:36+08:00"
-        },
-        {
-          "refId": "GL-007",
+          "refId": "TW-036",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "塞爾維亞炸藥廠爆炸案增至約700傷 救難人員通報數人喪生",
-          "url": "https://www.cna.com.tw/news/aopl/202612120153.aspx",
-          "publishedAt": "2026-12-12T18:41:31+08:00",
-          "verifiedAt": "2026-12-12T19:53:36+08:00"
-        },
-        {
-          "refId": "GL-010",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "セルビア 防衛産業工場で大規模な爆発 死傷者多数か",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
-          "publishedAt": "2026-12-12T18:18:30+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
-        },
-        {
-          "refId": "GL-014",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "publishedAt": "2026-12-12T17:18:01+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
+          "articleTitle": "歐洲央行料將第3度升息 通膨壓力與高層人事交接受矚目",
+          "url": "https://www.cna.com.tw/news/aopl/202612130072.aspx",
+          "publishedAt": "2026-12-13T12:49:49+08:00",
+          "verifiedAt": "2026-12-13T17:43:10+08:00"
         }
       ],
-      "distinctOutletCount": 4,
-      "latestPublishedAt": "2026-12-12T19:33:13+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-13T12:49:49+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "科技",
-      "title": "白宮下令聯邦機關全面盤點資安漏洞 嚴防AI技術助長網攻風險",
+      "category": "國際",
+      "title": "塞爾維亞軍工廠連環爆炸釀11死逾千傷 全國進入3天哀悼期",
       "summaryBullets": [
-        "美國白宮發布備忘錄，要求所有聯邦非軍事機構在90天內對連網系統進行全面資安風險評估。",
-        "官方指出AI技術的快速發展已大幅降低駭客發動複雜網路攻擊的門檻，須加速防禦升級。"
+        "貝爾格勒近郊一處軍火炸藥工廠發生嚴重連環爆炸，造成至少11人死亡、逾1,700人受傷，周邊嚴重毀損。",
+        "當局緊急撤離周圍數千名居民並宣布全國哀悼3天，事故引發停水停電，目前正由檢調徹查爆炸原因。"
       ],
-      "context": "近期跨國企業與各國出入境系統頻遭駭客滲透，AI生成式惡意軟體與自動化攻擊增加關鍵基礎設施風險，華府此舉顯示國家級資安防禦正加速轉向主動防範策略。",
+      "context": "塞爾維亞為巴爾幹半島主要國防製造與出口國之一，此次軍火重鎮發生大規模爆炸重創其生產設施，並引發大規模傷亡與流離失所。事故不僅凸顯國防特種工業的安全管理隱患，也可能在短期內干擾中東歐區域的軍備供應鏈運作。",
       "sources": [
         {
-          "refId": "GL-018",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "AI技術發展助長網攻風險 川普下令聯邦機關盤點資安漏洞",
-          "url": "https://www.cna.com.tw/news/aopl/202612120111.aspx",
-          "publishedAt": "2026-12-12T15:51:56+08:00",
-          "verifiedAt": "2026-12-12T19:53:37+08:00"
+          "refId": "TW-042",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "塞爾維亞炸藥廠連環爆 釀11死逾1700傷",
+          "url": "https://news.pts.org.tw/article/839812",
+          "publishedAt": "2026-12-13T11:20:01+08:00",
+          "verifiedAt": "2026-12-13T17:43:10+08:00"
+        },
+        {
+          "refId": "GL-001",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "publishedAt": "2026-12-13T17:26:58+08:00",
+          "verifiedAt": "2026-12-13T17:43:08+08:00"
+        },
+        {
+          "refId": "GL-047",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+          "publishedAt": "2026-12-13T04:42:00+08:00",
+          "verifiedAt": "2026-12-13T17:43:12+08:00"
+        },
+        {
+          "refId": "GL-072",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "publishedAt": "2026-12-12T17:18:01+08:00",
+          "verifiedAt": "2026-12-13T17:43:13+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-12T15:51:56+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-13T17:26:58+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "國際",
-      "title": "俄烏元首通話支持年節停火提議 擬推動開戰以來最大規模換俘",
+      "category": "政經",
+      "title": "美參議院通過臨時撥款法案 順利解除聯邦政府停擺危機",
       "summaryBullets": [
-        "俄烏兩國領導人分別與美國總統川普進行通話，對年末及東正教聖誕節期間的暫時停火方案釋出正面訊號。",
-        "雙方同時敲定將進行俄烏開戰以來最大規模的人道換俘行動，預計釋放總計3,404名戰俘。"
+        "美國參議院正式表決通過短期支出撥款法案，及時確保聯邦政府機構運作資金無虞。",
+        "美國總統川普隨後證實政府維持運作且不會陷入停擺，暫時化解年終財政僵局與公務運作中斷風險。"
       ],
-      "context": "戰事延宕多年造成雙方龐大耗損，此次年節短期停火與大規模換俘雖屬局部人道措施，但被視為外交調解的關鍵突破口，後續停火落實程度將成為評估未來和平談判可能性的重要指標。",
+      "context": "美國國會經常因聯邦預算赤字與支出分配陷入跨黨派對峙。若政府停擺將重創公務體系、邊境監管及官方經濟數據發布。雖然過渡預算案為施政爭取到緩衝期，但在國會席次結構調整下，明年度中長期財政撥款法案的談判依然險阻重重。",
       "sources": [
         {
-          "refId": "GL-025",
+          "refId": "GL-052",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-          "publishedAt": "2026-12-12T14:02:14+08:00",
-          "verifiedAt": "2026-12-12T19:53:38+08:00"
+          "articleTitle": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "publishedAt": "2026-12-13T02:35:31+08:00",
+          "verifiedAt": "2026-12-13T17:43:12+08:00"
         },
         {
-          "refId": "GL-038",
+          "refId": "GL-074",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
-          "publishedAt": "2026-12-12T06:14:13+08:00",
-          "verifiedAt": "2026-12-12T19:53:41+08:00"
-        },
-        {
-          "refId": "GL-066",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "French journalist accused of making up visit to North Korea for new book",
-          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-          "publishedAt": "2026-12-11T21:29:19+08:00",
-          "verifiedAt": "2026-12-12T19:53:41+08:00"
+          "articleTitle": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
+          "publishedAt": "2026-12-12T15:46:00+08:00",
+          "verifiedAt": "2026-12-13T17:43:14+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-12T14:02:14+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-13T02:35:31+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "科技",
-      "title": "歐洲多家航空與企業遭駭客入侵 數十萬名旅客個資面臨外洩",
+      "category": "政經",
+      "title": "比利時總理韋瓦辭職 歷經數月預算談判破裂觸發政局動盪",
       "summaryBullets": [
-        "廉航巨頭瑞安航空與英國Jet2等歐洲企業相繼通報資料外洩，總計超過57.5萬名旅客個人資料受到影響。",
-        "同期間連鎖飯店Premier Inn與分類廣告網站Gumtree亦遭受網路攻擊，資安防線面臨考驗。"
+        "比利時總理韋瓦（Bart De Wever）在跨黨派財政預算談判宣告破裂後正式請辭下台。",
+        "長達數月的預算僵局突顯內閣在縮減開支與福利分配上的深刻分歧，歐洲政局再添不穩定因素。"
       ],
-      "context": "跨國服務業對第三方數位平台的高度依賴成為資安破口，近期歐洲與澳洲連鎖零售商相繼遇駭，凸顯企業客戶個資庫與供應鏈端點防護能力亟待大幅強化。",
+      "context": "作為歐盟總部所在地，比利時長期面臨荷語區與法語區的政黨聯盟治理難題。在高公共債務與歐盟財政紀律審查雙重壓力下，緊縮財政預算案引發執政聯盟內部瓦解，總理辭職意味著該國將再次陷入組閣僵局，恐拖延關鍵經濟改革與政策推展。",
       "sources": [
         {
-          "refId": "GL-003",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-          "publishedAt": "2026-12-12T19:22:22+08:00",
-          "verifiedAt": "2026-12-12T19:53:36+08:00"
-        },
-        {
-          "refId": "GL-004",
+          "refId": "GL-051",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-          "publishedAt": "2026-12-12T19:14:55+08:00",
-          "verifiedAt": "2026-12-12T19:53:36+08:00"
+          "articleTitle": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "publishedAt": "2026-12-13T03:03:04+08:00",
+          "verifiedAt": "2026-12-13T17:43:12+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-12T19:22:22+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-13T03:03:04+08:00"
     }
   ]
 }
