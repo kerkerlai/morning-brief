@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-13",
-  "editionLabel": "2026年12月13日 週日",
-  "generatedAt": "2026-12-13T17:44:28+08:00",
+  "editionDate": "2026-12-14",
+  "editionLabel": "2026年12月14日 週一",
+  "generatedAt": "2026-12-14T18:06:49+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 204,
-    "totalVerifiedUrls": 204,
+    "totalCandidatesFetched": 199,
+    "totalVerifiedUrls": 199,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,153 +14,180 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "財經",
-      "title": "央行17日理監事會議 學者預期升息半碼且維持房市管制",
+      "category": "產業",
+      "title": "友達出售華亞廠土地予元太與矽品 累計處分利益達121億元",
       "summaryBullets": [
-        "中央銀行將於17日召開理監事會議，市場與學者評估為穩定匯率與抑制通膨預期，升息半碼機率偏高。",
-        "學者指出升息恐加劇K型經濟下低薪族群貸款負擔，預期央行將延續審慎基調，大幅放寬房市信用管制機率低。"
+        "友達董事會決議處分華亞科技園區部分土地予元太科技，交易總金額約新台幣27.37億元，預計處分利益約17.53億元。",
+        "繼11月底將部分廠房售予封測大廠矽品精密後，友達華亞廠兩階段資產處分合計獲利達121.53億元。"
       ],
-      "context": "台灣面臨通膨壓力和台美利差考驗，央行即將召開年終理監事會。儘管整體經濟受AI與半導體帶動，但傳統產業與基層勞工承受生活成本壓力，央行如何在抑制通膨預期與避免加重房貸弱勢負擔之間取得平衡，成為本次利率決策的核心觀察點。",
+      "context": "面板大廠友達近年推動雙軸轉型策略，透過盤活資產並將資源聚焦於高附加價值技術與智慧移動方案。此次由元太取得其林口廠現址土地，矽品亦同步取得先進封裝擴充空間，反映台灣電子產業鏈正加速重新配置產能資源。",
       "sources": [
         {
-          "refId": "TW-044",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "學者看央行17日升息半碼機率高 房市管制維持審慎基調",
-          "url": "https://money.udn.com/money/story/5612/9937031",
-          "publishedAt": "2026-12-13T10:21:42+08:00",
-          "verifiedAt": "2026-12-13T17:43:11+08:00"
+          "articleTitle": "友達華亞廠賣給矽品元太 合計處分利益達121.53億元",
+          "url": "https://money.udn.com/money/story/5612/9939601",
+          "publishedAt": "2026-12-14T17:54:25+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
         },
         {
-          "refId": "TW-045",
+          "refId": "TW-006",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "學者看央行17日升息半碼機率高 房市管制維持審慎基調",
-          "url": "https://www.cna.com.tw/news/afe/202612130032.aspx",
-          "publishedAt": "2026-12-13T10:12:23+08:00",
-          "verifiedAt": "2026-12-13T17:43:11+08:00"
+          "articleTitle": "友達華亞廠賣給矽品元太 合計處分利益達121.53億元",
+          "url": "https://www.cna.com.tw/news/afe/202612140210.aspx",
+          "publishedAt": "2026-12-14T17:40:18+08:00",
+          "verifiedAt": "2026-12-14T18:02:21+08:00"
+        },
+        {
+          "refId": "TW-046",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "元太董事會通過購置友達華亞段土地，交易金額逾 27 億元",
+          "url": "https://finance.technews.tw/2026/12/14/e-ink-and-auo/",
+          "publishedAt": "2026-12-14T16:34:32+08:00",
+          "verifiedAt": "2026-12-14T18:02:22+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-13T10:21:42+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-14T17:54:25+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "科技",
-      "title": "台廠搶攻AI先進封裝商機 晶呈科技氣體蝕刻打入TGV供應鏈",
+      "category": "政策",
+      "title": "立院公聽會檢討社救法虛擬所得爭議 衛福部擬研議階梯式脫貧",
       "summaryBullets": [
-        "人工智慧推升先進封裝需求，玻璃通孔（TGV）技術成為半導體供應鏈跨域關鍵焦點。",
-        "特用化學氣體廠晶呈科技透過雷射機台搭配化學蝕刻氣體完成TGV製程並獲客戶認證，靜待產業鏈就緒放量。"
+        "立法院衛環委員會召開公聽會，民團批評現行法規因「虛擬所得」與「家戶人口扶養」假設，導致弱勢被排除在救助之外。",
+        "衛福部次長呂建德坦言兩大假設已不合時宜，承諾檢討虛擬所得制度，擬導入三道所得查核機制並規劃階梯式脫貧以防福利斷崖。"
       ],
-      "context": "隨著高階運算晶片對傳輸效能與散熱要求提高，傳統有機封裝基板面臨物理極限，玻璃基板與TGV先進封裝技術成為下一代晶片關鍵。台系特化材料廠積極切入認證，凸顯台灣半導體生態系正從晶圓代工延伸至上游先進材料與設備整合。",
+      "context": "台灣現行《社會救助法》門檻過高常遭基層社工與民團詬病，尤其虛擬所得設算使許多無實質收入者無法取得低收資格。修法方向轉向實質審查與漸進式補助，有助於降低邊緣戶貧窮風險並強化社會安全網韌性。",
       "sources": [
         {
-          "refId": "TW-047",
+          "refId": "TW-033",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "特化廠晶呈擴大應用 以氣體蝕刻搶攻先進封裝商機",
-          "url": "https://money.udn.com/money/story/5612/9936993",
-          "publishedAt": "2026-12-13T10:00:29+08:00",
-          "verifiedAt": "2026-12-13T17:43:11+08:00"
+          "articleTitle": "社救法修法公聽會 衛部允檢討、擬設計階梯式脫貧",
+          "url": "https://money.udn.com/money/story/7307/9939465",
+          "publishedAt": "2026-12-14T16:54:28+08:00",
+          "verifiedAt": "2026-12-14T18:02:21+08:00"
         },
         {
-          "refId": "TW-049",
+          "refId": "TW-042",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "特化廠晶呈擴大應用 以氣體蝕刻搶攻先進封裝商機",
-          "url": "https://www.cna.com.tw/news/afe/202612130028.aspx",
-          "publishedAt": "2026-12-13T09:48:14+08:00",
-          "verifiedAt": "2026-12-13T17:43:12+08:00"
+          "articleTitle": "社救法修法公聽會 衛部允檢討、擬設計階梯式脫貧",
+          "url": "https://www.cna.com.tw/news/aipl/202612140179.aspx",
+          "publishedAt": "2026-12-14T16:40:10+08:00",
+          "verifiedAt": "2026-12-14T18:02:22+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-13T10:00:29+08:00"
+      "latestPublishedAt": "2026-12-14T16:54:28+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "產業",
-      "title": "蘋果傳明年春季三機齊發 台灣蘋概供應鏈提前備貨衝刺首季",
+      "category": "能源",
+      "title": "國產署釋出國有地發展碳匯與綠能 新植造林估創7.4萬噸自然碳匯",
       "summaryBullets": [
-        "供應鏈消息傳出蘋果將於明年春季發表iPhone 18、iPhone 18e及iPhone Air 2等三款新機。",
-        "台積電、鴻海、和碩與大立光等台灣主要蘋概供應鏈已啟動拉貨與備貨，有望挹注明年首季營收表現。"
+        "財政部國產署推動國有非公用土地多元利用，截至今年11月兩案新植造林預估可產生約7.4萬噸自然碳匯量。",
+        "國產署已提供57案土地建置太陽光電，面積達662.43公頃且已併網發電476.83MW，並保留地熱潛能區供經濟部能源署招商。"
       ],
-      "context": "全球智慧型手機市場在經歷低迷期後，品牌大廠藉由細分產品線與輕薄規格升級刺激換機潮。由於第一代輕薄機型市場反應未如預期，第二代規格顯著升級，相關組裝與高階光學零組件拉貨動能，將直接左右台灣資通訊代工族群首季營收淡季表現。",
+      "context": "因應台灣2050淨零碳排路徑與碳費制度上路，企業對自願減量碳權與綠電需求殷切。國產署擴大釋出公有土地導入造林與再生能源開發，成為政府活化國有資產與加速綠能轉型的指標作為。",
       "sources": [
         {
-          "refId": "TW-058",
+          "refId": "TW-004",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "蘋果明年春季三機齊發 台積、鴻海、和碩、大立光等供應鏈動起來",
-          "url": "https://money.udn.com/money/story/5612/9936696",
-          "publishedAt": "2026-12-13T02:29:16+08:00",
-          "verifiedAt": "2026-12-13T17:43:12+08:00"
+          "articleTitle": "財政部釋地引進碳匯產業 估種出7.4萬噸碳匯量",
+          "url": "https://money.udn.com/money/story/5612/9939586",
+          "publishedAt": "2026-12-14T17:45:43+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
+        },
+        {
+          "refId": "TW-009",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "財政部釋地引進碳匯產業 估種出7.4萬噸碳匯量",
+          "url": "https://www.cna.com.tw/news/afe/202612140209.aspx",
+          "publishedAt": "2026-12-14T17:37:16+08:00",
+          "verifiedAt": "2026-12-14T18:02:21+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-13T02:29:16+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-14T17:45:43+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "政策",
-      "title": "三班護病比明年5月分階上路 衛福部考量人力差異延後部分層級",
+      "category": "科技",
+      "title": "智財局標準必要專利服務平台上線 助中小企業降低國際授權門檻",
       "summaryBullets": [
-        "衛福部修正規範，醫學中心將於2027年5月先行實施三班護病比，區域及地區醫院則延後至2028年上路。",
-        "護理團體質疑全院平均計算方式難以反映第一線缺口，衛福部則回應此舉係因應各層級醫療院所人力結構差異。"
+        "因應5G、AIoT與車聯網普及引發的授權與訴訟需求，經濟部智慧財產局建置標準必要專利（SEP）整合資訊服務平台。",
+        "該平台累積瀏覽已突破3.1萬次，旨在協助中小企業掌握國際SEP透明度，化解專利權利金談判與侵權風險。"
       ],
-      "context": "三班護病比入法為台灣醫療改革的重要里程碑，旨在改善醫護過勞與護理師流失困境。然而，醫療體系城鄉失衡與基層醫院人力招募困難，促使主管機關採取階梯式時程，後續如何落實真實輪班監管並兼顧醫療量能，仍是勞資拉鋸焦點。",
+      "context": "隨著物聯網與智慧車載設備崛起，通訊標準專利授權問題成為台廠進軍國際市場的主要法律屏障。官方建置公開透明的SEP資訊與指引平台，能降低中小企業面對國際專利大廠時的法律談判成本。",
       "sources": [
         {
-          "refId": "TW-026",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "三班護病比明年5月起分階實施 衛福部：考量不同層級人力差異",
-          "url": "https://news.pts.org.tw/article/839823",
-          "publishedAt": "2026-12-13T13:37:00+08:00",
-          "verifiedAt": "2026-12-13T17:43:09+08:00"
+          "refId": "TW-012",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "智慧局SEP服務平台 助中小企業掌握國際專利授權資訊",
+          "url": "https://money.udn.com/money/story/5612/9939544",
+          "publishedAt": "2026-12-14T17:30:56+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
+        },
+        {
+          "refId": "TW-019",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "智慧局SEP服務平台 助中小企業掌握國際專利授權資訊",
+          "url": "https://www.cna.com.tw/news/afe/202612140189.aspx",
+          "publishedAt": "2026-12-14T17:18:34+08:00",
+          "verifiedAt": "2026-12-14T18:02:21+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-13T13:37:00+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-14T17:30:56+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "市場",
-      "title": "外籍散戶瘋台股遇開戶痛點 在台外人點出資訊不足與程序繁瑣",
+      "category": "財經",
+      "title": "光寶科董事會通過注資6.8億元 擴充高雄廠AI高功率電源產能",
       "summaryBullets": [
-        "受AI及半導體強勁前景吸引，在台港日韓投資人參與台股熱度提升，但反映臨櫃開戶程序過於繁瑣。",
-        "投資人亦指出外語市場資訊匱乏、難以使用定期定額投資機制等問題，形成外資散戶參與台股市場的隱形門檻。"
+        "光寶科技公告通過高雄分公司資本支出案，預計投資新台幣6.8億元以提升高雄廠的供電容量與系統穩定性。",
+        "此項擴建主要因應全球AI資料中心對高功率伺服器電源與液冷電力模組的持續成長需求。"
       ],
-      "context": "隨著台灣科技巨頭在全球供應鏈地位提升，台股吸引力已擴散至在台外籍常住人口。然而，國內證券服務體系多數仍針對本國居民設計，數位化與雙語金融環境若能改善，將有助於擴大零售投資人基盤並深化台灣資本市場的國際化程度。",
+      "context": "全球雲端服務巨頭持續擴建AI算力基礎設施，推升AI伺服器高功率電源供應鏈業績。光寶科加碼投資南台灣製造基地，顯示其在資料中心高階電源與能源管理解決方案上的產能布局正在加快腳步。",
       "sources": [
         {
-          "refId": "TW-053",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點",
-          "url": "https://money.udn.com/money/story/5612/9936967",
-          "publishedAt": "2026-12-13T09:36:45+08:00",
-          "verifiedAt": "2026-12-13T17:43:11+08:00"
+          "refId": "TW-027",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能",
+          "url": "https://technews.tw/2026/12/14/lite-on-kaohsiung-power-upgrade-capex-growth/",
+          "publishedAt": "2026-12-14T17:06:58+08:00",
+          "verifiedAt": "2026-12-14T18:02:21+08:00"
         },
         {
-          "refId": "TW-055",
+          "refId": "TW-068",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點",
-          "url": "https://www.cna.com.tw/news/afe/202612130019.aspx",
-          "publishedAt": "2026-12-13T09:27:54+08:00",
-          "verifiedAt": "2026-12-13T17:43:12+08:00"
+          "articleTitle": "光寶科擬6.8億元加碼高雄廠 提升供電容量",
+          "url": "https://www.cna.com.tw/news/afe/202612140162.aspx",
+          "publishedAt": "2026-12-14T15:40:33+08:00",
+          "verifiedAt": "2026-12-14T18:02:23+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-13T09:36:45+08:00"
+      "latestPublishedAt": "2026-12-14T17:06:58+08:00"
     }
   ],
   "world": [
@@ -168,171 +195,180 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "政經",
-      "title": "川習擬於G20峰會晚宴會晤 美中尋求延長貿易休戰穩定局勢",
+      "category": "科技",
+      "title": "Meta旗下FB與IG及WhatsApp全球大當機 官方緊急修復服務",
       "summaryBullets": [
-        "美中領導人預計於佛羅里達州G20峰會期間舉行晚餐會晤，雙方力求在變局前延長貿易休戰期。",
-        "美方官員淡化晚宴取得突破性協議的機率，會談預料聚焦雙邊貿易摩擦、地緣政治與烏克蘭局勢。"
+        "Meta旗下Facebook、Instagram、WhatsApp及新推的Muse AI於14日中午起發生全球性連線中斷事故。",
+        "監測網站Downdetector錄得數萬名用戶回報異常，Meta發言人證實正全力搶修並陸續恢復核心功能運作。"
       ],
-      "context": "全球政經格局進入高不確定性週期，美中兩大強權在科技管制與關稅摩擦上博弈不斷。此次在二十國集團峰會場邊的高峰會晤，雙方重在建立防撞護欄與維持對話管道，防止新一波貿易戰提前升溫衝擊全球供應鏈復甦腳步。",
+      "context": "Meta全球服務橫跨社群、即時通訊與新興生成式AI應用，其核心平台連線中斷對全球數位廣告投放與企業通訊造成即時衝擊，再次凸顯超大型科技架構在維運韌性上的系統性挑戰。",
       "sources": [
         {
-          "refId": "GL-024",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "G20峰會川習將共進晚餐 席間恐難有重大突破",
-          "url": "https://www.cna.com.tw/news/aopl/202612130068.aspx",
-          "publishedAt": "2026-12-13T12:31:41+08:00",
-          "verifiedAt": "2026-12-13T17:43:10+08:00"
+          "refId": "GL-004",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+          "publishedAt": "2026-12-14T17:52:15+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
         },
         {
-          "refId": "GL-048",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
-          "publishedAt": "2026-12-13T04:07:00+08:00",
-          "verifiedAt": "2026-12-13T17:43:13+08:00"
+          "refId": "GL-006",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "publishedAt": "2026-12-14T17:35:13+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-13T12:31:41+08:00"
+      "latestPublishedAt": "2026-12-14T17:52:15+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "財經",
-      "title": "歐洲央行17日料第3度升息 抗通膨壓力下迎高層人事交接",
+      "category": "社會",
+      "title": "中國甘肅發生規模5.8強震釀61死 嚴寒降雪低溫增加救災難度",
       "summaryBullets": [
-        "歐洲中央銀行（ECB）預計於17日展開年度第三度升息，展現抑制歐元區高通膨的貨幣緊縮決心。",
-        "歐洲央行即將迎來高層人事交接，市場正密切評估緊縮政策對歐洲脆弱經濟成長帶來的潛在衝擊。"
+        "中國西北部甘肅省清晨發生芮氏規模5.8淺層地震，造成農村多處民房與建築物倒塌，已知至少61人死亡、逾百人受傷。",
+        "災區目前氣溫降至零度以下且伴隨路面降雪結冰，救災物資運輸與瓦礫堆人員搜救難度大幅升高。"
       ],
-      "context": "歐洲央行在通膨高懸與經濟動能趨緩之間陷入兩難。與主要經濟體貨幣政策步調相呼應，ECB持續藉由升息打擊頑固通膨，但高利率對企業融資與各國主權債務負擔形成重壓，新任領導梯隊的政策轉向節奏將牽動2027年全球匯率與債券市場走勢。",
+      "context": "甘肅內陸山區地質脆弱且傳統土木結構房舍耐震力較弱，冬季嚴寒氣候使黃金救援時間更為緊迫。災後安置與防寒物資供應已成為當地政府目前首要應對課題。",
       "sources": [
         {
-          "refId": "TW-036",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "歐洲央行料將第3度升息 通膨壓力與高層人事交接受矚目",
-          "url": "https://www.cna.com.tw/news/aopl/202612130072.aspx",
-          "publishedAt": "2026-12-13T12:49:49+08:00",
-          "verifiedAt": "2026-12-13T17:43:10+08:00"
+          "refId": "GL-005",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+          "publishedAt": "2026-12-14T17:43:56+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
+        },
+        {
+          "refId": "GL-034",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "publishedAt": "2026-12-14T14:46:24+08:00",
+          "verifiedAt": "2026-12-14T18:02:23+08:00"
+        },
+        {
+          "refId": "GL-050",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "publishedAt": "2026-12-14T12:56:11+08:00",
+          "verifiedAt": "2026-12-14T18:02:25+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-13T12:49:49+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-14T17:43:56+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
       "category": "國際",
-      "title": "塞爾維亞軍工廠連環爆炸釀11死逾千傷 全國進入3天哀悼期",
+      "title": "英相指控俄國聯邦安全局網攻國家能源系統 承諾將採取強烈回應",
       "summaryBullets": [
-        "貝爾格勒近郊一處軍火炸藥工廠發生嚴重連環爆炸，造成至少11人死亡、逾1,700人受傷，周邊嚴重毀損。",
-        "當局緊急撤離周圍數千名居民並宣布全國哀悼3天，事故引發停水停電，目前正由檢調徹查爆炸原因。"
+        "英國首相柏南表示，英國能源系統於6月遭受重大網路攻擊，官方調查顯示「幾乎確定」為俄羅斯FSB旗下間諜單位所為。",
+        "英方強調這是首起由外國國家授意針對英國關鍵能源基礎設施的網攻事件，政府正研議強硬反制措施。"
       ],
-      "context": "塞爾維亞為巴爾幹半島主要國防製造與出口國之一，此次軍火重鎮發生大規模爆炸重創其生產設施，並引發大規模傷亡與流離失所。事故不僅凸顯國防特種工業的安全管理隱患，也可能在短期內干擾中東歐區域的軍備供應鏈運作。",
+      "context": "俄烏衝突爆發後，歐洲關鍵基礎設施面臨混合戰與數位戰威脅顯著上升。英國公開點名俄羅斯情報單位介入能源電網滲透，預示西方國家在關鍵基礎設施防護與網路外交對抗上將採取更具對抗性的立場。",
       "sources": [
         {
-          "refId": "TW-042",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "塞爾維亞炸藥廠連環爆 釀11死逾1700傷",
-          "url": "https://news.pts.org.tw/article/839812",
-          "publishedAt": "2026-12-13T11:20:01+08:00",
-          "verifiedAt": "2026-12-13T17:43:10+08:00"
+          "refId": "GL-014",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "柏南：英能源系統6月遭網攻 「幾乎確定」是俄所為",
+          "url": "https://www.cna.com.tw/news/aopl/202612140187.aspx",
+          "publishedAt": "2026-12-14T17:07:29+08:00",
+          "verifiedAt": "2026-12-14T18:02:22+08:00"
         },
         {
-          "refId": "GL-001",
+          "refId": "GL-021",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
-          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-          "publishedAt": "2026-12-13T17:26:58+08:00",
-          "verifiedAt": "2026-12-13T17:43:08+08:00"
-        },
-        {
-          "refId": "GL-047",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
-          "publishedAt": "2026-12-13T04:42:00+08:00",
-          "verifiedAt": "2026-12-13T17:43:12+08:00"
-        },
-        {
-          "refId": "GL-072",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "publishedAt": "2026-12-12T17:18:01+08:00",
-          "verifiedAt": "2026-12-13T17:43:13+08:00"
+          "articleTitle": "UK accuses Russia of launching major cyber-attack on energy sector",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+          "publishedAt": "2026-12-14T16:05:06+08:00",
+          "verifiedAt": "2026-12-14T18:02:22+08:00"
         }
       ],
-      "distinctOutletCount": 4,
-      "latestPublishedAt": "2026-12-13T17:26:58+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-14T17:07:29+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "政經",
-      "title": "美參議院通過臨時撥款法案 順利解除聯邦政府停擺危機",
+      "category": "國際",
+      "title": "加拿大前總理馬丁88歲辭世 曾主導催生G20峰會奠定國際治理",
       "summaryBullets": [
-        "美國參議院正式表決通過短期支出撥款法案，及時確保聯邦政府機構運作資金無虞。",
-        "美國總統川普隨後證實政府維持運作且不會陷入停擺，暫時化解年終財政僵局與公務運作中斷風險。"
+        "被譽為「G20之父」的加拿大前總理保羅·馬丁（Paul Martin）逝世，享壽88歲。",
+        "馬丁曾於2003年至2006年擔任加拿大總理，在財長與總理任內積極推動由主要已開發與新興經濟體共同組成的G20國際協調架構。"
       ],
-      "context": "美國國會經常因聯邦預算赤字與支出分配陷入跨黨派對峙。若政府停擺將重創公務體系、邊境監管及官方經濟數據發布。雖然過渡預算案為施政爭取到緩衝期，但在國會席次結構調整下，明年度中長期財政撥款法案的談判依然險阻重重。",
+      "context": "在亞洲金融風暴與全球化快速擴張時期，保羅·馬丁打破傳統G7框架、建立納入新興國家的二十國集團對話機制，深刻改變了21世紀全球多邊經濟治理與金融危機應對版圖。",
       "sources": [
         {
-          "refId": "GL-052",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Senate passes funding bill to avert US government shutdown",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-          "publishedAt": "2026-12-13T02:35:31+08:00",
-          "verifiedAt": "2026-12-13T17:43:12+08:00"
+          "refId": "GL-054",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "publishedAt": "2026-12-14T09:24:02+08:00",
+          "verifiedAt": "2026-12-14T18:02:26+08:00"
         },
         {
-          "refId": "GL-074",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
-          "publishedAt": "2026-12-12T15:46:00+08:00",
-          "verifiedAt": "2026-12-13T17:43:14+08:00"
+          "refId": "GL-055",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Canada's former Prime Minister Paul Martin dies aged 88",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+          "publishedAt": "2026-12-14T09:08:02+08:00",
+          "verifiedAt": "2026-12-14T18:02:26+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-13T02:35:31+08:00"
+      "latestPublishedAt": "2026-12-14T09:24:02+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "政經",
-      "title": "比利時總理韋瓦辭職 歷經數月預算談判破裂觸發政局動盪",
+      "category": "能源",
+      "title": "英國石油BP斥資36億美元退出北海業務 結束長達六十年油氣開採",
       "summaryBullets": [
-        "比利時總理韋瓦（Bart De Wever）在跨黨派財政預算談判宣告破裂後正式請辭下台。",
-        "長達數月的預算僵局突顯內閣在縮減開支與福利分配上的深刻分歧，歐洲政局再添不穩定因素。"
+        "英國能源巨頭BP達成36億美元資產交易，正式退出深耕逾60年的英國北海油氣田開採業務。",
+        "此舉正值英國研議加課暴利稅與推動碳捕存政策之際，預計將引發外界對英國本土能源安全與產業轉型的深入論戰。"
       ],
-      "context": "作為歐盟總部所在地，比利時長期面臨荷語區與法語區的政黨聯盟治理難題。在高公共債務與歐盟財政紀律審查雙重壓力下，緊縮財政預算案引發執政聯盟內部瓦解，總理辭職意味著該國將再次陷入組閣僵局，恐拖延關鍵經濟改革與政策推展。",
+      "context": "北海油氣田開發成本隨油井老化逐步墊高，加上歐洲氣候法規趨嚴與暴利稅爭議，促使跨國石油巨擘加快縮減成熟盆地資產，將資本轉向深海低成本專案或再生能源投資。",
       "sources": [
         {
-          "refId": "GL-051",
+          "refId": "GL-001",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Belgium's prime minister resigns after failed budget negotiations",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-          "publishedAt": "2026-12-13T03:03:04+08:00",
-          "verifiedAt": "2026-12-13T17:43:12+08:00"
+          "articleTitle": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+          "publishedAt": "2026-12-14T18:01:31+08:00",
+          "verifiedAt": "2026-12-14T18:02:20+08:00"
+        },
+        {
+          "refId": "GL-030",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+          "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+          "publishedAt": "2026-12-14T15:00:28+08:00",
+          "verifiedAt": "2026-12-14T18:02:23+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-13T03:03:04+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-14T18:01:31+08:00"
     }
   ]
 }
