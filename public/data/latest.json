@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-14",
-  "editionLabel": "2026年12月14日 週一",
-  "generatedAt": "2026-12-14T18:06:49+08:00",
+  "editionDate": "2026-12-16",
+  "editionLabel": "2026年12月16日 週三",
+  "generatedAt": "2026-12-16T00:13:01+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 199,
-    "totalVerifiedUrls": 199,
+    "totalCandidatesFetched": 214,
+    "totalVerifiedUrls": 214,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,180 +14,153 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "產業",
-      "title": "友達出售華亞廠土地予元太與矽品 累計處分利益達121億元",
+      "category": "科技",
+      "title": "卓揆宣布十年引資千億美元建算力中心，力推AI三大面向並支援中小微企業",
       "summaryBullets": [
-        "友達董事會決議處分華亞科技園區部分土地予元太科技，交易總金額約新台幣27.37億元，預計處分利益約17.53億元。",
-        "繼11月底將部分廠房售予封測大廠矽品精密後，友達華亞廠兩階段資產處分合計獲利達121.53億元。"
+        "行政院長卓榮泰宣布，政府規劃未來十年透過公私協力帶動一千億美元投資，建構至少2GW規模先進算力中心。",
+        "政策將保留特定比例算力供中小微企業使用，並結合AI新十大建設與十三項戰略產業，打造台灣智慧科技島。"
       ],
-      "context": "面板大廠友達近年推動雙軸轉型策略，透過盤活資產並將資源聚焦於高附加價值技術與智慧移動方案。此次由元太取得其林口廠現址土地，矽品亦同步取得先進封裝擴充空間，反映台灣電子產業鏈正加速重新配置產能資源。",
+      "context": "在全球AI軍備競賽升溫之際，運算基礎設施已成國力指標。行政院結合產業戰略全力擴建算力容量，並藉由配額機制防範資源過度集中於大型科技廠，促成百工百業實質落地與數位轉型。",
       "sources": [
         {
-          "refId": "TW-001",
+          "refId": "TW-016",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "友達華亞廠賣給矽品元太 合計處分利益達121.53億元",
-          "url": "https://money.udn.com/money/story/5612/9939601",
-          "publishedAt": "2026-12-14T17:54:25+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
-        },
-        {
-          "refId": "TW-006",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "友達華亞廠賣給矽品元太 合計處分利益達121.53億元",
-          "url": "https://www.cna.com.tw/news/afe/202612140210.aspx",
-          "publishedAt": "2026-12-14T17:40:18+08:00",
-          "verifiedAt": "2026-12-14T18:02:21+08:00"
-        },
-        {
-          "refId": "TW-046",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "元太董事會通過購置友達華亞段土地，交易金額逾 27 億元",
-          "url": "https://finance.technews.tw/2026/12/14/e-ink-and-auo/",
-          "publishedAt": "2026-12-14T16:34:32+08:00",
-          "verifiedAt": "2026-12-14T18:02:22+08:00"
+          "articleTitle": "卓揆：將引資千億美元建算力中心 保留算力助攻中小微企業",
+          "url": "https://money.udn.com/money/story/7307/9942218",
+          "publishedAt": "2026-12-15T21:53:00+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-14T17:54:25+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-15T21:53:00+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "政策",
-      "title": "立院公聽會檢討社救法虛擬所得爭議 衛福部擬研議階梯式脫貧",
+      "category": "能源",
+      "title": "離岸風電區塊開發3-3期選商出爐，沃旭能源大肚一號奪首位獲配840MW",
       "summaryBullets": [
-        "立法院衛環委員會召開公聽會，民團批評現行法規因「虛擬所得」與「家戶人口扶養」假設，導致弱勢被排除在救助之外。",
-        "衛福部次長呂建德坦言兩大假設已不合時宜，承諾檢討虛擬所得制度，擬導入三道所得查核機制並規劃階梯式脫貧以防福利斷崖。"
+        "經濟部公布離岸風電區塊開發第三期選商結果，沃旭能源「大肚一號」拿下第一序位並獲配840MW開發容量。",
+        "CIP「渢妙三號」亦通過審查，沃旭預計於2027年第一季完成簽約，最快2031年完工併聯並規劃簽署企業購電協議（CPPA）。"
       ],
-      "context": "台灣現行《社會救助法》門檻過高常遭基層社工與民團詬病，尤其虛擬所得設算使許多無實質收入者無法取得低收資格。修法方向轉向實質審查與漸進式補助，有助於降低邊緣戶貧窮風險並強化社會安全網韌性。",
+      "context": "台灣邁向淨零碳排與綠電供應轉型，離岸風電扮演核心支柱。沃旭拔得頭籌顯示跨國綠能巨頭對台投資信心回溫，其CPPA售電模式亦有助舒緩國內半導體與高科技供應鏈的綠電採購荒。",
       "sources": [
         {
-          "refId": "TW-033",
+          "refId": "TW-026",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "社救法修法公聽會 衛部允檢討、擬設計階梯式脫貧",
-          "url": "https://money.udn.com/money/story/7307/9939465",
-          "publishedAt": "2026-12-14T16:54:28+08:00",
-          "verifiedAt": "2026-12-14T18:02:21+08:00"
+          "articleTitle": "沃旭取得大肚1號840MW開發容量 規劃透過CPPA售電",
+          "url": "https://money.udn.com/money/story/5612/9942179",
+          "publishedAt": "2026-12-15T21:08:33+08:00",
+          "verifiedAt": "2026-12-16T00:05:02+08:00"
         },
         {
-          "refId": "TW-042",
+          "refId": "TW-059",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "離岸風電 3-3 選商出爐，沃旭大肚一號獲配 840 MW",
+          "url": "https://technews.tw/2026/12/15/offshore-wind-phase-3-3-auction-orsted-840mw/",
+          "publishedAt": "2026-12-15T17:02:42+08:00",
+          "verifiedAt": "2026-12-16T00:05:04+08:00"
+        },
+        {
+          "refId": "TW-064",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "社救法修法公聽會 衛部允檢討、擬設計階梯式脫貧",
-          "url": "https://www.cna.com.tw/news/aipl/202612140179.aspx",
-          "publishedAt": "2026-12-14T16:40:10+08:00",
-          "verifiedAt": "2026-12-14T18:02:22+08:00"
+          "articleTitle": "離岸風電3-3選商結果出爐 沃旭大肚1號取得優先序位",
+          "url": "https://www.cna.com.tw/news/afe/202612150218.aspx",
+          "publishedAt": "2026-12-15T16:50:17+08:00",
+          "verifiedAt": "2026-12-16T00:05:05+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T16:54:28+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-15T21:08:33+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "能源",
-      "title": "國產署釋出國有地發展碳匯與綠能 新植造林估創7.4萬噸自然碳匯",
+      "category": "政策",
+      "title": "勞動部發布企業運用AI勞動權益指引：業務範疇未變不得逕行資遣勞工",
       "summaryBullets": [
-        "財政部國產署推動國有非公用土地多元利用，截至今年11月兩案新植造林預估可產生約7.4萬噸自然碳匯量。",
-        "國產署已提供57案土地建置太陽光電，面積達662.43公頃且已併網發電476.83MW，並保留地熱潛能區供經濟部能源署招商。"
+        "勞動部發布最新「雇主運用人工智慧之勞動權益保障指引」，明訂企業導入AI工具提升效率時的勞動保障規範。",
+        "指引規範雇主若整體業務內容並未實質改變，即便面臨人力結構調整需求，亦不得直接資遣現有勞工。"
       ],
-      "context": "因應台灣2050淨零碳排路徑與碳費制度上路，企業對自願減量碳權與綠電需求殷切。國產署擴大釋出公有土地導入造林與再生能源開發，成為政府活化國有資產與加速綠能轉型的指標作為。",
+      "context": "生成式AI在企業端廣泛普及引發白領與產線勞工對被替代的深層焦慮。官方指引為自動化浪潮下的勞資權益確立法律邊界，迫使企業將重心轉向內部技能培訓與職能轉型而非裁員。",
       "sources": [
         {
-          "refId": "TW-004",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "財政部釋地引進碳匯產業 估種出7.4萬噸碳匯量",
-          "url": "https://money.udn.com/money/story/5612/9939586",
-          "publishedAt": "2026-12-14T17:45:43+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
-        },
-        {
-          "refId": "TW-009",
+          "refId": "TW-052",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "財政部釋地引進碳匯產業 估種出7.4萬噸碳匯量",
-          "url": "https://www.cna.com.tw/news/afe/202612140209.aspx",
-          "publishedAt": "2026-12-14T17:37:16+08:00",
-          "verifiedAt": "2026-12-14T18:02:21+08:00"
+          "articleTitle": "勞動部發布指引 企業用AI若業務未變不得直接資遣",
+          "url": "https://www.cna.com.tw/news/ahel/202612150243.aspx",
+          "publishedAt": "2026-12-15T17:34:12+08:00",
+          "verifiedAt": "2026-12-16T00:05:04+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T17:45:43+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-15T17:34:12+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "科技",
-      "title": "智財局標準必要專利服務平台上線 助中小企業降低國際授權門檻",
+      "category": "產業",
+      "title": "聲學大廠美律與致伸宣布股份交換策略結盟，合資搶攻邊緣AI與人機介面",
       "summaryBullets": [
-        "因應5G、AIoT與車聯網普及引發的授權與訴訟需求，經濟部智慧財產局建置標準必要專利（SEP）整合資訊服務平台。",
-        "該平台累積瀏覽已突破3.1萬次，旨在協助中小企業掌握國際SEP透明度，化解專利權利金談判與侵權風險。"
+        "美律與致伸召開重訊宣布換股結盟，交易完成後美律將持致伸10%股權，致伸則持美律13.49%股權。",
+        "換股基準日暫定2027年1月29日，雙方將整合聲學與視覺感測技術，攜手搶攻邊緣AI與新世代人機介面商機。"
       ],
-      "context": "隨著物聯網與智慧車載設備崛起，通訊標準專利授權問題成為台廠進軍國際市場的主要法律屏障。官方建置公開透明的SEP資訊與指引平台，能降低中小企業面對國際專利大廠時的法律談判成本。",
+      "context": "隨著終端裝置全面導入AI運算，語音與影像辨識硬體模組加速整合。兩大零組件代工龍頭透過股權結盟打破單打獨鬥局限，有助擴大在智慧車載、穿戴與智慧家庭邊緣運算領域的全球競爭力。",
       "sources": [
         {
-          "refId": "TW-012",
+          "refId": "TW-031",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "智慧局SEP服務平台 助中小企業掌握國際專利授權資訊",
-          "url": "https://money.udn.com/money/story/5612/9939544",
-          "publishedAt": "2026-12-14T17:30:56+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
+          "articleTitle": "美律、致伸換股結盟 強化聲學業務競爭力",
+          "url": "https://money.udn.com/money/story/5612/9942127",
+          "publishedAt": "2026-12-15T20:37:40+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         },
         {
-          "refId": "TW-019",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "智慧局SEP服務平台 助中小企業掌握國際專利授權資訊",
-          "url": "https://www.cna.com.tw/news/afe/202612140189.aspx",
-          "publishedAt": "2026-12-14T17:18:34+08:00",
-          "verifiedAt": "2026-12-14T18:02:21+08:00"
+          "refId": "TW-041",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "開拓智慧音訊及新世代人機介面市場，美律、致伸股份交換策略結盟",
+          "url": "https://finance.technews.tw/2026/12/15/merry-electronics-and-primax-electronics-form-strategic-alliance-via-share-swap/",
+          "publishedAt": "2026-12-15T20:15:29+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T17:30:56+08:00"
+      "latestPublishedAt": "2026-12-15T20:37:40+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
       "category": "財經",
-      "title": "光寶科董事會通過注資6.8億元 擴充高雄廠AI高功率電源產能",
+      "title": "國泰金上修台灣2026年GDP至13.1%，預期通膨壓力恐促央行升息半碼",
       "summaryBullets": [
-        "光寶科技公告通過高雄分公司資本支出案，預計投資新台幣6.8億元以提升高雄廠的供電容量與系統穩定性。",
-        "此項擴建主要因應全球AI資料中心對高功率伺服器電源與液冷電力模組的持續成長需求。"
+        "國泰台大團隊因雲端服務商資本支出續增、帶動出口與投資暢旺，將台灣經濟成長率預估值上修至13.1%。",
+        "考量國內通膨率仍高於2%警戒線且國際央行政策偏緊，團隊預估中央銀行本季理監事會可能調升利率半碼。"
       ],
-      "context": "全球雲端服務巨頭持續擴建AI算力基礎設施，推升AI伺服器高功率電源供應鏈業績。光寶科加碼投資南台灣製造基地，顯示其在資料中心高階電源與能源管理解決方案上的產能布局正在加快腳步。",
+      "context": "AI基礎建設拉動台灣先進半導體與伺服器外銷強勁，推升總體經濟數據大幅衝高。然而經濟高熱與進口物價波動推升通膨隱憂，央行貨幣政策是否微幅緊縮成為金融與房市焦點。",
       "sources": [
         {
-          "refId": "TW-027",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能",
-          "url": "https://technews.tw/2026/12/14/lite-on-kaohsiung-power-upgrade-capex-growth/",
-          "publishedAt": "2026-12-14T17:06:58+08:00",
-          "verifiedAt": "2026-12-14T18:02:21+08:00"
-        },
-        {
-          "refId": "TW-068",
+          "refId": "TW-070",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "光寶科擬6.8億元加碼高雄廠 提升供電容量",
-          "url": "https://www.cna.com.tw/news/afe/202612140162.aspx",
-          "publishedAt": "2026-12-14T15:40:33+08:00",
-          "verifiedAt": "2026-12-14T18:02:23+08:00"
+          "articleTitle": "國泰金上修台灣經濟成長率預測值至13.1% 估央行17日可能升息半碼",
+          "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
+          "publishedAt": "2026-12-15T16:35:00+08:00",
+          "verifiedAt": "2026-12-16T00:05:05+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T17:06:58+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-15T16:35:00+08:00"
     }
   ],
   "world": [
@@ -196,179 +169,179 @@
       "rank": 1,
       "region": "world",
       "category": "科技",
-      "title": "Meta旗下FB與IG及WhatsApp全球大當機 官方緊急修復服務",
+      "title": "輝達傳暫停出貨多款合規AI晶片至中國，長期在華銷售策略恐現重大轉折",
       "summaryBullets": [
-        "Meta旗下Facebook、Instagram、WhatsApp及新推的Muse AI於14日中午起發生全球性連線中斷事故。",
-        "監測網站Downdetector錄得數萬名用戶回報異常，Meta發言人證實正全力搶修並陸續恢復核心功能運作。"
+        "知情人士指出，晶片龍頭輝達已通知中國客戶，將全面暫停出貨多款原符合美國出口管制的AI晶片。",
+        "此舉意味著輝達過往藉由降規晶片維持中國市場份額的策略面臨急轉彎，衝擊伺服器合作夥伴與算力市場。"
       ],
-      "context": "Meta全球服務橫跨社群、即時通訊與新興生成式AI應用，其核心平台連線中斷對全球數位廣告投放與企業通訊造成即時衝擊，再次凸顯超大型科技架構在維運韌性上的系統性挑戰。",
+      "context": "美中科技圍堵持續升級，美國商務部緊盯轉運與降規漏洞，促使晶片巨頭不得不主動收縮灰色地帶供應。此舉將進一步重塑全球AI算力供應鏈，並迫使中國雲端業者轉向扶植本土替代晶片方案。",
       "sources": [
         {
-          "refId": "GL-004",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-          "publishedAt": "2026-12-14T17:52:15+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
+          "refId": "GL-031",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "“エヌビディア 中国向けAI半導体の出荷を停止”報道",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261215de92088",
+          "publishedAt": "2026-12-15T18:33:10+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         },
         {
-          "refId": "GL-006",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-          "publishedAt": "2026-12-14T17:35:13+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
+          "refId": "GL-057",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "傳輝達對中銷售策略急轉彎 多款合規AI晶片出貨喊卡",
+          "url": "https://www.cna.com.tw/news/aopl/202612150159.aspx",
+          "publishedAt": "2026-12-15T14:33:10+08:00",
+          "verifiedAt": "2026-12-16T00:05:07+08:00"
+        },
+        {
+          "refId": "TW-073",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "傳輝達對中銷售策略急轉彎，多款合規 AI 晶片出貨喊卡",
+          "url": "https://finance.technews.tw/2026/12/15/nvidia-china-sales-strategy-shift-halts-ai-chip-shipments/",
+          "publishedAt": "2026-12-15T16:30:47+08:00",
+          "verifiedAt": "2026-12-16T00:05:05+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T17:52:15+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-15T18:33:10+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "社會",
-      "title": "中國甘肅發生規模5.8強震釀61死 嚴寒降雪低溫增加救災難度",
+      "category": "國際",
+      "title": "G20峰會直面保護主義與AI風險，川普閉幕後會晤習近平備受全球矚目",
       "summaryBullets": [
-        "中國西北部甘肅省清晨發生芮氏規模5.8淺層地震，造成農村多處民房與建築物倒塌，已知至少61人死亡、逾百人受傷。",
-        "災區目前氣溫降至零度以下且伴隨路面降雪結冰，救災物資運輸與瓦礫堆人員搜救難度大幅升高。"
+        "暌違17年在美本土登場的G20峰會罕見全程直播，各國在貿易關稅與AI安全議題上呈現激烈政策交鋒。",
+        "美國總統川普在會期首日與印度及越南簽署雙邊貿易協定，緊接著於峰會閉幕後舉行今年第四次川習會。"
       ],
-      "context": "甘肅內陸山區地質脆弱且傳統土木結構房舍耐震力較弱，冬季嚴寒氣候使黃金救援時間更為緊迫。災後安置與防寒物資供應已成為當地政府目前首要應對課題。",
+      "context": "美方藉地主優勢推動雙邊關稅重構，挑戰多邊自貿架構。全球聚焦美中兩國元首在科技禁令與地緣安全上的直接角力，雙方談判結論將牽動新一輪跨國供應鏈轉移與全球股市走勢。",
       "sources": [
         {
-          "refId": "GL-005",
+          "refId": "GL-041",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
-          "publishedAt": "2026-12-14T17:43:56+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
+          "articleTitle": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
+          "publishedAt": "2026-12-15T16:47:52+08:00",
+          "verifiedAt": "2026-12-16T00:05:04+08:00"
         },
         {
-          "refId": "GL-034",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-          "publishedAt": "2026-12-14T14:46:24+08:00",
-          "verifiedAt": "2026-12-14T18:02:23+08:00"
-        },
-        {
-          "refId": "GL-050",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "publishedAt": "2026-12-14T12:56:11+08:00",
-          "verifiedAt": "2026-12-14T18:02:25+08:00"
+          "refId": "TW-033",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "G20聚焦關稅、AI風險 「川習四會」本週三登場",
+          "url": "https://news.pts.org.tw/article/840193",
+          "publishedAt": "2026-12-15T20:29:40+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-14T17:43:56+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-15T20:29:40+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "國際",
-      "title": "英相指控俄國聯邦安全局網攻國家能源系統 承諾將採取強烈回應",
+      "category": "科技",
+      "title": "英國首相柏南於G20示警數週內恐爆嚴重AI事故，呼籲各國加強監管落實",
       "summaryBullets": [
-        "英國首相柏南表示，英國能源系統於6月遭受重大網路攻擊，官方調查顯示「幾乎確定」為俄羅斯FSB旗下間諜單位所為。",
-        "英方強調這是首起由外國國家授意針對英國關鍵能源基礎設施的網攻事件，政府正研議強硬反制措施。"
+        "英國首相柏南在美國邁阿密出席G20峰會期間，會晤OpenAI與蘋果等多位科技巨頭執行長。",
+        "柏南於會後受訪提出警訊，直指若缺乏健全安全護欄，全球在未來數週內可能面臨具實質危害的AI事故。"
       ],
-      "context": "俄烏衝突爆發後，歐洲關鍵基礎設施面臨混合戰與數位戰威脅顯著上升。英國公開點名俄羅斯情報單位介入能源電網滲透，預示西方國家在關鍵基礎設施防護與網路外交對抗上將採取更具對抗性的立場。",
+      "context": "自主AI代理技術高速演進，但安全防護措施尚未跟上腳步。各國領導人對前沿大模型失控風險的憂慮已從學術辯論上升至地緣政治最高層級，加速推進國際AI安全協同監管法規。",
       "sources": [
         {
-          "refId": "GL-014",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "柏南：英能源系統6月遭網攻 「幾乎確定」是俄所為",
-          "url": "https://www.cna.com.tw/news/aopl/202612140187.aspx",
-          "publishedAt": "2026-12-14T17:07:29+08:00",
-          "verifiedAt": "2026-12-14T18:02:22+08:00"
+          "refId": "GL-017",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Dangerous AI incident could be weeks away, warns PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+          "publishedAt": "2026-12-15T21:21:46+08:00",
+          "verifiedAt": "2026-12-16T00:05:02+08:00"
         },
         {
-          "refId": "GL-021",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "UK accuses Russia of launching major cyber-attack on energy sector",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-          "publishedAt": "2026-12-14T16:05:06+08:00",
-          "verifiedAt": "2026-12-14T18:02:22+08:00"
+          "refId": "TW-044",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
+          "url": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
+          "publishedAt": "2026-12-15T17:50:12+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T17:07:29+08:00"
+      "latestPublishedAt": "2026-12-15T21:21:46+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "國際",
-      "title": "加拿大前總理馬丁88歲辭世 曾主導催生G20峰會奠定國際治理",
+      "category": "財經",
+      "title": "英國監管機構廢除91億英鎊車貸賠償方案，逾千萬受害車主面臨求償延宕",
       "summaryBullets": [
-        "被譽為「G20之父」的加拿大前總理保羅·馬丁（Paul Martin）逝世，享壽88歲。",
-        "馬丁曾於2003年至2006年擔任加拿大總理，在財長與總理任內積極推動由主要已開發與新興經濟體共同組成的G20國際協調架構。"
+        "英國金融行為監管局（FCA）承認計算數據出現錯誤，宣布撤銷規模達91億英鎊的車貸佣金賠償計畫。",
+        "估計影響多達1900萬件不當銷售申訴案，平均每位車主約829英鎊的賠款將面臨長期法律爭訟與發放延宕。"
       ],
-      "context": "在亞洲金融風暴與全球化快速擴張時期，保羅·馬丁打破傳統G7框架、建立納入新興國家的二十國集團對話機制，深刻改變了21世紀全球多邊經濟治理與金融危機應對版圖。",
+      "context": "車貸佣金黑箱爭議原為英國近年規模最大的消費者金融保護行動，監管機構嚴重失誤導致重大救濟措施叫停。此舉重創監管公信力，亦引發車貸機構與受損借款人之間的法律不確定性。",
       "sources": [
         {
-          "refId": "GL-054",
+          "refId": "GL-004",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "publishedAt": "2026-12-14T09:24:02+08:00",
-          "verifiedAt": "2026-12-14T18:02:26+08:00"
+          "articleTitle": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
+          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+          "publishedAt": "2026-12-15T22:54:00+08:00",
+          "verifiedAt": "2026-12-16T00:05:02+08:00"
         },
         {
-          "refId": "GL-055",
+          "refId": "GL-005",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Canada's former Prime Minister Paul Martin dies aged 88",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
-          "publishedAt": "2026-12-14T09:08:02+08:00",
-          "verifiedAt": "2026-12-14T18:02:26+08:00"
+          "articleTitle": "Car finance compensation scheme axed - how does it affect you?",
+          "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo",
+          "publishedAt": "2026-12-15T22:30:22+08:00",
+          "verifiedAt": "2026-12-16T00:05:02+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T09:24:02+08:00"
+      "latestPublishedAt": "2026-12-15T22:54:00+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "能源",
-      "title": "英國石油BP斥資36億美元退出北海業務 結束長達六十年油氣開採",
+      "category": "國際",
+      "title": "委內瑞拉臨時政府頒布總統特赦令，宣布釋放逾千名因抗爭遭拘捕之政治犯",
       "summaryBullets": [
-        "英國能源巨頭BP達成36億美元資產交易，正式退出深耕逾60年的英國北海油氣田開採業務。",
-        "此舉正值英國研議加課暴利稅與推動碳捕存政策之際，預計將引發外界對英國本土能源安全與產業轉型的深入論戰。"
+        "委內瑞拉臨時總統德爾西·羅德里格斯宣布特赦約1200名政治犯，人權組織證實數小時內已有逾百人獲釋。",
+        "此舉獲得美國國務卿盧比歐等國際政要公開正面評價，被視為委國重組政局並緩解外交制裁的重要一步。"
       ],
-      "context": "北海油氣田開發成本隨油井老化逐步墊高，加上歐洲氣候法規趨嚴與暴利稅爭議，促使跨國石油巨擘加快縮減成熟盆地資產，將資本轉向深海低成本專案或再生能源投資。",
+      "context": "委內瑞拉長期深陷經濟危機與政治抗爭鎮壓，新政權在大規模拘捕後釋放善意訊號，意在舒緩內部尖銳對立，並為重啟與美國及西方國家的經貿解禁與石油出口談判創造條件。",
       "sources": [
         {
-          "refId": "GL-001",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
-          "publishedAt": "2026-12-14T18:01:31+08:00",
-          "verifiedAt": "2026-12-14T18:02:20+08:00"
-        },
-        {
-          "refId": "GL-030",
+          "refId": "GL-013",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
-          "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
-          "publishedAt": "2026-12-14T15:00:28+08:00",
-          "verifiedAt": "2026-12-14T18:02:23+08:00"
+          "articleTitle": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+          "publishedAt": "2026-12-15T21:52:00+08:00",
+          "verifiedAt": "2026-12-16T00:05:02+08:00"
+        },
+        {
+          "refId": "GL-025",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+          "publishedAt": "2026-12-15T19:21:45+08:00",
+          "verifiedAt": "2026-12-16T00:05:03+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-14T18:01:31+08:00"
+      "latestPublishedAt": "2026-12-15T21:52:00+08:00"
     }
   ]
 }
