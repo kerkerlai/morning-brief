@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-16",
-  "editionLabel": "2026年12月16日 週三",
-  "generatedAt": "2026-12-16T00:13:01+08:00",
+  "editionDate": "2026-12-17",
+  "editionLabel": "2026年12月17日 週四",
+  "generatedAt": "2026-12-17T10:35:51+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 214,
-    "totalVerifiedUrls": 214,
+    "totalCandidatesFetched": 212,
+    "totalVerifiedUrls": 212,
     "feedCount": 17
   },
   "taiwan": [
@@ -15,152 +15,175 @@
       "rank": 1,
       "region": "taiwan",
       "category": "科技",
-      "title": "卓揆宣布十年引資千億美元建算力中心，力推AI三大面向並支援中小微企業",
+      "title": "台積電拍板投資226億美元 於美國德州布拉索斯郡興建2奈米晶圓廠",
       "summaryBullets": [
-        "行政院長卓榮泰宣布，政府規劃未來十年透過公私協力帶動一千億美元投資，建構至少2GW規模先進算力中心。",
-        "政策將保留特定比例算力供中小微企業使用，並結合AI新十大建設與十三項戰略產業，打造台灣智慧科技島。"
+        "台積電宣布在美國聯邦與德州政府支持下，投資約226億美元於德州布拉索斯郡興建2奈米先進晶圓廠。",
+        "該廠將創造逾2000個高科技專業職缺與數萬個營造及間接工作，蘋果、超微、博通及高通等核心客戶均表態支持。",
+        "董事長魏哲家強調此項拓展是直接回應客戶強勁的結構性需求，美國國務院亦發聲樂見深化美台經貿投資。"
       ],
-      "context": "在全球AI軍備競賽升溫之際，運算基礎設施已成國力指標。行政院結合產業戰略全力擴建算力容量，並藉由配額機制防範資源過度集中於大型科技廠，促成百工百業實質落地與數位轉型。",
+      "context": "此為台積電繼亞利桑那州後在美國的最新重大先進製程擴產計畫。隨著AI運算與高效能晶片需求持續爆發，台積電擴大海外先進製程布局，既能貼近北美核心客戶群，也有助強化供應鏈韌性，後續建廠進度與量產時程將牽動全球2奈米競爭版圖。",
       "sources": [
         {
-          "refId": "TW-016",
+          "refId": "TW-015",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "卓揆：將引資千億美元建算力中心 保留算力助攻中小微企業",
-          "url": "https://money.udn.com/money/story/7307/9942218",
-          "publishedAt": "2026-12-15T21:53:00+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
+          "articleTitle": "台積電宣布計畫於美國德州設立先進晶圓廠 預計投入226 億美元",
+          "url": "https://money.udn.com/money/story/5612/9945278",
+          "publishedAt": "2026-12-17T09:48:35+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "TW-045",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "台積電前進德州設2奈米廠 超微、蘋果等客戶齊喊讚",
+          "url": "https://www.cna.com.tw/news/afe/202612170022.aspx",
+          "publishedAt": "2026-12-17T08:14:42+08:00",
+          "verifiedAt": "2026-12-17T10:33:34+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-15T21:53:00+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-17T09:48:35+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "能源",
-      "title": "離岸風電區塊開發3-3期選商出爐，沃旭能源大肚一號奪首位獲配840MW",
+      "category": "政經",
+      "title": "台日簽署經濟架構協議EFA 聚焦AI半導體與綠能等五大優先領域",
       "summaryBullets": [
-        "經濟部公布離岸風電區塊開發第三期選商結果，沃旭能源「大肚一號」拿下第一序位並獲配840MW開發容量。",
-        "CIP「渢妙三號」亦通過審查，沃旭預計於2027年第一季完成簽約，最快2031年完工併聯並規劃簽署企業購電協議（CPPA）。"
+        "台灣與日本正式簽署「台日經濟架構協議」（EFA），敲定數位規範與資安、防災、綠色產業等五大優先合作方向。",
+        "合作涵蓋半導體、AI及量子科技等關鍵產業，未來將以簽署補充性特定協議的方式深化雙邊實質經貿架構。",
+        "經貿辦指出此項突破展現台灣落實高標準經貿規範之能力，將採取「堆積木」策略全力爭取推進加入CPTPP。"
       ],
-      "context": "台灣邁向淨零碳排與綠電供應轉型，離岸風電扮演核心支柱。沃旭拔得頭籌顯示跨國綠能巨頭對台投資信心回溫，其CPPA售電模式亦有助舒緩國內半導體與高科技供應鏈的綠電採購荒。",
+      "context": "台日雙方透過制度化經貿協議強化高科技與戰略物資合作，是台日實質外交與經濟整合的重大進展。除了鞏固台日半導體聚落聯動，更為台灣推進高標準多邊區域貿易協議爭取關鍵助力，後續補充協議洽簽進度值得持續關注。",
       "sources": [
         {
-          "refId": "TW-026",
+          "refId": "TW-057",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "沃旭取得大肚1號840MW開發容量 規劃透過CPPA售電",
-          "url": "https://money.udn.com/money/story/5612/9942179",
-          "publishedAt": "2026-12-15T21:08:33+08:00",
-          "verifiedAt": "2026-12-16T00:05:02+08:00"
+          "articleTitle": "台日大突破 簽經濟架構協議 五大領域優先合作",
+          "url": "https://money.udn.com/money/story/7307/9944852",
+          "publishedAt": "2026-12-17T03:13:14+08:00",
+          "verifiedAt": "2026-12-17T10:33:34+08:00"
         },
         {
-          "refId": "TW-059",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "離岸風電 3-3 選商出爐，沃旭大肚一號獲配 840 MW",
-          "url": "https://technews.tw/2026/12/15/offshore-wind-phase-3-3-auction-orsted-840mw/",
-          "publishedAt": "2026-12-15T17:02:42+08:00",
-          "verifiedAt": "2026-12-16T00:05:04+08:00"
-        },
-        {
-          "refId": "TW-064",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "離岸風電3-3選商結果出爐 沃旭大肚1號取得優先序位",
-          "url": "https://www.cna.com.tw/news/afe/202612150218.aspx",
-          "publishedAt": "2026-12-15T16:50:17+08:00",
-          "verifiedAt": "2026-12-16T00:05:05+08:00"
+          "refId": "GL-012",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "日台の窓口機関が技術革新や防災など協力へ対話枠組みを設置",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261217de92804",
+          "publishedAt": "2026-12-17T08:53:00+08:00",
+          "verifiedAt": "2026-12-17T10:33:33+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-15T21:08:33+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-17T08:53:00+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "政策",
-      "title": "勞動部發布企業運用AI勞動權益指引：業務範疇未變不得逕行資遣勞工",
+      "category": "產業",
+      "title": "鴻海攜手波蘭EMP合資635億元 打造波蘭首款自主研發乘用電動車",
       "summaryBullets": [
-        "勞動部發布最新「雇主運用人工智慧之勞動權益保障指引」，明訂企業導入AI工具提升效率時的勞動保障規範。",
-        "指引規範雇主若整體業務內容並未實質改變，即便面臨人力結構調整需求，亦不得直接資遣現有勞工。"
+        "鴻海與波蘭國營背景之ElectroMobility Poland簽署合資協議，設立資本額18億歐元（約新台幣635億元）的EMP Auto。",
+        "合資案預計於2027年第2季完成交易，目標打造波蘭首款自主設計、開發與製造的乘用電動車。",
+        "鴻海藉此進一步深化其在歐洲的BOL（營運本地化）模式，全面布局並完善歐洲電動車供應鏈生態系。"
       ],
-      "context": "生成式AI在企業端廣泛普及引發白領與產線勞工對被替代的深層焦慮。官方指引為自動化浪潮下的勞資權益確立法律邊界，迫使企業將重心轉向內部技能培訓與職能轉型而非裁員。",
+      "context": "歐洲積極推動綠色轉型與車輛本土製造之際，鴻海透過BOL合資模式與中東歐政府深度綁定，既能避開貿易壁壘，亦能快速取得產能與區域出海口。此案成功與否將成為鴻海電動車全球委託製造業務的重要試金石。",
       "sources": [
         {
-          "refId": "TW-052",
+          "refId": "TW-012",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "鴻海攜手EMP設合資公司 打造波蘭首款自主研發電動車",
+          "url": "https://money.udn.com/money/story/5612/9945300",
+          "publishedAt": "2026-12-17T09:54:59+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "TW-016",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "勞動部發布指引 企業用AI若業務未變不得直接資遣",
-          "url": "https://www.cna.com.tw/news/ahel/202612150243.aspx",
-          "publishedAt": "2026-12-15T17:34:12+08:00",
-          "verifiedAt": "2026-12-16T00:05:04+08:00"
+          "articleTitle": "鴻海攜手EMP設合資公司 打造波蘭首款自主研發電動車",
+          "url": "https://www.cna.com.tw/news/afe/202612170041.aspx",
+          "publishedAt": "2026-12-17T09:45:24+08:00",
+          "verifiedAt": "2026-12-17T10:33:33+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-15T17:34:12+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-17T09:54:59+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "產業",
-      "title": "聲學大廠美律與致伸宣布股份交換策略結盟，合資搶攻邊緣AI與人機介面",
+      "category": "財經",
+      "title": "中信金斥資310億元併購安泰銀 總資產突破8.1兆躍居國銀龍頭",
       "summaryBullets": [
-        "美律與致伸召開重訊宣布換股結盟，交易完成後美律將持致伸10%股權，致伸則持美律13.49%股權。",
-        "換股基準日暫定2027年1月29日，雙方將整合聲學與視覺感測技術，攜手搶攻邊緣AI與新世代人機介面商機。"
+        "中信金宣布以310億元全現金收購安泰銀行100%股權，創下台灣金融圈首例「同股不同價」交易架構。",
+        "合併完成後中信銀行資產規模將突破8.1兆元，超越同業躍居台灣銀行業龍頭，全台分行數增至210家排名第二。",
+        "此併購將有效整合企金與個金客戶資源，加速擴大存款規模與通路綜效，仍待金管會等主管機關正式審查核准。"
       ],
-      "context": "隨著終端裝置全面導入AI運算，語音與影像辨識硬體模組加速整合。兩大零組件代工龍頭透過股權結盟打破單打獨鬥局限，有助擴大在智慧車載、穿戴與智慧家庭邊緣運算領域的全球競爭力。",
+      "context": "台灣民營金控版圖迎來新一輪洗牌，中信金擴大規模不僅強化在存放款與財富管理市場的領導地位，也有助增強面對國際市場波動與金控資本要求的抗風險能力。後續關注金管會對同股不同價審查準則及員工權益整併進展。",
       "sources": [
         {
-          "refId": "TW-031",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "美律、致伸換股結盟 強化聲學業務競爭力",
-          "url": "https://money.udn.com/money/story/5612/9942127",
-          "publishedAt": "2026-12-15T20:37:40+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
-        },
-        {
-          "refId": "TW-041",
+          "refId": "TW-027",
           "outletKey": "technews",
           "outletName": "科技新報",
-          "articleTitle": "開拓智慧音訊及新世代人機介面市場，美律、致伸股份交換策略結盟",
-          "url": "https://finance.technews.tw/2026/12/15/merry-electronics-and-primax-electronics-form-strategic-alliance-via-share-swap/",
-          "publishedAt": "2026-12-15T20:15:29+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
+          "articleTitle": "躍居台灣銀行業總資產龍頭！中信金砸 310 億元取得安泰銀 100% 股權",
+          "url": "https://finance.technews.tw/2026/12/17/leader-in-total-assets-within-the-banking-industry/",
+          "publishedAt": "2026-12-17T09:19:48+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "TW-037",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例",
+          "url": "https://news.pts.org.tw/article/840400",
+          "publishedAt": "2026-12-17T08:41:08+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-15T20:37:40+08:00"
+      "latestPublishedAt": "2026-12-17T09:19:48+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "財經",
-      "title": "國泰金上修台灣2026年GDP至13.1%，預期通膨壓力恐促央行升息半碼",
+      "category": "政策",
+      "title": "政院調增社福津貼28日起補發 老農津貼達萬元惠及318萬人",
       "summaryBullets": [
-        "國泰台大團隊因雲端服務商資本支出續增、帶動出口與投資暢旺，將台灣經濟成長率預估值上修至13.1%。",
-        "考量國內通膨率仍高於2%警戒線且國際央行政策偏緊，團隊預估中央銀行本季理監事會可能調升利率半碼。"
+        "行政院落實立法院三讀通過之追加預算案，老農津貼自本月28日起補足至每月新台幣10,000元。",
+        "國民年金各項給付亦同步補足差額至每月5,000元至6,715元不等，連同6大社福津貼調增，整體受惠人數達318萬人。",
+        "衛福部指出將依依法行政與專款專用原則落實社會照顧，兼顧基層弱勢生計與國家財政紀律。"
       ],
-      "context": "AI基礎建設拉動台灣先進半導體與伺服器外銷強勁，推升總體經濟數據大幅衝高。然而經濟高熱與進口物價波動推升通膨隱憂，央行貨幣政策是否微幅緊縮成為金融與房市焦點。",
+      "context": "面對物價上漲與高齡化挑戰，政府透過追加預算補足多年未大幅調升的基層社福給付，有助於舒緩偏鄉農民與經濟弱勢家庭的通膨生活壓力，但也考驗未來中央政府總預算的長期財政收支平衡。",
       "sources": [
         {
-          "refId": "TW-070",
+          "refId": "TW-013",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "老農津貼補足至1萬、6大社福津貼等調增 28日起補發",
+          "url": "https://money.udn.com/money/story/7307/9945296",
+          "publishedAt": "2026-12-17T09:54:26+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "TW-021",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "國泰金上修台灣經濟成長率預測值至13.1% 估央行17日可能升息半碼",
-          "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
-          "publishedAt": "2026-12-15T16:35:00+08:00",
-          "verifiedAt": "2026-12-16T00:05:05+08:00"
+          "articleTitle": "老農津貼補足至1萬、6大社福津貼等調增 28日起補發",
+          "url": "https://www.cna.com.tw/news/aipl/202612170039.aspx",
+          "publishedAt": "2026-12-17T09:40:20+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-15T16:35:00+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-17T09:54:26+08:00"
     }
   ],
   "world": [
@@ -168,180 +191,203 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "科技",
-      "title": "輝達傳暫停出貨多款合規AI晶片至中國，長期在華銷售策略恐現重大轉折",
+      "category": "國際",
+      "title": "歐盟與印度正式簽署自由貿易協定 涵蓋20億人口降稅規模可觀",
       "summaryBullets": [
-        "知情人士指出，晶片龍頭輝達已通知中國客戶，將全面暫停出貨多款原符合美國出口管制的AI晶片。",
-        "此舉意味著輝達過往藉由降規晶片維持中國市場份額的策略面臨急轉彎，衝擊伺服器合作夥伴與算力市場。"
+        "歐盟與印度於布魯塞爾正式簽署FTA，敲定取消或降低96.6%歐盟銷往印度商品的關稅，橫跨20億人口自貿市場。",
+        "該協定預計每年為歐洲進出口企業省下超過40億歐元關稅成本，並為印度高科技、製造業引入龐大歐資。",
+        "歐印歷經多年談判終於定案，被視為全球供應鏈「去風險化」與抗衡貿易保護主義抬頭的關鍵地緣經貿突破。"
       ],
-      "context": "美中科技圍堵持續升級，美國商務部緊盯轉運與降規漏洞，促使晶片巨頭不得不主動收縮灰色地帶供應。此舉將進一步重塑全球AI算力供應鏈，並迫使中國雲端業者轉向扶植本土替代晶片方案。",
+      "context": "在美中地緣博弈與關稅壁壘威脅下，歐盟加速尋找多元經貿夥伴以分散市場風險，而印度也藉此吸引先進製造技術與外資。這項FTA不僅帶動歐印經貿擴張，也將深遠改變全球供應鏈分工與跨國產業布局架構。",
       "sources": [
         {
-          "refId": "GL-031",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "“エヌビディア 中国向けAI半導体の出荷を停止”報道",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261215de92088",
-          "publishedAt": "2026-12-15T18:33:10+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
-        },
-        {
-          "refId": "GL-057",
+          "refId": "GL-023",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "傳輝達對中銷售策略急轉彎 多款合規AI晶片出貨喊卡",
-          "url": "https://www.cna.com.tw/news/aopl/202612150159.aspx",
-          "publishedAt": "2026-12-15T14:33:10+08:00",
-          "verifiedAt": "2026-12-16T00:05:07+08:00"
-        },
-        {
-          "refId": "TW-073",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "傳輝達對中銷售策略急轉彎，多款合規 AI 晶片出貨喊卡",
-          "url": "https://finance.technews.tw/2026/12/15/nvidia-china-sales-strategy-shift-halts-ai-chip-shipments/",
-          "publishedAt": "2026-12-15T16:30:47+08:00",
-          "verifiedAt": "2026-12-16T00:05:05+08:00"
+          "articleTitle": "歐盟印度正式簽署FTA 20億人口自貿市場成形",
+          "url": "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+          "publishedAt": "2026-12-17T06:42:26+08:00",
+          "verifiedAt": "2026-12-17T10:33:33+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-15T18:33:10+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-17T06:42:26+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "國際",
-      "title": "G20峰會直面保護主義與AI風險，川普閉幕後會晤習近平備受全球矚目",
+      "category": "科技",
+      "title": "美光與蘋果擴大戰略合作 簽署85億美元在美製造記憶體協議",
       "summaryBullets": [
-        "暌違17年在美本土登場的G20峰會罕見全程直播，各國在貿易關稅與AI安全議題上呈現激烈政策交鋒。",
-        "美國總統川普在會期首日與印度及越南簽署雙邊貿易協定，緊接著於峰會閉幕後舉行今年第四次川習會。"
+        "美光與蘋果聯合宣布深化供應鏈夥伴關係，投入85億美元（約新台幣2,800億元）資金於美國本土製造先進記憶體晶片。",
+        "此合作旨在強化美系高階智慧型裝置核心零組件的在地化供應，保障AI終端運算所需的高頻寬記憶體資源。",
+        "該投資契合美國晶片法案鼓勵本土製造的戰略方向，亦有助緩解高科技硬體對單一海外供應來源的依賴風險。"
       ],
-      "context": "美方藉地主優勢推動雙邊關稅重構，挑戰多邊自貿架構。全球聚焦美中兩國元首在科技禁令與地緣安全上的直接角力，雙方談判結論將牽動新一輪跨國供應鏈轉移與全球股市走勢。",
+      "context": "隨著終端裝置AI功能全面普及，先進記憶體需求激增。蘋果將關鍵晶片產能進一步綁定美光美國本土產線，代表科技巨頭在滿足算力升級的同時，也積極落實地緣政治與供應鏈韌性管理，強化在美採購承諾。",
       "sources": [
         {
-          "refId": "GL-041",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "What's at stake as Trump and Xi meet for the fourth time this year?",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
-          "publishedAt": "2026-12-15T16:47:52+08:00",
-          "verifiedAt": "2026-12-16T00:05:04+08:00"
+          "refId": "TW-026",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "美光、蘋果擴大合作，簽 2,800 億元美製記憶體晶片協議",
+          "url": "https://technews.tw/2026/12/17/micron-apple-expand-partnership-with-8-5-billion-deal-for-us-made-memory-chips/",
+          "publishedAt": "2026-12-17T09:20:31+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
         },
         {
-          "refId": "TW-033",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "G20聚焦關稅、AI風險 「川習四會」本週三登場",
-          "url": "https://news.pts.org.tw/article/840193",
-          "publishedAt": "2026-12-15T20:29:40+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
+          "refId": "GL-059",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美光、蘋果擴大合作 簽2800億元美製記憶體晶片協議",
+          "url": "https://www.cna.com.tw/news/aopl/202612160375.aspx",
+          "publishedAt": "2026-12-16T23:59:43+08:00",
+          "verifiedAt": "2026-12-17T10:33:36+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-15T20:29:40+08:00"
+      "latestPublishedAt": "2026-12-17T09:20:31+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
       "category": "科技",
-      "title": "英國首相柏南於G20示警數週內恐爆嚴重AI事故，呼籲各國加強監管落實",
+      "title": "美四州聯手起訴OpenAI與阿里巴巴等巨頭 要求暫緩高風險AI開發",
       "summaryBullets": [
-        "英國首相柏南在美國邁阿密出席G20峰會期間，會晤OpenAI與蘋果等多位科技巨頭執行長。",
-        "柏南於會後受訪提出警訊，直指若缺乏健全安全護欄，全球在未來數週內可能面臨具實質危害的AI事故。"
+        "美國羅德島州等4個州向法院提出聯合訴訟，將OpenAI、Anthropic、Google及阿里巴巴等美中AI巨頭列為被告。",
+        "訴狀指控高風險AI模型對兒童與公共安全構成重大危害，要求在完善安全審查與責任機制前暫停開發與發布。",
+        "同時間美國國會亦啟動跨黨派行動，民主黨提出AI十項監管原則，聯準會高官也對AI熱潮帶來的不透明融資風險發出預警。"
       ],
-      "context": "自主AI代理技術高速演進，但安全防護措施尚未跟上腳步。各國領導人對前沿大模型失控風險的憂慮已從學術辯論上升至地緣政治最高層級，加速推進國際AI安全協同監管法規。",
+      "context": "各國政府與司法機構對AI的監管從政策倡議進入實質訴訟階段。從公共安全、兒少保護到系統性金融風險，監管風暴正全面逼近。此案若確立AI業者需承擔模型衍生的民事法律責任，將對全球算力與大模型商業化進程產生巨大衝擊。",
       "sources": [
         {
-          "refId": "GL-017",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Dangerous AI incident could be weeks away, warns PM",
-          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-          "publishedAt": "2026-12-15T21:21:46+08:00",
-          "verifiedAt": "2026-12-16T00:05:02+08:00"
-        },
-        {
-          "refId": "TW-044",
+          "refId": "TW-005",
           "outletKey": "technews",
           "outletName": "科技新報",
-          "articleTitle": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
-          "url": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
-          "publishedAt": "2026-12-15T17:50:12+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
+          "articleTitle": "美 4 州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
+          "url": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/",
+          "publishedAt": "2026-12-17T10:10:29+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "GL-008",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+          "publishedAt": "2026-12-17T09:19:32+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "GL-027",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "アメリカ4州がAI開発企業を提訴「安全性確認まで開発停止を」",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
+          "publishedAt": "2026-12-17T06:09:59+08:00",
+          "verifiedAt": "2026-12-17T10:33:34+08:00"
+        },
+        {
+          "refId": "GL-055",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美4州聯手告美中AI巨頭 OpenAI、阿里巴巴列被告",
+          "url": "https://www.cna.com.tw/news/aopl/202612170003.aspx",
+          "publishedAt": "2026-12-17T01:00:53+08:00",
+          "verifiedAt": "2026-12-17T10:33:36+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-15T21:21:46+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-17T10:10:29+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "財經",
-      "title": "英國監管機構廢除91億英鎊車貸賠償方案，逾千萬受害車主面臨求償延宕",
+      "category": "國際",
+      "title": "川習會談AI護欄與半導體監管 川普表態願評估出口非頂級晶片",
       "summaryBullets": [
-        "英國金融行為監管局（FCA）承認計算數據出現錯誤，宣布撤銷規模達91億英鎊的車貸佣金賠償計畫。",
-        "估計影響多達1900萬件不當銷售申訴案，平均每位車主約829英鎊的賠款將面臨長期法律爭訟與發放延宕。"
+        "美國總統川普證實日前與中國國家主席習近平會晤，雙方深入討論AI監管、晶片合作架構及中東伊朗情勢。",
+        "川普透露美方正評估與北京在AI安全護欄領域合作的可能性，並鬆口考慮同意向中國出口非頂級的半導體晶片。",
+        "與此同時美國國會參議員仍加緊追查輝達先進高階晶片規避出口禁令流向中國的管道，調查擴及10個國家。"
       ],
-      "context": "車貸佣金黑箱爭議原為英國近年規模最大的消費者金融保護行動，監管機構嚴重失誤導致重大救濟措施叫停。此舉重創監管公信力，亦引發車貸機構與受損借款人之間的法律不確定性。",
+      "context": "美中元首在G20期間的互動釋出科技出口管制可能適度鬆綁或分類管理的訊號，引發全球半導體硬體供應鏈的高度關注。然而美國國會對高科技防堵立場依舊嚴苛，行政與立法部門在晶片禁令邊界上的角力仍存變數。",
       "sources": [
         {
-          "refId": "GL-004",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-          "publishedAt": "2026-12-15T22:54:00+08:00",
-          "verifiedAt": "2026-12-16T00:05:02+08:00"
+          "refId": "TW-020",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
+          "url": "https://technews.tw/2026/12/17/trump-xi-ai-guardrails-chip-cooperation-sales/",
+          "publishedAt": "2026-12-17T09:40:23+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
         },
         {
           "refId": "GL-005",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Car finance compensation scheme axed - how does it affect you?",
-          "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo",
-          "publishedAt": "2026-12-15T22:30:22+08:00",
-          "verifiedAt": "2026-12-16T00:05:02+08:00"
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "トランプ大統領“習氏とAIや半導体など協議”ロイター通信",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261217de92825",
+          "publishedAt": "2026-12-17T09:53:00+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "GL-017",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片",
+          "url": "https://www.cna.com.tw/news/aopl/202612170021.aspx",
+          "publishedAt": "2026-12-17T08:14:40+08:00",
+          "verifiedAt": "2026-12-17T10:33:34+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-15T22:54:00+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-17T09:53:00+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "國際",
-      "title": "委內瑞拉臨時政府頒布總統特赦令，宣布釋放逾千名因抗爭遭拘捕之政治犯",
+      "title": "以軍砲彈擊中敘南聯合國營區 釀維和人員4死12傷引發國際譴責",
       "summaryBullets": [
-        "委內瑞拉臨時總統德爾西·羅德里格斯宣布特赦約1200名政治犯，人權組織證實數小時內已有逾百人獲釋。",
-        "此舉獲得美國國務卿盧比歐等國際政要公開正面評價，被視為委國重組政局並緩解外交制裁的重要一步。"
+        "以色列國防軍在敘利亞南部戈蘭高地緩衝區執行軍事任務時，砲彈意外擊中聯合國設施，造成至少4名尼泊爾籍維和人員死亡。",
+        "事件另造成十餘人受傷，以軍隨即發表聲明致歉並下令展開調查，敘利亞外交部強烈譴責嚴重侵犯領土主權。",
+        "即將卸任的聯合國秘書長古提瑞斯表達哀悼，嚴詞批評強權發動戰爭、無視國際法只會加劇全球有罪不罰現象。"
       ],
-      "context": "委內瑞拉長期深陷經濟危機與政治抗爭鎮壓，新政權在大規模拘捕後釋放善意訊號，意在舒緩內部尖銳對立，並為重啟與美國及西方國家的經貿解禁與石油出口談判創造條件。",
+      "context": "以色列新政府上任之際即爆發重大外交與軍事意外，戈蘭高地局勢原本脆弱，擊中聯合國維和陣地引發國際社會群起撻伐。中東地緣衝突外溢至周邊主權國家與多邊組織，讓該區域本已緊繃的停火談判更添動盪變數。",
       "sources": [
         {
-          "refId": "GL-013",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Venezuela announces presidential pardon for over 1,000 political prisoners",
-          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-          "publishedAt": "2026-12-15T21:52:00+08:00",
-          "verifiedAt": "2026-12-16T00:05:02+08:00"
+          "refId": "TW-025",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "以軍砲彈擊中聯合國設施 釀12傷、2名維和人員死亡",
+          "url": "https://news.pts.org.tw/article/840402",
+          "publishedAt": "2026-12-17T09:21:36+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
         },
         {
-          "refId": "GL-025",
+          "refId": "GL-010",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
-          "publishedAt": "2026-12-15T19:21:45+08:00",
-          "verifiedAt": "2026-12-16T00:05:03+08:00"
+          "articleTitle": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "publishedAt": "2026-12-17T09:00:52+08:00",
+          "verifiedAt": "2026-12-17T10:33:32+08:00"
+        },
+        {
+          "refId": "GL-014",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生",
+          "url": "https://www.cna.com.tw/news/aopl/202612170024.aspx",
+          "publishedAt": "2026-12-17T08:23:47+08:00",
+          "verifiedAt": "2026-12-17T10:33:33+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-15T21:52:00+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-17T09:21:36+08:00"
     }
   ]
 }
