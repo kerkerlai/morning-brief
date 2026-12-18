@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-17",
-  "editionLabel": "2026年12月17日 週四",
-  "generatedAt": "2026-12-17T10:35:51+08:00",
+  "editionDate": "2026-12-18",
+  "editionLabel": "2026年12月18日 週五",
+  "generatedAt": "2026-12-18T09:34:46+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 212,
-    "totalVerifiedUrls": 212,
+    "totalCandidatesFetched": 208,
+    "totalVerifiedUrls": 208,
     "feedCount": 17
   },
   "taiwan": [
@@ -15,175 +15,143 @@
       "rank": 1,
       "region": "taiwan",
       "category": "科技",
-      "title": "台積電拍板投資226億美元 於美國德州布拉索斯郡興建2奈米晶圓廠",
+      "title": "美調查輝達晶片流向並點名台灣 經部強調建立管制機制",
       "summaryBullets": [
-        "台積電宣布在美國聯邦與德州政府支持下，投資約226億美元於德州布拉索斯郡興建2奈米先進晶圓廠。",
-        "該廠將創造逾2000個高科技專業職缺與數萬個營造及間接工作，蘋果、超微、博通及高通等核心客戶均表態支持。",
-        "董事長魏哲家強調此項拓展是直接回應客戶強勁的結構性需求，美國國務院亦發聲樂見深化美台經貿投資。"
+        "美國國務院官員警示敏感AI晶片流入中國達產業規模，參議員要求商務部提供台灣等10國出口紀錄。",
+        "經濟部回應台美已建立出口管制合作與情資分享機制，全力釐清違規並落實晶片防堵管制作為。"
       ],
-      "context": "此為台積電繼亞利桑那州後在美國的最新重大先進製程擴產計畫。隨著AI運算與高效能晶片需求持續爆發，台積電擴大海外先進製程布局，既能貼近北美核心客戶群，也有助強化供應鏈韌性，後續建廠進度與量產時程將牽動全球2奈米競爭版圖。",
+      "context": "輝達高階晶片走私風波延燒，美國國會強力究責晶片轉運漏洞，更直接點名台灣等轉運節點。台灣作為AI半導體硬體製造與組裝樞紐，面臨美方極高強度的審查壓力。經濟部與供應鏈廠商積極強化內控機制，防範地緣政治風險衝擊台廠全球布局。",
       "sources": [
         {
-          "refId": "TW-015",
+          "refId": "TW-014",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "台積電宣布計畫於美國德州設立先進晶圓廠 預計投入226 億美元",
-          "url": "https://money.udn.com/money/story/5612/9945278",
-          "publishedAt": "2026-12-17T09:48:35+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
+          "articleTitle": "AI 晶片走私大陸 參議員查輝達產品流向 美點名台灣",
+          "url": "https://money.udn.com/money/story/7307/9947295",
+          "publishedAt": "2026-12-18T03:43:25+08:00",
+          "verifiedAt": "2026-12-18T09:33:17+08:00"
         },
         {
-          "refId": "TW-045",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "台積電前進德州設2奈米廠 超微、蘋果等客戶齊喊讚",
-          "url": "https://www.cna.com.tw/news/afe/202612170022.aspx",
-          "publishedAt": "2026-12-17T08:14:42+08:00",
-          "verifiedAt": "2026-12-17T10:33:34+08:00"
+          "refId": "TW-056",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "美商務部長將赴參議院作證 將聚焦輝達晶片管制議題",
+          "url": "https://news.pts.org.tw/article/840522",
+          "publishedAt": "2026-12-17T21:31:00+08:00",
+          "verifiedAt": "2026-12-18T09:33:20+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-17T09:48:35+08:00"
+      "latestPublishedAt": "2026-12-18T03:43:25+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "政經",
-      "title": "台日簽署經濟架構協議EFA 聚焦AI半導體與綠能等五大優先領域",
+      "category": "財經",
+      "title": "美股科技族群強勢反彈激勵 台股開盤大漲逾700點",
       "summaryBullets": [
-        "台灣與日本正式簽署「台日經濟架構協議」（EFA），敲定數位規範與資安、防災、綠色產業等五大優先合作方向。",
-        "合作涵蓋半導體、AI及量子科技等關鍵產業，未來將以簽署補充性特定協議的方式深化雙邊實質經貿架構。",
-        "經貿辦指出此項突破展現台灣落實高標準經貿規範之能力，將採取「堆積木」策略全力爭取推進加入CPTPP。"
+        "美股費城半導體指數大漲逾8%、輝達勁揚近12%，台積電ADR同步勁揚超過7%。",
+        "台股加權指數早盤開盤飆漲763.21點，站上39030點，市場看好向4萬點大關推進。"
       ],
-      "context": "台日雙方透過制度化經貿協議強化高科技與戰略物資合作，是台日實質外交與經濟整合的重大進展。除了鞏固台日半導體聚落聯動，更為台灣推進高標準多邊區域貿易協議爭取關鍵助力，後續補充協議洽簽進度值得持續關注。",
+      "context": "先前受到AI資本支出雜音與監管審查干擾，全球科技股歷經劇烈修正。隨著美光財報展望報喜、市場對資料中心需求信心回溫，AI概念股賣壓暫告一段落，推動台美科技股連袂出現報復性反彈，亦為台股多頭行情重啟注入強勁動能。",
       "sources": [
         {
-          "refId": "TW-057",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "台日大突破 簽經濟架構協議 五大領域優先合作",
-          "url": "https://money.udn.com/money/story/7307/9944852",
-          "publishedAt": "2026-12-17T03:13:14+08:00",
-          "verifiedAt": "2026-12-17T10:33:34+08:00"
+          "articleTitle": "台股開盤漲763.21點",
+          "url": "https://money.udn.com/money/story/5612/9947687",
+          "publishedAt": "2026-12-18T09:13:30+08:00",
+          "verifiedAt": "2026-12-18T09:33:15+08:00"
         },
         {
-          "refId": "GL-012",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "日台の窓口機関が技術革新や防災など協力へ対話枠組みを設置",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261217de92804",
-          "publishedAt": "2026-12-17T08:53:00+08:00",
-          "verifiedAt": "2026-12-17T10:33:33+08:00"
+          "refId": "TW-008",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美股費半飆8%、台積電ADR漲7% 台股吹響續攻號角",
+          "url": "https://www.cna.com.tw/news/afe/202612180016.aspx",
+          "publishedAt": "2026-12-18T07:58:27+08:00",
+          "verifiedAt": "2026-12-18T09:33:21+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-17T08:53:00+08:00"
+      "latestPublishedAt": "2026-12-18T09:13:30+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
       "category": "產業",
-      "title": "鴻海攜手波蘭EMP合資635億元 打造波蘭首款自主研發乘用電動車",
+      "title": "德州電網審查延宕衝擊180GW算力 牽動台伺服器代工出貨",
       "summaryBullets": [
-        "鴻海與波蘭國營背景之ElectroMobility Poland簽署合資協議，設立資本額18億歐元（約新台幣635億元）的EMP Auto。",
-        "合資案預計於2027年第2季完成交易，目標打造波蘭首款自主設計、開發與製造的乘用電動車。",
-        "鴻海藉此進一步深化其在歐洲的BOL（營運本地化）模式，全面布局並完善歐洲電動車供應鏈生態系。"
+        "德州電力可靠度委員會將資料中心接電申請審查推遲至明春，恐影響高達180GW的AI電力供應。",
+        "新算力建設預估遞延至2028年啟動，緯創、鴻海、廣達及英業達等AI伺服器代工出貨面臨考驗。"
       ],
-      "context": "歐洲積極推動綠色轉型與車輛本土製造之際，鴻海透過BOL合資模式與中東歐政府深度綁定，既能避開貿易壁壘，亦能快速取得產能與區域出海口。此案成功與否將成為鴻海電動車全球委託製造業務的重要試金石。",
+      "context": "北美為全球AI資料中心擴建核心，德州更因電價與土地優勢成為算力重鎮。然而基礎電網負荷逼近極限，接電程序被迫延後，顯示AI基礎設施瓶頸已由「晶片短缺」轉向「電力與電網供給」。台系組裝廠短期出貨節奏與新雲端業者的資本支出均面臨結構調整。",
       "sources": [
         {
-          "refId": "TW-012",
+          "refId": "TW-017",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "鴻海攜手EMP設合資公司 打造波蘭首款自主研發電動車",
-          "url": "https://money.udn.com/money/story/5612/9945300",
-          "publishedAt": "2026-12-17T09:54:59+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "TW-016",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "鴻海攜手EMP設合資公司 打造波蘭首款自主研發電動車",
-          "url": "https://www.cna.com.tw/news/afe/202612170041.aspx",
-          "publishedAt": "2026-12-17T09:45:24+08:00",
-          "verifiedAt": "2026-12-17T10:33:33+08:00"
+          "articleTitle": "德州 AI 用電卡關 影響180GW算力 衝擊緯創、鴻海、廣達等出貨",
+          "url": "https://money.udn.com/money/story/5612/9947278",
+          "publishedAt": "2026-12-18T02:57:23+08:00",
+          "verifiedAt": "2026-12-18T09:33:18+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-17T09:54:59+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-18T02:57:23+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "財經",
-      "title": "中信金斥資310億元併購安泰銀 總資產突破8.1兆躍居國銀龍頭",
+      "category": "產業",
+      "title": "美解除長達15個月暫扣令 巨大台灣廠全面恢復對美出貨",
       "summaryBullets": [
-        "中信金宣布以310億元全現金收購安泰銀行100%股權，創下台灣金融圈首例「同股不同價」交易架構。",
-        "合併完成後中信銀行資產規模將突破8.1兆元，超越同業躍居台灣銀行業龍頭，全台分行數增至210家排名第二。",
-        "此併購將有效整合企金與個金客戶資源，加速擴大存款規模與通路綜效，仍待金管會等主管機關正式審查核准。"
+        "巨大接獲美方正式通知撤除暫扣令，台灣生產基地全面重啟對北美市場的出貨流程。",
+        "高階車款回歸北美、代工訂單逐步回流與產能利用率回溫，助攻巨大營運加速脫離谷底。"
       ],
-      "context": "台灣民營金控版圖迎來新一輪洗牌，中信金擴大規模不僅強化在存放款與財富管理市場的領導地位，也有助增強面對國際市場波動與金控資本要求的抗風險能力。後續關注金管會對同股不同價審查準則及員工權益整併進展。",
+      "context": "自行車龍頭巨大歷經近15個月的輸美海關暫扣危機，透過內部供應鏈合規改革與勞工權益審查，終於化解法律與貿易卡關。北美為全球高階自行車與電動輔助自行車（E-bike）主要利潤來源，禁令解除將帶動台灣自行車零組件生態系逐步走出庫存去化陰霾。",
       "sources": [
         {
           "refId": "TW-027",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "躍居台灣銀行業總資產龍頭！中信金砸 310 億元取得安泰銀 100% 股權",
-          "url": "https://finance.technews.tw/2026/12/17/leader-in-total-assets-within-the-banking-industry/",
-          "publishedAt": "2026-12-17T09:19:48+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "TW-037",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例",
-          "url": "https://news.pts.org.tw/article/840400",
-          "publishedAt": "2026-12-17T08:41:08+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "巨大輸美禁令解除 台灣廠全面恢復出貨 高階車款重返北美、代工訂單可望回流",
+          "url": "https://money.udn.com/money/story/5612/9947287",
+          "publishedAt": "2026-12-18T01:03:02+08:00",
+          "verifiedAt": "2026-12-18T09:33:18+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-17T09:19:48+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-18T01:03:02+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "政策",
-      "title": "政院調增社福津貼28日起補發 老農津貼達萬元惠及318萬人",
+      "category": "政經",
+      "title": "央行決議升息半碼並大幅鬆綁房市管制 平衡通膨與金融風險",
       "summaryBullets": [
-        "行政院落實立法院三讀通過之追加預算案，老農津貼自本月28日起補足至每月新台幣10,000元。",
-        "國民年金各項給付亦同步補足差額至每月5,000元至6,715元不等，連同6大社福津貼調增，整體受惠人數達318萬人。",
-        "衛福部指出將依依法行政與專款專用原則落實社會照顧，兼顧基層弱勢生計與國家財政紀律。"
+        "中央銀行舉行第4季理監事會，決議升息半碼以緊盯持續的通膨與房租物價壓力。",
+        "會中同步大幅鬆綁多項選擇性信用管制措施，引導房市資金回歸正常交易與換屋需求。"
       ],
-      "context": "面對物價上漲與高齡化挑戰，政府透過追加預算補足多年未大幅調升的基層社福給付，有助於舒緩偏鄉農民與經濟弱勢家庭的通膨生活壓力，但也考驗未來中央政府總預算的長期財政收支平衡。",
+      "context": "央行在年底理監事會議採取「緊縮利率、微調管制」的雙軌策略。一方面透過調升利率對沖國際能源與物價輸入風險；另一方面有鑑於投機炒作降溫、房市成交量萎縮，適度放寬信用管制以降低對自住換屋族與不動產產業鏈的流動性衝擊，維持金融體系穩定。",
       "sources": [
         {
-          "refId": "TW-013",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "老農津貼補足至1萬、6大社福津貼等調增 28日起補發",
-          "url": "https://money.udn.com/money/story/7307/9945296",
-          "publishedAt": "2026-12-17T09:54:26+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "TW-021",
+          "refId": "TW-052",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "老農津貼補足至1萬、6大社福津貼等調增 28日起補發",
-          "url": "https://www.cna.com.tw/news/aipl/202612170039.aspx",
-          "publishedAt": "2026-12-17T09:40:20+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
+          "articleTitle": "央行升息半碼、大幅鬆綁房市管制 關鍵問答一次看",
+          "url": "https://www.cna.com.tw/news/afe/202612170361.aspx",
+          "publishedAt": "2026-12-17T21:42:56+08:00",
+          "verifiedAt": "2026-12-18T09:33:21+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-17T09:54:26+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-17T21:42:56+08:00"
     }
   ],
   "world": [
@@ -191,203 +159,207 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "國際",
-      "title": "歐盟與印度正式簽署自由貿易協定 涵蓋20億人口降稅規模可觀",
+      "category": "政經",
+      "title": "美國會跨黨派推翻川普否決 強制公布艾普斯坦案調查檔案",
       "summaryBullets": [
-        "歐盟與印度於布魯塞爾正式簽署FTA，敲定取消或降低96.6%歐盟銷往印度商品的關稅，橫跨20億人口自貿市場。",
-        "該協定預計每年為歐洲進出口企業省下超過40億歐元關稅成本，並為印度高科技、製造業引入龐大歐資。",
-        "歐印歷經多年談判終於定案，被視為全球供應鏈「去風險化」與抗衡貿易保護主義抬頭的關鍵地緣經貿突破。"
+        "參眾兩院跨越三分之二絕對多數門檻，罕見跨黨派聯手推翻總統川普的否決權，法案立即生效。",
+        "新法案強制司法部公開已故性犯罪富豪艾普斯坦相關調查卷宗，沉重打擊川普在國會的控制力。"
       ],
-      "context": "在美中地緣博弈與關稅壁壘威脅下，歐盟加速尋找多元經貿夥伴以分散市場風險，而印度也藉此吸引先進製造技術與外資。這項FTA不僅帶動歐印經貿擴張，也將深遠改變全球供應鏈分工與跨國產業布局架構。",
+      "context": "川普在法案生效前夕行使否決權，引發共和黨內部分歧。兩院以壓倒性票數反制總統權限，不僅是華府近年罕見的重大政治對決，更揭示川普對國會共和黨團的掌控出現裂痕。隨著艾普斯坦文件解密在即，牽涉政商名流的名單預計將在華府政壇掀起新一波海嘯。",
       "sources": [
         {
-          "refId": "GL-023",
+          "refId": "GL-001",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261218de93464",
+          "publishedAt": "2026-12-18T09:28:11+08:00",
+          "verifiedAt": "2026-12-18T09:33:16+08:00"
+        },
+        {
+          "refId": "GL-014",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "publishedAt": "2026-12-18T07:57:19+08:00",
+          "verifiedAt": "2026-12-18T09:33:15+08:00"
+        },
+        {
+          "refId": "GL-021",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "歐盟印度正式簽署FTA 20億人口自貿市場成形",
-          "url": "https://www.cna.com.tw/news/aopl/202612170016.aspx",
-          "publishedAt": "2026-12-17T06:42:26+08:00",
-          "verifiedAt": "2026-12-17T10:33:33+08:00"
+          "articleTitle": "美兩院壓倒性推翻川普否決 艾普斯坦檔案法案過關",
+          "url": "https://www.cna.com.tw/news/aopl/202612180012.aspx",
+          "publishedAt": "2026-12-18T06:00:15+08:00",
+          "verifiedAt": "2026-12-18T09:33:17+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-17T06:42:26+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-18T09:28:11+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
       "category": "科技",
-      "title": "美光與蘋果擴大戰略合作 簽署85億美元在美製造記憶體協議",
+      "title": "美商務部長赴參院激烈備詢 研議晶片內建定位防走私中國",
       "summaryBullets": [
-        "美光與蘋果聯合宣布深化供應鏈夥伴關係，投入85億美元（約新台幣2,800億元）資金於美國本土製造先進記憶體晶片。",
-        "此合作旨在強化美系高階智慧型裝置核心零組件的在地化供應，保障AI終端運算所需的高頻寬記憶體資源。",
-        "該投資契合美國晶片法案鼓勵本土製造的戰略方向，亦有助緩解高科技硬體對單一海外供應來源的依賴風險。"
+        "盧特尼克在參院面臨兩黨長達數小時質詢，駁斥外界軟弱指控，並透露涉案中籍商人黃樂即將遭起訴。",
+        "美商務部正研擬新法規，擬要求AI晶片軟體內建類似GPS防護機制，一旦流入中國境內即停止運作。"
       ],
-      "context": "隨著終端裝置AI功能全面普及，先進記憶體需求激增。蘋果將關鍵晶片產能進一步綁定美光美國本土產線，代表科技巨頭在滿足算力升級的同時，也積極落實地緣政治與供應鏈韌性管理，強化在美採購承諾。",
+      "context": "針對輝達高階AI晶片繞道走私中國的漏洞，美國參議院展開高規格聽證。商務部面臨執法不彰的嚴厲抨擊，提出硬體層級與軟體鎖定等多項圍堵措施。這項潛在管制將直接重塑全球AI加速晶片的韌體架構與出口追蹤標準，對半導體巨頭及全球供應鏈帶來深遠影響。",
       "sources": [
         {
-          "refId": "TW-026",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "美光、蘋果擴大合作，簽 2,800 億元美製記憶體晶片協議",
-          "url": "https://technews.tw/2026/12/17/micron-apple-expand-partnership-with-8-5-billion-deal-for-us-made-memory-chips/",
-          "publishedAt": "2026-12-17T09:20:31+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "GL-059",
+          "refId": "GL-006",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美光、蘋果擴大合作 簽2800億元美製記憶體晶片協議",
-          "url": "https://www.cna.com.tw/news/aopl/202612160375.aspx",
-          "publishedAt": "2026-12-16T23:59:43+08:00",
-          "verifiedAt": "2026-12-17T10:33:36+08:00"
+          "articleTitle": "美商務部長稱黃樂很快被起訴 參院作證5大重點一次看",
+          "url": "https://www.cna.com.tw/news/aopl/202612180021.aspx",
+          "publishedAt": "2026-12-18T08:45:39+08:00",
+          "verifiedAt": "2026-12-18T09:33:16+08:00"
+        },
+        {
+          "refId": "GL-015",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "publishedAt": "2026-12-18T07:22:33+08:00",
+          "verifiedAt": "2026-12-18T09:33:16+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-17T09:20:31+08:00"
+      "latestPublishedAt": "2026-12-18T08:45:39+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
       "category": "科技",
-      "title": "美四州聯手起訴OpenAI與阿里巴巴等巨頭 要求暫緩高風險AI開發",
+      "title": "歐盟重罰TikTok近20億歐元 勒令整改無限滾動等成癮設計",
       "summaryBullets": [
-        "美國羅德島州等4個州向法院提出聯合訴訟，將OpenAI、Anthropic、Google及阿里巴巴等美中AI巨頭列為被告。",
-        "訴狀指控高風險AI模型對兒童與公共安全構成重大危害，要求在完善安全審查與責任機制前暫停開發與發布。",
-        "同時間美國國會亦啟動跨黨派行動，民主黨提出AI十項監管原則，聯準會高官也對AI熱潮帶來的不透明融資風險發出預警。"
+        "歐盟數位監管機構以違反數位服務法規為由，對TikTok祭出高達19.1億歐元的破紀錄巨額罰款。",
+        "監管當局認定自動播放與無限滾動等介面設計具心理成癮性，勒令平台限期移除並改善兒少保護。"
       ],
-      "context": "各國政府與司法機構對AI的監管從政策倡議進入實質訴訟階段。從公共安全、兒少保護到系統性金融風險，監管風暴正全面逼近。此案若確立AI業者需承擔模型衍生的民事法律責任，將對全球算力與大模型商業化進程產生巨大衝擊。",
+      "context": "歐盟對大型科技平台的監管強度再度刷新紀錄。此項裁決首度將「行為成癮設計」（addictive design）列為危害心理健康之核心違規事項，超越過往單純個資隱私的處罰範疇。這項判例將迫使Meta、Alphabet及字節跳動等社群巨頭徹底重構演算法與介面互動模式。",
       "sources": [
         {
-          "refId": "TW-005",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "美 4 州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
-          "url": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/",
-          "publishedAt": "2026-12-17T10:10:29+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "GL-008",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-          "publishedAt": "2026-12-17T09:19:32+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "GL-027",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "アメリカ4州がAI開発企業を提訴「安全性確認まで開発停止を」",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
-          "publishedAt": "2026-12-17T06:09:59+08:00",
-          "verifiedAt": "2026-12-17T10:33:34+08:00"
+          "refId": "GL-020",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "publishedAt": "2026-12-18T06:09:22+08:00",
+          "verifiedAt": "2026-12-18T09:33:16+08:00"
         },
         {
           "refId": "GL-055",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "美4州聯手告美中AI巨頭 OpenAI、阿里巴巴列被告",
-          "url": "https://www.cna.com.tw/news/aopl/202612170003.aspx",
-          "publishedAt": "2026-12-17T01:00:53+08:00",
-          "verifiedAt": "2026-12-17T10:33:36+08:00"
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "publishedAt": "2026-12-17T22:03:48+08:00",
+          "verifiedAt": "2026-12-18T09:33:19+08:00"
+        },
+        {
+          "refId": "GL-066",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+          "publishedAt": "2026-12-17T21:16:11+08:00",
+          "verifiedAt": "2026-12-18T09:33:20+08:00"
         }
       ],
-      "distinctOutletCount": 4,
-      "latestPublishedAt": "2026-12-17T10:10:29+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-18T06:09:22+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "國際",
-      "title": "川習會談AI護欄與半導體監管 川普表態願評估出口非頂級晶片",
+      "category": "財經",
+      "title": "歐洲央行升息1碼應對通膨 英國央行出乎意料維持4%利率",
       "summaryBullets": [
-        "美國總統川普證實日前與中國國家主席習近平會晤，雙方深入討論AI監管、晶片合作架構及中東伊朗情勢。",
-        "川普透露美方正評估與北京在AI安全護欄領域合作的可能性，並鬆口考慮同意向中國出口非頂級的半導體晶片。",
-        "與此同時美國國會參議員仍加緊追查輝達先進高階晶片規避出口禁令流向中國的管道，調查擴及10個國家。"
+        "歐洲央行宣布升息1碼至2.75%，主因中東地緣局勢引發能源價格飆漲與持續性通膨壓力。",
+        "英國央行則以極微弱差距決議按兵不動，基準利率維持在4.00%，凸顯對國內經濟復甦力道的疑慮。"
       ],
-      "context": "美中元首在G20期間的互動釋出科技出口管制可能適度鬆綁或分類管理的訊號，引發全球半導體硬體供應鏈的高度關注。然而美國國會對高科技防堵立場依舊嚴苛，行政與立法部門在晶片禁令邊界上的角力仍存變數。",
+      "context": "歐洲兩大央行利率決策出現政策分歧。歐洲央行憂心紅海與中東衝突引發的輸入型能源通膨外溢，選擇維持貨幣緊縮力道；英國央行則受制於國內消費動能低迷與高昂冬季能源帳單，在抗通膨與防衰退之間陷入兩難，全球貨幣政策分化局勢愈發顯著。",
       "sources": [
         {
-          "refId": "TW-020",
-          "outletKey": "technews",
-          "outletName": "科技新報",
-          "articleTitle": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
-          "url": "https://technews.tw/2026/12/17/trump-xi-ai-guardrails-chip-cooperation-sales/",
-          "publishedAt": "2026-12-17T09:40:23+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "GL-005",
+          "refId": "GL-032",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "トランプ大統領“習氏とAIや半導体など協議”ロイター通信",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261217de92825",
-          "publishedAt": "2026-12-17T09:53:00+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
+          "articleTitle": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
+          "publishedAt": "2026-12-18T03:40:22+08:00",
+          "verifiedAt": "2026-12-18T09:33:17+08:00"
         },
         {
-          "refId": "GL-017",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片",
-          "url": "https://www.cna.com.tw/news/aopl/202612170021.aspx",
-          "publishedAt": "2026-12-17T08:14:40+08:00",
-          "verifiedAt": "2026-12-17T10:33:34+08:00"
+          "refId": "GL-045",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Bank of England leaves interest rates on hold at 4%",
+          "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+          "publishedAt": "2026-12-18T00:19:44+08:00",
+          "verifiedAt": "2026-12-18T09:33:18+08:00"
+        },
+        {
+          "refId": "GL-049",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+          "publishedAt": "2026-12-17T23:34:08+08:00",
+          "verifiedAt": "2026-12-18T09:33:18+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-17T09:53:00+08:00"
+      "latestPublishedAt": "2026-12-18T03:40:22+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "國際",
-      "title": "以軍砲彈擊中敘南聯合國營區 釀維和人員4死12傷引發國際譴責",
+      "title": "菲參院彈劾副總統杜特蒂涉不明財產 終身褫奪公職大選出局",
       "summaryBullets": [
-        "以色列國防軍在敘利亞南部戈蘭高地緩衝區執行軍事任務時，砲彈意外擊中聯合國設施，造成至少4名尼泊爾籍維和人員死亡。",
-        "事件另造成十餘人受傷，以軍隨即發表聲明致歉並下令展開調查，敘利亞外交部強烈譴責嚴重侵犯領土主權。",
-        "即將卸任的聯合國秘書長古提瑞斯表達哀悼，嚴詞批評強權發動戰爭、無視國際法只會加劇全球有罪不罰現象。"
+        "菲律賓參議院彈劾法庭裁定副總統薩拉·杜特蒂累積不明財產罪名成立，正式將其罷免解職。",
+        "判決同時宣告永久剝奪其擔任公職資格，宣告杜特蒂家族提前退出2028年菲律賓總統大選爭奪。"
       ],
-      "context": "以色列新政府上任之際即爆發重大外交與軍事意外，戈蘭高地局勢原本脆弱，擊中聯合國維和陣地引發國際社會群起撻伐。中東地緣衝突外溢至周邊主權國家與多邊組織，讓該區域本已緊繃的停火談判更添動盪變數。",
+      "context": "薩拉·杜特蒂遭到彈劾罷免，標誌著菲律賓兩大家族政權——馬可仕與杜特蒂陣營的政治聯盟徹底決裂。作為原先2028大選民調領先的熱門人選，薩拉提前出局將全面打亂菲國政治權力版圖，並深刻影響菲律賓在美中地緣博弈下的南海戰略走勢。",
       "sources": [
         {
-          "refId": "TW-025",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "以軍砲彈擊中聯合國設施 釀12傷、2名維和人員死亡",
-          "url": "https://news.pts.org.tw/article/840402",
-          "publishedAt": "2026-12-17T09:21:36+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
+          "refId": "GL-051",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "publishedAt": "2026-12-17T23:09:39+08:00",
+          "verifiedAt": "2026-12-18T09:33:18+08:00"
         },
         {
-          "refId": "GL-010",
+          "refId": "GL-063",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "フィリピン サラ・ドゥテルテ副大統領罷免 大統領選の資格失う",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261217de93378",
+          "publishedAt": "2026-12-17T21:35:25+08:00",
+          "verifiedAt": "2026-12-18T09:33:21+08:00"
+        },
+        {
+          "refId": "GL-073",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-          "publishedAt": "2026-12-17T09:00:52+08:00",
-          "verifiedAt": "2026-12-17T10:33:32+08:00"
-        },
-        {
-          "refId": "GL-014",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生",
-          "url": "https://www.cna.com.tw/news/aopl/202612170024.aspx",
-          "publishedAt": "2026-12-17T08:23:47+08:00",
-          "verifiedAt": "2026-12-17T10:33:33+08:00"
+          "articleTitle": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "publishedAt": "2026-12-17T19:20:14+08:00",
+          "verifiedAt": "2026-12-18T09:33:21+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-17T09:21:36+08:00"
+      "latestPublishedAt": "2026-12-17T23:09:39+08:00"
     }
   ]
 }
