@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-18",
-  "editionLabel": "2026年12月18日 週五",
-  "generatedAt": "2026-12-18T09:34:46+08:00",
+  "editionDate": "2026-12-19",
+  "editionLabel": "2026年12月19日 週六",
+  "generatedAt": "2026-12-19T09:26:17+08:00",
   "generator": {
-    "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 208,
-    "totalVerifiedUrls": 208,
+    "model": "gemini-3.5-flash-lite",
+    "totalCandidatesFetched": 206,
+    "totalVerifiedUrls": 206,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,144 +14,144 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "科技",
-      "title": "美調查輝達晶片流向並點名台灣 經部強調建立管制機制",
+      "category": "民生",
+      "title": "立院通過先動支總預算 普發現金1萬元最快1月26日入帳",
       "summaryBullets": [
-        "美國國務院官員警示敏感AI晶片流入中國達產業規模，參議員要求商務部提供台灣等10國出口紀錄。",
-        "經濟部回應台美已建立出口管制合作與情資分享機制，全力釐清違規並落實晶片防堵管制作為。"
+        "立法院會18日表決通過總預算先行動支案，由財政部國庫署辦理的普發現金2357億餘元經費如數照列。",
+        "行政院表示將全力配合立法院決議，財政部正積極準備行政作業，力求讓民眾在農曆年前領到1萬元紅包。"
       ],
-      "context": "輝達高階晶片走私風波延燒，美國國會強力究責晶片轉運漏洞，更直接點名台灣等轉運節點。台灣作為AI半導體硬體製造與組裝樞紐，面臨美方極高強度的審查壓力。經濟部與供應鏈廠商積極強化內控機制，防範地緣政治風險衝擊台廠全球布局。",
+      "context": "針對全民關注的普發現金政策，立法院在朝野攻防與協調後，終於通過先行動支案，確保行政部門有足夠時間與預算推動後續作業。這筆經費若順利於春節前入帳，將能有效提振內需消費並舒緩民眾年節資金壓力，後續各黨團對於整體預算審查與執行效率仍將持續角力。",
       "sources": [
         {
-          "refId": "TW-014",
+          "refId": "TW-009",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "AI 晶片走私大陸 參議員查輝達產品流向 美點名台灣",
-          "url": "https://money.udn.com/money/story/7307/9947295",
-          "publishedAt": "2026-12-18T03:43:25+08:00",
-          "verifiedAt": "2026-12-18T09:33:17+08:00"
+          "articleTitle": "春節前領紅包過好年 普發萬元最快1月26日入帳",
+          "url": "https://money.udn.com/money/story/7307/9949495",
+          "publishedAt": "2026-12-19T02:40:47+08:00",
+          "verifiedAt": "2026-12-19T09:24:55+08:00"
         },
         {
-          "refId": "TW-056",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "美商務部長將赴參議院作證 將聚焦輝達晶片管制議題",
-          "url": "https://news.pts.org.tw/article/840522",
-          "publishedAt": "2026-12-17T21:31:00+08:00",
-          "verifiedAt": "2026-12-18T09:33:20+08:00"
+          "refId": "TW-074",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "普發現金1萬可先動支 政院：全力配合執行農曆年前領取",
+          "url": "https://www.cna.com.tw/news/aipl/202612180290.aspx",
+          "publishedAt": "2026-12-18T18:44:21+08:00",
+          "verifiedAt": "2026-12-19T09:24:59+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-18T03:43:25+08:00"
+      "latestPublishedAt": "2026-12-19T02:40:47+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "財經",
-      "title": "美股科技族群強勢反彈激勵 台股開盤大漲逾700點",
+      "category": "民生",
+      "title": "強烈大陸冷氣團今晚南下 苗栗以北平地低溫恐探8度",
       "summaryBullets": [
-        "美股費城半導體指數大漲逾8%、輝達勁揚近12%，台積電ADR同步勁揚超過7%。",
-        "台股加權指數早盤開盤飆漲763.21點，站上39030點，市場看好向4萬點大關推進。"
+        "氣象專家吳德榮指出，晚間起至明晨鋒面挾水氣通過，中部以北明顯降雨。",
+        "明日起至22日清晨受首波大陸冷氣團影響，苗栗以北平地最低溫將降至8度左右，天氣明顯轉冷。"
       ],
-      "context": "先前受到AI資本支出雜音與監管審查干擾，全球科技股歷經劇烈修正。隨著美光財報展望報喜、市場對資料中心需求信心回溫，AI概念股賣壓暫告一段落，推動台美科技股連袂出現報復性反彈，亦為台股多頭行情重啟注入強勁動能。",
+      "context": "隨著入冬後首波大陸冷氣團南下，全台氣溫將迎來顯著下滑。氣象署與專家均提醒民眾注意保暖，農漁養殖業及用電負荷也需提早做好防寒與調配準備，這波低溫預計將持續影響數日。",
       "sources": [
         {
           "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "台股開盤漲763.21點",
-          "url": "https://money.udn.com/money/story/5612/9947687",
-          "publishedAt": "2026-12-18T09:13:30+08:00",
-          "verifiedAt": "2026-12-18T09:33:15+08:00"
+          "articleTitle": "吳德榮：晚間冷氣團南下 12/20至12/22晨低溫探8度",
+          "url": "https://money.udn.com/money/story/5648/9949781",
+          "publishedAt": "2026-12-19T08:45:29+08:00",
+          "verifiedAt": "2026-12-19T09:24:54+08:00"
         },
         {
-          "refId": "TW-008",
+          "refId": "TW-002",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美股費半飆8%、台積電ADR漲7% 台股吹響續攻號角",
-          "url": "https://www.cna.com.tw/news/afe/202612180016.aspx",
-          "publishedAt": "2026-12-18T07:58:27+08:00",
-          "verifiedAt": "2026-12-18T09:33:21+08:00"
+          "articleTitle": "冷氣團南下晚間起明顯降溫 吳德榮：20至22日清晨探8度",
+          "url": "https://www.cna.com.tw/news/ahel/202612190012.aspx",
+          "publishedAt": "2026-12-19T08:34:11+08:00",
+          "verifiedAt": "2026-12-19T09:24:55+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-18T09:13:30+08:00"
+      "latestPublishedAt": "2026-12-19T08:45:29+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
       "category": "產業",
-      "title": "德州電網審查延宕衝擊180GW算力 牽動台伺服器代工出貨",
+      "title": "南亞科大舉加碼資本支出 揮軍AI記憶體市場寫紀錄",
       "summaryBullets": [
-        "德州電力可靠度委員會將資料中心接電申請審查推遲至明春，恐影響高達180GW的AI電力供應。",
-        "新算力建設預估遞延至2028年啟動，緯創、鴻海、廣達及英業達等AI伺服器代工出貨面臨考驗。"
+        "南亞科董事會通過2027年資本支出預算案，上限高達3028億元，較今年大增3.34倍。",
+        "此一規模創下台灣記憶體產業史上單一年度最大資本支出紀錄，展現強烈企圖心。"
       ],
-      "context": "北美為全球AI資料中心擴建核心，德州更因電價與土地優勢成為算力重鎮。然而基礎電網負荷逼近極限，接電程序被迫延後，顯示AI基礎設施瓶頸已由「晶片短缺」轉向「電力與電網供給」。台系組裝廠短期出貨節奏與新雲端業者的資本支出均面臨結構調整。",
+      "context": "儘管國際記憶體大廠美光對部分需求展望抱持審慎，台塑集團旗下的南亞科仍逆勢大舉擴產。藉由瞄準利基市場、國際大廠入股助陣及搶搭AI客製化晶片風潮，南亞科企圖在AI記憶體浪潮中站穩腳步，成為台廠供應鏈的重要亮點。",
       "sources": [
         {
-          "refId": "TW-017",
+          "refId": "TW-005",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "德州 AI 用電卡關 影響180GW算力 衝擊緯創、鴻海、廣達等出貨",
-          "url": "https://money.udn.com/money/story/5612/9947278",
-          "publishedAt": "2026-12-18T02:57:23+08:00",
-          "verifiedAt": "2026-12-18T09:33:18+08:00"
+          "articleTitle": "美光示警記憶體三陰影籠罩 台廠戒備",
+          "url": "https://money.udn.com/money/story/5612/9949473",
+          "publishedAt": "2026-12-19T02:58:53+08:00",
+          "verifiedAt": "2026-12-19T09:24:55+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-18T02:57:23+08:00"
+      "latestPublishedAt": "2026-12-19T02:58:53+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "產業",
-      "title": "美解除長達15個月暫扣令 巨大台灣廠全面恢復對美出貨",
+      "category": "政策",
+      "title": "核電重啟再邁大步 台電正式向核安會提送核二廠再運轉計畫",
       "summaryBullets": [
-        "巨大接獲美方正式通知撤除暫扣令，台灣生產基地全面重啟對北美市場的出貨流程。",
-        "高階車款回歸北美、代工訂單逐步回流與產能利用率回溫，助攻巨大營運加速脫離谷底。"
+        "繼核三廠再運轉計畫獲核安會核定後，台電18日正式向核安會提送核二廠再運轉計畫及換照申請。",
+        "核二廠後續重啟仍需克服用過核燃料移置與乾式貯存設施審查等關鍵關卡。"
       ],
-      "context": "自行車龍頭巨大歷經近15個月的輸美海關暫扣危機，透過內部供應鏈合規改革與勞工權益審查，終於化解法律與貿易卡關。北美為全球高階自行車與電動輔助自行車（E-bike）主要利潤來源，禁令解除將帶動台灣自行車零組件生態系逐步走出庫存去化陰霾。",
+      "context": "隨著非核家園相關公投通過，國內核能重啟作業採雙軌並進。核二廠再運轉計畫送審雖跨出關鍵一步，但用過核燃料的最終處置與乾式貯存執照審查，仍是環保團體與地方民意高度關注焦點，也是未來能源政策轉折的重要觀察指標。",
       "sources": [
         {
-          "refId": "TW-027",
+          "refId": "TW-011",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "巨大輸美禁令解除 台灣廠全面恢復出貨 高階車款重返北美、代工訂單可望回流",
-          "url": "https://money.udn.com/money/story/5612/9947287",
-          "publishedAt": "2026-12-18T01:03:02+08:00",
-          "verifiedAt": "2026-12-18T09:33:18+08:00"
+          "articleTitle": "核電廠重啟再跨關鍵一步 台電提交核二廠再運轉計畫",
+          "url": "https://money.udn.com/money/story/7307/9949499",
+          "publishedAt": "2026-12-19T02:39:16+08:00",
+          "verifiedAt": "2026-12-19T09:24:55+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-18T01:03:02+08:00"
+      "latestPublishedAt": "2026-12-19T02:39:16+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "政經",
-      "title": "央行決議升息半碼並大幅鬆綁房市管制 平衡通膨與金融風險",
+      "category": "財經",
+      "title": "富邦台50 ETF分割案獲通過 將採1拆6大幅降低投資門檻",
       "summaryBullets": [
-        "中央銀行舉行第4季理監事會，決議升息半碼以緊盯持續的通膨與房租物價壓力。",
-        "會中同步大幅鬆綁多項選擇性信用管制措施，引導房市資金回歸正常交易與換屋需求。"
+        "熱門市值型ETF富邦台50（006208）18日召開受益人會議，正式通過分割案。",
+        "預計採取「1拆6」分割，以收盤價估算，每張價格將由約20.2萬元降至約3.37萬元。"
       ],
-      "context": "央行在年底理監事會議採取「緊縮利率、微調管制」的雙軌策略。一方面透過調升利率對沖國際能源與物價輸入風險；另一方面有鑑於投機炒作降溫、房市成交量萎縮，適度放寬信用管制以降低對自住換屋族與不動產產業鏈的流動性衝擊，維持金融體系穩定。",
+      "context": "近年台股高股價與高單價ETF成為散戶理財主力，富邦台50通過分割案後，能有效降低每張入手門檻，吸引更多小資族與年輕族群參與台股長期資產配置，也反映出國內投信業者在產品設計上對市場需求的靈活調整。",
       "sources": [
         {
-          "refId": "TW-052",
+          "refId": "TW-072",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "央行升息半碼、大幅鬆綁房市管制 關鍵問答一次看",
-          "url": "https://www.cna.com.tw/news/afe/202612170361.aspx",
-          "publishedAt": "2026-12-17T21:42:56+08:00",
-          "verifiedAt": "2026-12-18T09:33:21+08:00"
+          "articleTitle": "006208富邦台50分割案過關擬1拆6 每張價格估降到3萬多元",
+          "url": "https://www.cna.com.tw/news/afe/202612180293.aspx",
+          "publishedAt": "2026-12-18T18:59:27+08:00",
+          "verifiedAt": "2026-12-19T09:24:59+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-17T21:42:56+08:00"
+      "latestPublishedAt": "2026-12-18T18:59:27+08:00"
     }
   ],
   "world": [
@@ -159,207 +159,126 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "政經",
-      "title": "美國會跨黨派推翻川普否決 強制公布艾普斯坦案調查檔案",
+      "category": "國際",
+      "title": "川普會晤南韓總統李在明 揚言撤軍並要求分攤更多軍費",
       "summaryBullets": [
-        "參眾兩院跨越三分之二絕對多數門檻，罕見跨黨派聯手推翻總統川普的否決權，法案立即生效。",
-        "新法案強制司法部公開已故性犯罪富豪艾普斯坦相關調查卷宗，沉重打擊川普在國會的控制力。"
+        "美國總統川普在佛州接待南韓總統李在明，重申要求首爾多付駐韓美軍費用並弭平貿易順差。",
+        "川普並在會談中透露，預期明年某個時間將與北韓領導人金正恩再度會面。"
       ],
-      "context": "川普在法案生效前夕行使否決權，引發共和黨內部分歧。兩院以壓倒性票數反制總統權限，不僅是華府近年罕見的重大政治對決，更揭示川普對國會共和黨團的掌控出現裂痕。隨著艾普斯坦文件解密在即，牽涉政商名流的名單預計將在華府政壇掀起新一波海嘯。",
+      "context": "美國總統川普再度對亞太重要盟友南韓施壓，將駐軍與經貿利益掛勾，同時釋出有意與北韓領導人金正恩會面的訊息，顯示朝鮮半島地緣政治與美韓同盟關係面臨新一輪變局，對區域安全與經貿布局帶來不確定性。",
       "sources": [
         {
-          "refId": "GL-001",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261218de93464",
-          "publishedAt": "2026-12-18T09:28:11+08:00",
-          "verifiedAt": "2026-12-18T09:33:16+08:00"
-        },
-        {
-          "refId": "GL-014",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "publishedAt": "2026-12-18T07:57:19+08:00",
-          "verifiedAt": "2026-12-18T09:33:15+08:00"
-        },
-        {
-          "refId": "GL-021",
+          "refId": "GL-004",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美兩院壓倒性推翻川普否決 艾普斯坦檔案法案過關",
-          "url": "https://www.cna.com.tw/news/aopl/202612180012.aspx",
-          "publishedAt": "2026-12-18T06:00:15+08:00",
-          "verifiedAt": "2026-12-18T09:33:17+08:00"
+          "articleTitle": "川普揚言撤駐韓美軍 要求首爾多付軍費弭平順差",
+          "url": "https://www.cna.com.tw/news/aopl/202612190011.aspx",
+          "publishedAt": "2026-12-19T08:26:09+08:00",
+          "verifiedAt": "2026-12-19T09:24:55+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-18T09:28:11+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-19T08:26:09+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "科技",
-      "title": "美商務部長赴參院激烈備詢 研議晶片內建定位防走私中國",
+      "category": "國際",
+      "title": "日本北海道外海發生規模7.2強震 氣象廳發布後續注意情報",
       "summaryBullets": [
-        "盧特尼克在參院面臨兩黨長達數小時質詢，駁斥外界軟弱指控，並透露涉案中籍商人黃樂即將遭起訴。",
-        "美商務部正研擬新法規，擬要求AI晶片軟體內建類似GPS防護機制，一旦流入中國境內即停止運作。"
+        "日本北海道東方外海18日晚間發生規模7.2地震，最大震度達5強。",
+        "日本氣象廳與防災廳發布後續地震注意情報，呼籲北海道及東北等地未來一週留意可能發生的較大地震。"
       ],
-      "context": "針對輝達高階AI晶片繞道走私中國的漏洞，美國參議院展開高規格聽證。商務部面臨執法不彰的嚴厲抨擊，提出硬體層級與軟體鎖定等多項圍堵措施。這項潛在管制將直接重塑全球AI加速晶片的韌體架構與出口追蹤標準，對半導體巨頭及全球供應鏈帶來深遠影響。",
+      "context": "日本地處地震活躍帶，北海道外海此次強震雖然未引發重大海嘯災害，但由於震級顯著且搖晃範圍廣泛，官方已提高警戒層級，提醒民眾防範未來數日內可能出現的餘震與次生災害。",
       "sources": [
         {
-          "refId": "GL-006",
+          "refId": "GL-038",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美商務部長稱黃樂很快被起訴 參院作證5大重點一次看",
-          "url": "https://www.cna.com.tw/news/aopl/202612180021.aspx",
-          "publishedAt": "2026-12-18T08:45:39+08:00",
-          "verifiedAt": "2026-12-18T09:33:16+08:00"
-        },
-        {
-          "refId": "GL-015",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-          "publishedAt": "2026-12-18T07:22:33+08:00",
-          "verifiedAt": "2026-12-18T09:33:16+08:00"
+          "articleTitle": "北海道地震規模7.2 日本呼籲未來1週警戒",
+          "url": "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+          "publishedAt": "2026-12-18T23:44:32+08:00",
+          "verifiedAt": "2026-12-19T09:24:56+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-18T08:45:39+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-18T23:44:32+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "科技",
-      "title": "歐盟重罰TikTok近20億歐元 勒令整改無限滾動等成癮設計",
+      "category": "財經",
+      "title": "日本央行再度調升借貸成本 創下多年來罕見升息步伐",
       "summaryBullets": [
-        "歐盟數位監管機構以違反數位服務法規為由，對TikTok祭出高達19.1億歐元的破紀錄巨額罰款。",
-        "監管當局認定自動播放與無限滾動等介面設計具心理成癮性，勒令平台限期移除並改善兒少保護。"
+        "日本銀行（央行）宣布再次調升利率，為今年內第三度升息。",
+        "此舉顯示日本正持續應對國內通膨壓力，並逐步走向貨幣政策正常化。"
       ],
-      "context": "歐盟對大型科技平台的監管強度再度刷新紀錄。此項裁決首度將「行為成癮設計」（addictive design）列為危害心理健康之核心違規事項，超越過往單純個資隱私的處罰範疇。這項判例將迫使Meta、Alphabet及字節跳動等社群巨頭徹底重構演算法與介面互動模式。",
+      "context": "日本長期維持的超寬鬆貨幣政策在今年出現明顯轉向，央行透過多次升息來穩定物價與控制通膨，不僅結束了過去數十年的超低利環境，也對全球金融市場與日圓匯率走勢產生深遠影響。",
       "sources": [
         {
-          "refId": "GL-020",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-          "publishedAt": "2026-12-18T06:09:22+08:00",
-          "verifiedAt": "2026-12-18T09:33:16+08:00"
-        },
-        {
-          "refId": "GL-055",
+          "refId": "GL-066",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-          "publishedAt": "2026-12-17T22:03:48+08:00",
-          "verifiedAt": "2026-12-18T09:33:19+08:00"
-        },
-        {
-          "refId": "GL-066",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-          "publishedAt": "2026-12-17T21:16:11+08:00",
-          "verifiedAt": "2026-12-18T09:33:20+08:00"
+          "articleTitle": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+          "publishedAt": "2026-12-18T16:12:12+08:00",
+          "verifiedAt": "2026-12-19T09:25:02+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-18T06:09:22+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-18T16:12:12+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "財經",
-      "title": "歐洲央行升息1碼應對通膨 英國央行出乎意料維持4%利率",
+      "category": "科技",
+      "title": "Google DeepMind首席研究員請辭 嚴正警告AI發展過速風險",
       "summaryBullets": [
-        "歐洲央行宣布升息1碼至2.75%，主因中東地緣局勢引發能源價格飆漲與持續性通膨壓力。",
-        "英國央行則以極微弱差距決議按兵不動，基準利率維持在4.00%，凸顯對國內經濟復甦力道的疑慮。"
+        "Google旗下DeepMind核心AI研究員Neel Nanda宣布辭職，呼籲放緩人工智慧開發腳步。",
+        "他警告產業進展過快可能導致模型失控，並強調必須為社會爭取更多監督時間。"
       ],
-      "context": "歐洲兩大央行利率決策出現政策分歧。歐洲央行憂心紅海與中東衝突引發的輸入型能源通膨外溢，選擇維持貨幣緊縮力道；英國央行則受制於國內消費動能低迷與高昂冬季能源帳單，在抗通膨與防衰退之間陷入兩難，全球貨幣政策分化局勢愈發顯著。",
+      "context": "隨著生成式AI與大型語言模型快速演進，科技巨頭內部對於安全監管與發展速度的爭辯日益檯面化。頂尖研究員的去職與公開警示，再次突顯出產業界在追求商業利益與確保人工智慧安全性之間的艱難拉鋸。",
       "sources": [
         {
-          "refId": "GL-032",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
-          "publishedAt": "2026-12-18T03:40:22+08:00",
-          "verifiedAt": "2026-12-18T09:33:17+08:00"
-        },
-        {
-          "refId": "GL-045",
+          "refId": "GL-024",
           "outletKey": "guardian",
           "outletName": "The Guardian",
-          "articleTitle": "Bank of England leaves interest rates on hold at 4%",
-          "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-          "publishedAt": "2026-12-18T00:19:44+08:00",
-          "verifiedAt": "2026-12-18T09:33:18+08:00"
-        },
-        {
-          "refId": "GL-049",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Interest rates held at 4% in knife-edge vote but February rise possible",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-          "publishedAt": "2026-12-17T23:34:08+08:00",
-          "verifiedAt": "2026-12-18T09:33:18+08:00"
+          "articleTitle": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "publishedAt": "2026-12-19T03:38:03+08:00",
+          "verifiedAt": "2026-12-19T09:24:54+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-18T03:40:22+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-19T03:38:03+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "國際",
-      "title": "菲參院彈劾副總統杜特蒂涉不明財產 終身褫奪公職大選出局",
+      "title": "打擊先進晶片走私 美國將印尼與新加坡多家企業列入黑名單",
       "summaryBullets": [
-        "菲律賓參議院彈劾法庭裁定副總統薩拉·杜特蒂累積不明財產罪名成立，正式將其罷免解職。",
-        "判決同時宣告永久剝奪其擔任公職資格，宣告杜特蒂家族提前退出2028年菲律賓總統大選爭奪。"
+        "美國川普政府將數十家企業納入貿易黑名單，其中包括雲端服務公司Megaspeed的印尼子公司。",
+        "此舉為美國因應輝達晶片走私風波擴大、持續強化圍堵高階晶片流向中國的具體行動。"
       ],
-      "context": "薩拉·杜特蒂遭到彈劾罷免，標誌著菲律賓兩大家族政權——馬可仕與杜特蒂陣營的政治聯盟徹底決裂。作為原先2028大選民調領先的熱門人選，薩拉提前出局將全面打亂菲國政治權力版圖，並深刻影響菲律賓在美中地緣博弈下的南海戰略走勢。",
+      "context": "為了防止管制晶片透過第三地轉運至中國，美國持續加大出口管制與跨境稽查力度。將東南亞相關企業列入黑名單，反映出全球半導體供應鏈在地緣政治角力下，正受到更嚴格的合規審查與地緣斷鏈壓力。",
       "sources": [
         {
-          "refId": "GL-051",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-          "publishedAt": "2026-12-17T23:09:39+08:00",
-          "verifiedAt": "2026-12-18T09:33:18+08:00"
-        },
-        {
-          "refId": "GL-063",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "フィリピン サラ・ドゥテルテ副大統領罷免 大統領選の資格失う",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261217de93378",
-          "publishedAt": "2026-12-17T21:35:25+08:00",
-          "verifiedAt": "2026-12-18T09:33:21+08:00"
-        },
-        {
-          "refId": "GL-073",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
-          "publishedAt": "2026-12-17T19:20:14+08:00",
-          "verifiedAt": "2026-12-18T09:33:21+08:00"
+          "refId": "GL-018",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "輝達晶片走私風波擴大 Megaspeed印尼分支遭美列黑名單",
+          "url": "https://www.cna.com.tw/news/aopl/202612190006.aspx",
+          "publishedAt": "2026-12-19T04:10:52+08:00",
+          "verifiedAt": "2026-12-19T09:24:55+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-17T23:09:39+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-19T04:10:52+08:00"
     }
   ]
 }
