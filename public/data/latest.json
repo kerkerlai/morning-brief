@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-20",
-  "editionLabel": "2026年12月20日 週日",
-  "generatedAt": "2026-12-20T09:08:54+08:00",
+  "editionDate": "2026-12-21",
+  "editionLabel": "2026年12月21日 週一",
+  "generatedAt": "2026-12-21T09:22:18+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 157,
-    "totalVerifiedUrls": 157,
+    "totalCandidatesFetched": 190,
+    "totalVerifiedUrls": 190,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,153 +14,153 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "產業",
-      "title": "美商務部擴大出口管制清單 台灣十家企業涉轉供先進晶片入列",
+      "category": "科技",
+      "title": "英特爾傳擴大釋單台積電 先進製程與CoWoS布局牽動供應鏈",
       "summaryBullets": [
-        "美國商務部將47個實體列入出口管制清單，包含10家台灣企業及2名個人，指其涉嫌違規轉運受管制的先進半導體與AI伺服器。",
-        "經濟部表示部分涉案對象已遭檢調起訴，將配合美方加強合規宣導；智邦等業者則澄清與涉案項目無股權關係，將申請更正。"
+        "市場傳出英特爾因自家產能吃緊，擴大委託台積電代工，其Nova Lake運算模組將採用台積電2奈米家族N2P製程。",
+        "摩根大通發布報告指出，台積電CoWoS產能擴張預估延續至2028年，但隨資源轉向更大尺寸CoWoS-L與SoIC等次世代技術，2026至2028年需求預估分別微調下修4%、5%及6%。"
       ],
-      "context": "美方此波管制針對防堵高階AI晶片經由第三方轉移至受限市場。產經分析指出，此舉意味著美方對台灣科技供應鏈的客戶查核與出口合規審查全面升級，可能直接推升代工廠商的行政合規成本並造成出貨遞延。",
+      "context": "隨著AI與高效能運算對先進封裝與微縮製程的需求居高不下，台積電在尖端技術領域維持獨占優勢。英特爾擴大外包有助於鞏固台積電2奈米量產初期的稼動率，而先進封裝的產能調整則反映晶圓代工龍頭正將資源重新配置至更高階架構，委外封測廠（OSAT）未來在常規CoWoS供給中將扮演更關鍵的角色。",
       "sources": [
         {
-          "refId": "TW-003",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "美認定違規轉供先進半導體、AI 伺服器 國安黑名單驚見十家台廠",
-          "url": "https://money.udn.com/money/story/5612/9950775",
-          "publishedAt": "2026-12-20T01:33:48+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
-        },
-        {
-          "refId": "TW-023",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "美商務部公布最新出口管制名單 台灣12個實體入列",
-          "url": "https://news.pts.org.tw/article/840725",
-          "publishedAt": "2026-12-19T19:50:55+08:00",
-          "verifiedAt": "2026-12-20T09:07:12+08:00"
-        },
-        {
-          "refId": "TW-045",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "美增出口管制清單 專家：恐加劇零組件與伺服器代工廠出貨遞延",
-          "url": "https://www.cna.com.tw/news/afe/202612190121.aspx",
-          "publishedAt": "2026-12-19T16:01:11+08:00",
-          "verifiedAt": "2026-12-20T09:07:13+08:00"
+          "articleTitle": "外資下修2026-2028年 CoWoS 需求 預估各下調4%、5%及6%",
+          "url": "https://money.udn.com/money/story/5612/9952405",
+          "publishedAt": "2026-12-21T09:17:06+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-20T01:33:48+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-21T09:17:06+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "政經",
-      "title": "美國會通過NASA授權法案 外交部密切關注台美民用太空合作",
+      "category": "產業",
+      "title": "華碩暫停出貨東南亞受管制國家 施崇棠力挺輝達黃仁勳",
       "summaryBullets": [
-        "美國國會通過「2026年NASA授權法案」，明文要求相關單位協調並尋求擴大與台灣在民用太空科技領域的實質合作。",
-        "倡議組織指出台灣具備先進製造優勢，能強化美國太空供應鏈；外交部對此表示歡迎並將與美方行政部門保持緊密溝通。"
+        "華碩董事長施崇棠表示，為恪遵美國晶片出口管制規定，已主動暫停AI伺服器出貨至東南亞D:1組別國家，全力轉移訂單至歐美白金級市場。",
+        "針對輝達近期深陷法規合規與轉型爭議，施崇棠直言「為黃仁勳抱屈」，並指出華碩伺服器營收仍挑戰高成長，力拚2027年衝刺6000億元大關。"
       ],
-      "context": "隨著低軌衛星與深空探測成為地緣戰略與科技競爭前沿，美國立法機構將台美合作推進至民用太空產業，顯示台灣不僅在半導體具關鍵地位，其精密製造與衛星零組件實力亦獲美方戰略體系重視。",
+      "context": "美國商務部持續收緊先進AI晶片防走私流向管制，近期更將涉嫌轉運晶片的台灣貿易商列入實體清單。台灣伺服器與硬體品牌廠首當其衝，必須強化終端客戶盡職調查。施崇棠的發言凸顯台系ODM/OEM廠商在配合美方出口禁令與追求高額AI獲利之間的平衡取捨。",
       "sources": [
         {
-          "refId": "TW-001",
+          "refId": "TW-009",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "為黃仁勳抱屈！華碩明年伺服器衝6,000億元大關 施崇棠揭2大風險",
+          "url": "https://money.udn.com/money/story/5612/9952349",
+          "publishedAt": "2026-12-21T08:37:22+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
+        },
+        {
+          "refId": "TW-053",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美國會通過NASA授權法案 促擴大美台太空合作",
-          "url": "https://www.cna.com.tw/news/aipl/202612200009.aspx",
-          "publishedAt": "2026-12-20T07:37:01+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "articleTitle": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
+          "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
+          "publishedAt": "2026-12-20T19:30:50+08:00",
+          "verifiedAt": "2026-12-21T09:21:47+08:00"
+        },
+        {
+          "refId": "TW-063",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
+          "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
+          "publishedAt": "2026-12-20T17:48:41+08:00",
+          "verifiedAt": "2026-12-21T09:21:47+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-20T07:37:01+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-21T08:37:22+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "科技",
-      "title": "市場憂慮AI投資回報放緩 台廠明年海外籌資難度與成本恐增",
+      "category": "政策",
+      "title": "財政部啟動所得基本稅額條例修法 導入全球最低稅負制",
       "summaryBullets": [
-        "受AI投資效益浮現雜音及近期全球股市震盪影響，台灣硬體供應鏈明年赴海外籌資難度恐較今年創紀錄的盛況顯著提升。",
-        "法人指出，雖然伺服器大廠仍積極擴產，但全球投資人對AI資本支出回報率趨向審慎，將考驗企業資金調度彈性。"
+        "財政部正式啟動導入「全球最低稅負制」（GMT）修法作業，預計修正《所得基本稅額條例》，避免台灣跨國企業之課稅權拱手讓予海外稅務機關。",
+        "該法案預計影響約170家跨國企業集團，若順利於明年上半年完成凝聚共識與立法，將可把過去流向海外的逾百億元稅收留在台灣國庫。"
       ],
-      "context": "台灣科技供應鏈在過去兩年受惠生成式AI狂潮，紛紛透過海外存託憑證（GDR）或可轉債大舉募資。如今終端應用商業化速度成為檢驗標竿，資本市場偏好轉趨嚴格，考驗供應鏈廠商的長期獲利能力。",
+      "context": "經濟合作暨發展組織（OECD）推動第二支柱（Pillar Two）全球最低稅負制（實質稅率15%），全球主要經濟體陸續落地。台灣若不跟進導入合格本國最低補足稅（QDMTT），台灣跨國企業在台享受的租稅優惠差額將由設有營運據點的海外國家補徵，因此修法具備維護台灣稅收主權的戰略必要性。",
       "sources": [
         {
-          "refId": "TW-002",
+          "refId": "TW-016",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "AI 風向轉變、股市重挫 台廠明年海外籌資難度增",
-          "url": "https://money.udn.com/money/story/5612/9950762",
-          "publishedAt": "2026-12-20T01:48:19+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "articleTitle": "全球最低稅負制導入動了 財部啟動修法 留住百億稅收",
+          "url": "https://money.udn.com/money/story/7307/9952096",
+          "publishedAt": "2026-12-21T02:28:58+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-20T01:48:19+08:00"
+      "latestPublishedAt": "2026-12-21T02:28:58+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "民生",
-      "title": "入冬首波大陸冷氣團報到 北部低溫下探11度伴隨局部大雨",
+      "category": "政策",
+      "title": "環境部啟動台版碳排放交易試行平台 涵蓋八成列管排碳量",
       "summaryBullets": [
-        "氣象署發布大雨特報與強烈降溫警訊，鋒面通過伴隨入冬首波大陸冷氣團南下，降溫最明顯時刻將落在週一清晨。",
-        "中部以北及宜蘭局部低溫預估下探11至12度，氣象署提醒農業與水產養殖業加強防寒，隨後第二波冷氣團將於下週末接力報到。"
+        "環境部正式啟動總量管制排放交易制度（ETS）試行計畫，2027至2028年間將分階段展開額度拍賣及交易演練。",
+        "試行期初期鎖定綠色成長聯盟企業，涵蓋19家集團、36家公司及127座工廠，占全台盤查列管溫室氣體排放量約八成，期間不涉及真實金流。"
       ],
-      "context": "隨著北方冷高壓南推，台灣進入典型的濕冷冬季節奏。此波冷空氣伴隨水氣，除了影響北部交通與通勤，也牽動全台冬季農作物防霜害與呼吸道疾病好發期的公衛因應。",
+      "context": "台灣減碳政策邁向碳定價雙軌架構。繼碳費機制公布後，總量管制與排放交易成為對接歐盟CBAM及全球碳定價標準的關鍵工具。試行平台主要協助排碳大戶建立碳資產管理能力與額度履約機制，未來正式接軌時如何與碳費進行抵減折抵，將是製造業關注焦點。",
       "sources": [
         {
-          "refId": "TW-012",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "氣象署發布大雨特報 範圍涵蓋北台灣8縣市",
-          "url": "https://www.cna.com.tw/news/ahel/202612190180.aspx",
-          "publishedAt": "2026-12-19T23:47:30+08:00",
-          "verifiedAt": "2026-12-20T09:07:13+08:00"
-        },
-        {
-          "refId": "TW-030",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "入冬首波大陸冷氣團明報到 估中部以北低溫下探12℃",
-          "url": "https://news.pts.org.tw/article/840743",
-          "publishedAt": "2026-12-19T19:10:58+08:00",
-          "verifiedAt": "2026-12-20T09:07:12+08:00"
+          "refId": "TW-033",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "碳定價新時代 台版 ETS 試行平台啟動了 下一步怎麼走？",
+          "url": "https://money.udn.com/money/story/7307/9951980",
+          "publishedAt": "2026-12-20T22:39:04+08:00",
+          "verifiedAt": "2026-12-21T09:21:44+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-19T23:47:30+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-20T22:39:04+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "政策",
-      "title": "食藥署擬推緊急事後避孕藥雙軌制 最快明年試辦指定藥局購買",
+      "category": "市場",
+      "title": "台股隨美股反彈大漲逾400點 國泰金調查逾半散戶看好後市",
       "summaryBullets": [
-        "食藥署宣布將推動事後避孕藥「雙軌制」試辦計畫，除維持處方藥管理外，將另核發附帶條件的指示藥許可證。",
-        "符合資格者經線上系統初步評估後，可憑QR碼直接於指定藥局自費購買，詳細實施指引預計於明年第一季公布。"
+        "受美股連續三天反彈及費半走揚激勵，台指期夜盤飆漲842點，台股現貨開盤大漲442.33點，加權指數攻上38879點，伺機挑戰歷史高位。",
+        "國泰金控發布12月國民經濟信心調查，民眾股市樂觀指數上升至34.7，高達55.5%的受訪民眾預期台股未來半年將持續走揚，但風險偏好指數微降至20.8。"
       ],
-      "context": "事後避孕藥的取得便利性在醫學界與婦權團體間討論已久。衛福部此項鬆綁試辦旨在平衡用藥黃金時間與醫療專業指導，若推行順利，將是台灣生殖健康自主與藥事管理的重要制度轉變。",
+      "context": "雖然AI硬體融資疑慮及零組件跌價雜音引發市場波動，但台灣散戶與法人對中長期產業成長動能依舊維持高信心。指數在逼近四萬點整數大關之際，市場對高估值與獲利兌現能力的要求更加嚴苛，投資人呈現「預期會漲、但操作趨於謹慎」的心理結構。",
       "sources": [
         {
-          "refId": "TW-068",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "事後避孕藥將採「雙軌制」 估明年第一季公布試辦內容",
-          "url": "https://news.pts.org.tw/article/840720",
-          "publishedAt": "2026-12-19T13:42:56+08:00",
-          "verifiedAt": "2026-12-20T09:07:14+08:00"
+          "refId": "TW-002",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "台股開盤漲442.33點",
+          "url": "https://money.udn.com/money/story/5612/9952397",
+          "publishedAt": "2026-12-21T09:12:20+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
+        },
+        {
+          "refId": "TW-015",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡",
+          "url": "https://www.cna.com.tw/news/afe/202612210007.aspx",
+          "publishedAt": "2026-12-21T07:59:22+08:00",
+          "verifiedAt": "2026-12-21T09:21:44+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-19T13:42:56+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-21T09:12:20+08:00"
     }
   ],
   "world": [
@@ -168,171 +168,207 @@
       "id": "world-1",
       "rank": 1,
       "region": "world",
-      "category": "國際",
-      "title": "日本通過新版安保三文書 美國務院肯定助益深化美日同盟",
+      "category": "科技",
+      "title": "美國參院火速通過晶片出口管制法案 圍堵中國防技術外流",
       "summaryBullets": [
-        "日本政府通過新版「國家安全保障戰略」等三項安保文書，明定未來5年防衛經費增至約66.3兆日圓，加速強化防衛能力。",
-        "美國國務院對此發表宣告表示歡迎，肯定日本展現提升防衛承諾的決心，並重申美方防衛日本的承諾依然堅若磐石。"
+        "針對輝達AI晶片走私及合規漏洞引發的國安爭議，美國參議院20日通過3項加強先進晶片出口管制的法案，眾議院預計21日接續表決。",
+        "新法案旨在全面收緊中國實體獲取敏感美國先進運算技術與晶片的管道，市場評估可能促使北京採取報復措施，使美中科技貿易爭端再度激化。"
       ],
-      "context": "面對印太區域日益複雜的地緣政治局勢，日本大幅提高防衛預算並深化防衛架構，顯示其正從被動防禦轉型為主動威懾，美日同盟協調與區域聯合安全網絡也將隨之步入新階段。",
+      "context": "美方近期對高階GPU流入未經許可地區展現零容忍態度。隨著國會兩黨火速推動立法將行政命令法制化，不僅輝達、超微等晶片設計大廠面臨更繁複的終端追蹤合規義務，全球AI伺服器組裝與代理通路亦將承受高度監管審查壓力。",
       "sources": [
         {
-          "refId": "GL-005",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "日本通過新版安保3文書 美國務院：推進共同安全強化同盟",
-          "url": "https://www.cna.com.tw/news/aopl/202612200008.aspx",
-          "publishedAt": "2026-12-20T07:16:58+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "refId": "GL-001",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "publishedAt": "2026-12-21T08:19:42+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         },
         {
-          "refId": "GL-007",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
-          "publishedAt": "2026-12-20T06:57:41+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "refId": "GL-017",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美參院通過晶片出口管制法案 眾院料於21日表決",
+          "url": "https://www.cna.com.tw/news/aopl/202612210002.aspx",
+          "publishedAt": "2026-12-21T01:30:03+08:00",
+          "verifiedAt": "2026-12-21T09:21:45+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-20T07:16:58+08:00"
+      "latestPublishedAt": "2026-12-21T08:19:42+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
       "category": "國際",
-      "title": "塞爾維亞軍火工廠爆炸致16死 美情報評估指向俄國軍情局主使",
+      "title": "俄烏同意耶誕停火前夕爆新衝突 烏軍擊癱克里米亞鐵路橋",
       "summaryBullets": [
-        "塞爾維亞一座生產炸藥的國防工業工廠發生嚴重爆炸釀16人死亡，官方調查持續釐清人為破壞的可能性。",
-        "紐約時報披露，美國情報機關與盟友評估認為，俄羅斯軍事情報局（GRU）為這起針對歐洲國防設施的破壞行動主謀。"
+        "在俄烏雙方同意於耶誕新年假期實施暫時停火前夕，烏軍發動新一輪精準打擊重創克里米亞大橋，造成鐵路交通中斷，黑海亦有商船遇襲。",
+        "天主教教宗良十四世公開歡迎雙方短暫停火協議，並呼籲國際社會藉此契機化承諾為具體行動，推動歷時近五年的俄烏衝突邁向持久和平。"
       ],
-      "context": "這起事件被視為俄羅斯在歐洲境內發動混合戰（Hybrid Warfare）與破壞行動的一環。隨著歐洲國防產業全力運轉支援戰略物資，供應鏈基礎設施的實體與資安防護已成為北約及周邊國家的防務焦點。",
+      "context": "克里米亞大橋為俄軍南部戰線最關鍵的軍事後勤補給動脈。烏軍在外交談判與季節性休戰空檔密集打擊戰略基礎設施，意在削弱俄軍重整旗鼓的能力；同時西方盟邦持續加碼財政軍援，顯示雙方在前線的實質軍事對抗與暗殺「影子戰爭」並未因象徵性停火而冷卻。",
       "sources": [
         {
-          "refId": "GL-003",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "セルビア工場爆発「ロシアによるものと米情報機関が判断」報道",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94464",
-          "publishedAt": "2026-12-20T08:18:39+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "refId": "GL-006",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "publishedAt": "2026-12-21T06:19:15+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         },
         {
-          "refId": "GL-016",
+          "refId": "GL-011",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "ウクライナ軍“クリミア橋 通行すべて停止” 新たな攻撃で",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261221de94794",
+          "publishedAt": "2026-12-21T03:33:35+08:00",
+          "verifiedAt": "2026-12-21T09:21:44+08:00"
+        },
+        {
+          "refId": "GL-036",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "塞爾維亞炸藥工廠大爆炸 紐時：美情報指俄軍情局主使",
-          "url": "https://www.cna.com.tw/news/aopl/202612200003.aspx",
-          "publishedAt": "2026-12-20T03:08:42+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "articleTitle": "教宗歡迎俄烏耶誕停火 籲實現持久和平",
+          "url": "https://www.cna.com.tw/news/aopl/202612200150.aspx",
+          "publishedAt": "2026-12-20T21:03:13+08:00",
+          "verifiedAt": "2026-12-21T09:21:45+08:00"
+        },
+        {
+          "refId": "TW-013",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "俄烏同意耶誕停火 教宗：盼承諾化為行動",
+          "url": "https://news.pts.org.tw/article/840859",
+          "publishedAt": "2026-12-21T08:31:47+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-20T08:18:39+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-21T08:31:47+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
       "category": "國際",
-      "title": "黑海三艘商船遭無人機襲擊 羅馬尼亞指控俄羅斯意圖封鎖航道",
+      "title": "黎巴嫩真主黨發動20萬人示威爆槍擊 宗派內戰風險升高",
       "summaryBullets": [
-        "三艘商船在北約成員國羅馬尼亞領海內或周邊海域遭無人機攻擊，造成船隻受損且有船員失蹤，歐盟對此強烈譴責。",
-        "羅馬尼亞總統達恩公開直指俄羅斯為幕後黑手，歐洲各國對俄軍在黑海邊界針對民用航運的軍事威脅表示嚴重關切。"
+        "黎巴嫩真主黨發起近二十年來最大規模反政府抗議，多達數十萬支持者湧入首都貝魯特市中心，抗議政府要求解除武裝與走私炸藥之指控。",
+        "抗議散場時爆發不明槍擊案造成至少1死多傷；由於聯合國維和部隊預計於2027年撤離，政局撕裂令各界憂心黎巴嫩南部將陷入權力真空與宗派衝突。"
       ],
-      "context": "黑海作為烏克蘭穀物與黑海沿岸貿易的重要海上走廊，商船遭無人機直接攻擊直接加劇了北約邊境的軍事摩擦風險，也令全球航運與大宗物資運輸的保險溢價面臨再度攀升壓力。",
+      "context": "黎巴嫩國家體制長年面臨政治經濟崩潰，真主黨強大的準軍事武裝成為國家整合的最大障礙。在以黎衝突暫告一段落後，黎巴嫩中央政府試圖收回防務主權與邊境管制，卻遭到什葉派陣營的強烈抗拒，散場槍擊凸顯當地脆弱的脆弱停火體系隨時可能崩解。",
       "sources": [
         {
-          "refId": "GL-011",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
-          "publishedAt": "2026-12-20T05:11:30+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
-        },
-        {
-          "refId": "GL-018",
+          "refId": "GL-008",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "黑海3商船遭無人機攻擊 羅馬尼亞總統控俄羅斯幕後操縱",
-          "url": "https://www.cna.com.tw/news/aopl/202612200002.aspx",
-          "publishedAt": "2026-12-20T02:02:39+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "articleTitle": "真主黨反政府集會後爆槍擊1死多傷 加劇黎巴嫩宗派暴力擔憂",
+          "url": "https://www.cna.com.tw/news/aopl/202612210005.aspx",
+          "publishedAt": "2026-12-21T05:10:13+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         },
         {
-          "refId": "GL-019",
+          "refId": "GL-014",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-          "publishedAt": "2026-12-20T01:22:40+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "articleTitle": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "publishedAt": "2026-12-21T01:57:08+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
+        },
+        {
+          "refId": "TW-011",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
+          "url": "https://news.pts.org.tw/article/840847",
+          "publishedAt": "2026-12-21T08:33:42+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-20T05:11:30+08:00"
+      "latestPublishedAt": "2026-12-21T08:33:42+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "市場",
-      "title": "日本央行啟動年內第三度升息 創1989年以來最頻繁升息週期",
+      "category": "政經",
+      "title": "以色列爆發新總理上任後最大示威 群眾封路爆發流血衝突",
       "summaryBullets": [
-        "日本央行（BOJ）宣布再度調升政策基準利率，寫下1989年以來單一年度內升息次數最多的紀錄。",
-        "央行此舉旨在因應持續高於目標的通膨壓力與穩定日圓匯價，顯示日本正逐步告別維持數十年的超寬鬆貨幣政策環境。"
+        "在遭罷免的前總理納坦雅胡號召下，以色列爆發新任總理艾森科特就職以來最大規模抗議，示威者封鎖主要幹道並縱火，造成逾40名警察受傷。",
+        "總理艾森科特公開強硬回應，強調新政府「絕不會向暴徒投降」，以色列政治兩極分化與社會動盪在加薩衝突後進一步惡化。"
       ],
-      "context": "日本央行接連升息引發全球套利交易（Carry Trade）部位的重新定價，對全球債券收益率及新興市場資本流向構成長線影響，同時也將直接考驗日本國內企業的負債承受度與消費動能。",
+      "context": "以色列政局在戰後經歷重大洗牌，前總理納坦雅胡所屬右翼陣營試圖藉由街頭抗爭動搖脆弱的新執政聯盟。與此同時，美國拜登與川普政府過渡期間對以色列的軍售案亦在美國國會引發爭議，使以色列面臨嚴峻的內部分裂與外部外交壓力。",
       "sources": [
         {
-          "refId": "GL-067",
+          "refId": "GL-015",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "イスラエル新政権に大規模抗議デモでまた混乱 収束見通せず",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94753",
+          "publishedAt": "2026-12-21T01:43:11+08:00",
+          "verifiedAt": "2026-12-21T09:21:44+08:00"
+        },
+        {
+          "refId": "GL-041",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-          "publishedAt": "2026-12-18T16:12:12+08:00",
-          "verifiedAt": "2026-12-20T09:07:15+08:00"
+          "articleTitle": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "publishedAt": "2026-12-20T19:14:22+08:00",
+          "verifiedAt": "2026-12-21T09:21:46+08:00"
+        },
+        {
+          "refId": "GL-052",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "publishedAt": "2026-12-20T14:27:11+08:00",
+          "verifiedAt": "2026-12-21T09:21:47+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-18T16:12:12+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-21T01:43:11+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "政策",
-      "title": "川普政府擬遣返逾四千名索馬利亞難民 人道與移民政策再掀爭議",
+      "category": "國際",
+      "title": "澳洲多個政府部門與企業遭網攻 疑涉AI攻擊並擴大安全審查",
       "summaryBullets": [
-        "美國國務院與川普政府宣布將4,400多名索馬利亞難民列入驅逐出境對象，宣稱其對美外交與國安造成持續性威脅。",
-        "人道援助組織對此舉表達強烈抗議，指責遣返戰亂國家的移民缺乏法律與人權依據，相關行政處分已引發法律訴訟攻防。"
+        "澳洲內政部等關鍵聯邦機構、零售巨頭Aldi及Kmart近日陸續遭受大規模網路攻擊，內政部已預防性將部分線上系統與入口網站下線隔離。",
+        "澳洲官方與資安專家指出，這波網攻疑似採用AI輔助的精密滲透工具，澳洲當局正嚴陣以待全面防範關鍵基礎設施與公民個資進一步受損。"
       ],
-      "context": "川普政府重啟強硬邊境管理與移民篩查政策，將國家安全定義擴大至已獲合法庇護資格之特定國籍群體。這項政策轉折不僅考驗美國移民司法體系，亦將深刻牽動美國與非洲國家的外交互動。",
+      "context": "全球關鍵基礎設施正面臨AI技術武器化帶來的新型態資安威脅。各國政府與大型跨國企業資料庫在遭遇高度自動化的攻擊模式下，防禦反應時間被大幅壓縮，亦促使各國通訊與情報單位加速升級國家級數位防火牆與防禦標準。",
       "sources": [
         {
-          "refId": "GL-004",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
-          "publishedAt": "2026-12-20T07:31:52+08:00",
-          "verifiedAt": "2026-12-20T09:07:11+08:00"
+          "refId": "GL-012",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "publishedAt": "2026-12-21T03:07:28+08:00",
+          "verifiedAt": "2026-12-21T09:21:43+08:00"
         },
         {
-          "refId": "GL-036",
+          "refId": "GL-054",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
-          "publishedAt": "2026-12-19T15:27:23+08:00",
-          "verifiedAt": "2026-12-20T09:07:13+08:00"
+          "articleTitle": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+          "publishedAt": "2026-12-20T13:26:43+08:00",
+          "verifiedAt": "2026-12-21T09:21:47+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-20T07:31:52+08:00"
+      "latestPublishedAt": "2026-12-21T03:07:28+08:00"
     }
   ]
 }
