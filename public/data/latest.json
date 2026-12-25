@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-24",
-  "editionLabel": "2026年12月24日 週四",
-  "generatedAt": "2026-12-24T10:46:18+08:00",
+  "editionDate": "2026-12-25",
+  "editionLabel": "2026年12月25日 週五",
+  "generatedAt": "2026-12-25T10:40:08+08:00",
   "generator": {
-    "model": "gemini-3.5-flash-lite",
-    "totalCandidatesFetched": 198,
-    "totalVerifiedUrls": 198,
+    "model": "gemini-3.8-flash",
+    "totalCandidatesFetched": 197,
+    "totalVerifiedUrls": 197,
     "feedCount": 17
   },
   "taiwan": [
@@ -15,152 +15,152 @@
       "rank": 1,
       "region": "taiwan",
       "category": "科技",
-      "title": "川普改口澄清：魏哲家掌握全球近100%市場晶片都來自台灣",
+      "title": "國泰金結盟OpenAI搶攻法金 辦集團AI黑客松催生落地應用",
       "summaryBullets": [
-        "美國總統川普在一場活動致詞時改口澄清，台積電董事長暨總裁魏哲家掌握近100%的市場。",
-        "川普強調，這些先進AI晶片都來自台灣，展現對台灣半導體龍頭地位的高度肯定。"
+        "國泰金控將AI算力視為關鍵新能源，深化與OpenAI策略合作，加速把企業級AI Agent推進至架構複雜的法人金融業務。",
+        "集團舉辦首屆AI黑客松吸引185支隊伍角逐，最終由行銷團隊奪冠，落實以生成式AI解決日常工作痛點並優化營運效率。"
       ],
-      "context": "日前川普談及先進AI晶片時曾引起爭議，此次公開致詞特別點名台積電與董事長魏哲家，不僅釐清市場對於晶片來源的誤解，也再度凸顯台灣在全球半導體供應鏈中無可替代的關鍵戰略價值。",
+      "context": "金融業正處於生成式AI轉型的關鍵轉折期。國泰金控跳脫純技術試驗，將算力視為核心生產要素，並透過集團競賽自下而上挖掘業務場景，展現台灣大型金控力拼將AI深入法金核心流程、維持數位競爭力的布局方向。",
       "sources": [
         {
-          "refId": "TW-021",
+          "refId": "TW-016",
+          "outletKey": "udn-money",
+          "outletName": "經濟日報",
+          "articleTitle": "視AI算力為新能源 國泰金聯手OpenAI搶攻法金商機",
+          "url": "https://money.udn.com/money/story/5612/9961639",
+          "publishedAt": "2026-12-25T08:45:40+08:00",
+          "verifiedAt": "2026-12-25T10:39:02+08:00"
+        },
+        {
+          "refId": "TW-020",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "川普改口澄清：魏哲家掌握全球近100%市場 晶片都來自台灣",
-          "url": "https://www.cna.com.tw/news/aipl/202612240029.aspx",
-          "publishedAt": "2026-12-24T09:09:04+08:00",
-          "verifiedAt": "2026-12-24T10:45:39+08:00"
+          "articleTitle": "從工作痛點找解方 國泰金辦集團首屆AI黑客松吸185隊競逐",
+          "url": "https://www.cna.com.tw/news/afe/202612250016.aspx",
+          "publishedAt": "2026-12-25T08:37:07+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-24T09:09:04+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-25T08:45:40+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "政經",
-      "title": "國安基金規模擬增至1兆元 財委會初審通過拚本會期三讀",
+      "category": "民生",
+      "title": "入冬首波強烈寒流南下 東亞寒潮爆發北部低溫恐下探6度",
       "summaryBullets": [
-        "立法院財政委員會初審通過國安基金設置條例修正草案，將可運用資金自5,000億元提高至1兆元。",
-        "資金來源將優先動用金融機構借款，保留向四大基金借用3,000億元額度，屬於備而不用。"
+        "受東亞強烈寒潮南侵影響，氣象署與專家示警北部氣溫驟降，台北市區下午起恐跌破10度，中北部沿海空曠地區低溫下探6度。",
+        "全台將面臨長達48至54小時的低溫凍感，連假首日伴隨水氣濕冷，氣象團隊預估跨年元旦前後仍有另一波強冷空氣接續報到。"
       ],
-      "context": "面對國際政經局勢與金融市場的潛在波動，行政與立法部門積極強化國安基金的護盤能量。此次修案順利通過初審且無須黨團協商，朝向在本會期完成三讀邁進，有助於進一步穩定投資人信心。",
+      "context": "行憲紀念日連續假期首日即逢入冬以來最強冷高壓南下，地面高壓中心甚至測得罕見的1072百帕。本次寒潮不僅對全台農業、養殖漁業帶來防寒考驗，也大幅推升連假期間的保暖與用電負載，成為入冬首場全台抗寒防衛戰。",
       "sources": [
         {
-          "refId": "TW-051",
+          "refId": "TW-010",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "國安基金規模增至1兆元 立院財委會初審通過 拚本會期三讀",
-          "url": "https://money.udn.com/money/story/7307/9958953",
-          "publishedAt": "2026-12-24T03:02:45+08:00",
-          "verifiedAt": "2026-12-24T10:45:39+08:00"
+          "articleTitle": "東亞寒潮爆發 粉專指台北市區下午起跌破10度低溫 全台連凍54小時",
+          "url": "https://money.udn.com/money/story/122328/9961602",
+          "publishedAt": "2026-12-25T09:19:46+08:00",
+          "verifiedAt": "2026-12-25T10:39:02+08:00"
+        },
+        {
+          "refId": "TW-019",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "吳德榮：各地越晚越冷 跨年元旦再迎強冷空氣",
+          "url": "https://www.cna.com.tw/news/ahel/202612250017.aspx",
+          "publishedAt": "2026-12-25T08:41:10+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-24T03:02:45+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-25T09:19:46+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
       "category": "產業",
-      "title": "長榮航大手筆擴大機隊 斥資逾67億美元增購波音客機",
+      "title": "美擬將外國電網設備納國安審查 華城士電等台廠迎轉單契機",
       "summaryBullets": [
-        "長榮航空宣布將斥資不超過67.57億美元，向波音公司增購16架787-9夢幻客機。",
-        "同步向奇異採購4具備用發動機，兩項交易金額上限合計達69.96億美元大約新台幣2,316億元。"
+        "美國能源部釋出規則草案，研議將外國製變壓器與逆變器等關鍵電網設備納入國家安全審查，全面防堵具中俄背景供應鏈。",
+        "業界指出變壓器攸關電網控制權，在資安防護與排除地緣政治風險考量下，華城、士電與台達電等台廠有望迎來實質轉單。"
       ],
-      "context": "看好長程航網的長期發展與機隊汰舊換新需求，長榮航空拍板大規模採購計畫。這筆總金額高達逾兩千億台幣的重大投資，不僅展現航空業者的財務實力，也將為全球航太供應鏈挹注強勁動能。",
+      "context": "美中科技戰的戰場正從晶片半導體延伸至電力基礎設施。變壓器被視為掌控國家能源穩定的命脈，美方提高審查門檻將重塑全球電網採購鏈，台灣重電業者長年具備高品質與資安信任優勢，將在全球電網升級潮中直接受惠。",
       "sources": [
         {
-          "refId": "TW-060",
+          "refId": "TW-032",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "長榮航大手筆擴機隊 增購16架波音787-9 持續汰舊換新、擴大航網",
-          "url": "https://money.udn.com/money/story/10871/9958926",
-          "publishedAt": "2026-12-24T02:15:45+08:00",
-          "verifiedAt": "2026-12-24T10:45:40+08:00"
-        },
-        {
-          "refId": "TW-070",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "長榮航擬斥資67億美元 增購16架波音787-9客機",
-          "url": "https://www.cna.com.tw/news/afe/202612230361.aspx",
-          "publishedAt": "2026-12-23T22:33:33+08:00",
-          "verifiedAt": "2026-12-24T10:45:41+08:00"
+          "articleTitle": "劍指中俄！外國製電網設備 美擬納入國安審查 台廠迎轉單",
+          "url": "https://money.udn.com/money/story/5612/9961297",
+          "publishedAt": "2026-12-25T03:58:25+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-24T02:15:45+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-25T03:58:25+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "政經",
-      "title": "顧立雄：後備軍人教召交通費實報實銷 目標116年實施",
+      "category": "政策",
+      "title": "政院公布2027年元旦新制 涵蓋基本工資調升減稅等12項大禮包",
       "summaryBullets": [
-        "國防部研擬交通費實報實銷等5項精進教召優待作法，持續提升後備戰力與福利。",
-        "國防部長顧立雄表示，交通費實報實銷的具體實施目標將督促於民國116年元旦正式上路。"
+        "行政院宣布2027年即將上路的12項元旦新制，主軸聚焦於「加薪、減負擔、多元照顧與資本市場」四大方向。",
+        "具體政策包含最低工資調升、綜合所得稅減稅措施、普發現金以及0至18歲成長津貼，期盼實質減輕受薪家庭民生負擔。"
       ],
-      "context": "隨著國內外安全情勢嚴峻，後備戰力改革成為國防施政重點。國防部透過優化教召待遇與交通補助，提高後備軍人參與意願與向心力，為整體防衛韌性奠定更穩固的基礎。",
+      "context": "面對物價上漲及科技通膨帶來的可支配所得壓力，政府選在歲末公布全方位民生補貼與稅制調整方案。此舉旨在維持民間消費動能，並透過成長津貼與薪資調整，平衡勞動市場結構性成本上升帶來的家庭衝擊。",
       "sources": [
         {
-          "refId": "TW-002",
+          "refId": "TW-028",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "顧立雄：後備軍人教召交通費實報實銷 目標116年實施",
-          "url": "https://money.udn.com/money/story/7307/9959565",
-          "publishedAt": "2026-12-24T10:30:28+08:00",
-          "verifiedAt": "2026-12-24T10:45:35+08:00"
-        },
-        {
-          "refId": "TW-004",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "顧立雄：後備軍人教召交通費實報實銷 目標116年實施",
-          "url": "https://www.cna.com.tw/news/aipl/202612240046.aspx",
-          "publishedAt": "2026-12-24T10:18:42+08:00",
-          "verifiedAt": "2026-12-24T10:45:36+08:00"
+          "articleTitle": "普發現金、綜所稅減稅等 元旦新制12項大禮包來了",
+          "url": "https://money.udn.com/money/story/7307/9961374",
+          "publishedAt": "2026-12-25T04:16:15+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-24T10:30:28+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-25T04:16:15+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
       "category": "政策",
-      "title": "保障員警執勤安全 內政部推動3.0方案購置防護裝備",
+      "title": "數發部推PSIRT產品資安機制 七成企業缺乏漏洞處理程序",
       "summaryBullets": [
-        "內政部規劃經費新台幣12億4523萬元，於2027與2028年推動精進員警執勤安全方案3.0。",
-        "將採購防護型噴霧器、止血帶等個人裝備，強化基層警員的個人防護與緊急救護能力。"
+        "數位發展部資通安全署調查顯示，高達73%國內企業未將漏洞處理程序列為正式文件，58%未建立正式漏洞揭露流程。",
+        "數發部積極推動「產品資安事件應變小組」（PSIRT）機制，輔導硬體與網通廠從被動補破網轉為主動生命週期防護。"
       ],
-      "context": "針對近年基層員警執勤面臨的治安風險，內政部持續編列預算升級裝備。此方案透過系統性資源挹注，全面提升第一線執法人員的面對突發狀況時的安全保障與應變能力。",
+      "context": "隨著物聯網及連網產品滲透家庭與工業場域，未修補的韌體漏洞成為駭客切入核心網絡的跳板。數發部推動PSIRT機制，旨在強化台灣硬體製造鏈在全球軟硬體供應鏈中的資安信任度，避免因漏洞管理缺失遭國際買家排除。",
       "sources": [
         {
-          "refId": "TW-010",
+          "refId": "TW-004",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "保障員警執勤安全 內政部推動3.0方案購置防護裝備",
-          "url": "https://money.udn.com/money/story/7307/9959455",
-          "publishedAt": "2026-12-24T09:54:43+08:00",
-          "verifiedAt": "2026-12-24T10:45:36+08:00"
+          "articleTitle": "73%企業未訂產品漏洞處理程序 數發部推 PSIRT 強化資安防護",
+          "url": "https://money.udn.com/money/story/7307/9961701",
+          "publishedAt": "2026-12-25T09:42:13+08:00",
+          "verifiedAt": "2026-12-25T10:39:01+08:00"
         },
         {
-          "refId": "TW-012",
+          "refId": "TW-053",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "保障員警執勤安全 內政部推動3.0方案購置防護裝備",
-          "url": "https://www.cna.com.tw/news/aipl/202612240036.aspx",
-          "publishedAt": "2026-12-24T09:45:20+08:00",
-          "verifiedAt": "2026-12-24T10:45:37+08:00"
+          "articleTitle": "專家籲強化連假資安 政府研議調整非必要服務",
+          "url": "https://www.cna.com.tw/news/afe/202612240351.aspx",
+          "publishedAt": "2026-12-24T21:14:38+08:00",
+          "verifiedAt": "2026-12-25T10:39:06+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-24T09:54:43+08:00"
+      "latestPublishedAt": "2026-12-25T09:42:13+08:00"
     }
   ],
   "world": [
@@ -169,170 +169,206 @@
       "rank": 1,
       "region": "world",
       "category": "國際",
-      "title": "美中同意貿易休戰延長6個月 財長證實避免關稅局勢升級",
+      "title": "川普宣布將簽署晶片出口管制法案 美中宣布貿易休戰延長半年",
       "summaryBullets": [
-        "美國總統川普與中國領導階層會晤後，美中雙方正式同意將貿易休戰期限延長6個月至明年7月10日。",
-        "美國財政部長貝森特表示，此舉將能有效避免對全球經濟造成不必要的干擾與關稅升級。"
+        "美國總統川普表態將簽署國會通過的新晶片出口管制法案，全面收緊對中國先進AI晶片與半導體設備的出口限制。",
+        "美中雙方同日宣布將貿易休戰延長6個月，前官員分析此舉顯示美中在科技緊縮下仍力求維護經貿戰略底線與市場穩定。"
       ],
-      "context": "美中兩國在關鍵科技與貿易議題上持續角力，但透過延長貿易休戰期，為雙邊經貿互動爭取了更多緩衝與談判空間，也讓全球金融市場暫時鬆了一口氣，降低短期之內的貿易衝突風險。",
+      "context": "美中關係展現「科技精準封鎖、總體經貿避震」的雙軌格局。雖然AI與半導體供應鏈管制作為國安底線持續升級，但雙方延長貿易休戰有助於避免短期全面關稅戰，為跨國供應鏈提供半年緩衝期，市場對此給予正面回應。",
       "sources": [
         {
-          "refId": "GL-003",
+          "refId": "GL-008",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "川普稱將簽署晶片出口管制法案 強調美中關係良好",
+          "url": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+          "publishedAt": "2026-12-25T08:18:03+08:00",
+          "verifiedAt": "2026-12-25T10:39:02+08:00"
+        },
+        {
+          "refId": "GL-035",
           "outletKey": "bbc",
           "outletName": "BBC News",
           "articleTitle": "US and China agree to extend trade truce by six months",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "publishedAt": "2026-12-24T08:39:29+08:00",
-          "verifiedAt": "2026-12-24T10:45:36+08:00"
-        },
-        {
-          "refId": "GL-005",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "川普：美中貿易休戰延長6個月 避免關稅局勢升級",
-          "url": "https://www.cna.com.tw/news/aopl/202612240021.aspx",
-          "publishedAt": "2026-12-24T08:13:46+08:00",
-          "verifiedAt": "2026-12-24T10:45:39+08:00"
-        },
-        {
-          "refId": "GL-013",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
-          "publishedAt": "2026-12-24T07:11:00+08:00",
-          "verifiedAt": "2026-12-24T10:45:38+08:00"
+          "publishedAt": "2026-12-24T22:25:11+08:00",
+          "verifiedAt": "2026-12-25T10:39:04+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-24T08:39:29+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-25T08:18:03+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
       "category": "國際",
-      "title": "俄烏耶誕停火前夕基輔遭猛烈空襲 紅十字會總部陷火海",
+      "title": "俄烏啟動48小時耶誕停火 雙方互控違規但前線局勢大致平靜",
       "summaryBullets": [
-        "由美國斡旋的俄烏耶誕停火協議生效前夕，俄軍對烏克蘭發動大規模空襲釀成嚴重死傷。",
-        "攻擊行動並波及紅十字國際委員會駐基輔總部，引發大火，教宗也特別致電烏克蘭總統表達聲援。"
+        "烏克蘭與俄羅斯落實首次為期兩天的假期停火，雙方元首證實前線大部分區域局勢平靜，未發生大規模進攻。",
+        "烏軍回報零星砲擊與無人機侵擾，兩國互控違規之際，國際盟邦呼籲評估將停火機制延伸至新年與東正教耶誕節。"
       ],
-      "context": "儘管國際社會積極促成假期短暫停火，戰區實際局勢依舊險峻。大規模空襲造成的基礎設施毀損與人道危機，凸顯全面和平協議仍有一段長路要走，後續停火協議能否確實遵守備受矚目。",
+      "context": "這場耶誕停火是俄烏戰事爆發以來罕見由雙方首腦公開認可的前線降溫。儘管各戰線仍處於高度戒備狀態且伴隨零星交火，但停火協議若能順利維繫，將成為後續階段性人道走廊與長期停戰斡旋的重要試金石。",
       "sources": [
         {
-          "refId": "GL-008",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援",
-          "url": "https://www.cna.com.tw/news/aopl/202612240019.aspx",
-          "publishedAt": "2026-12-24T07:56:42+08:00",
-          "verifiedAt": "2026-12-24T10:45:38+08:00"
-        },
-        {
-          "refId": "GL-014",
+          "refId": "GL-018",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "ロシアとウクライナ「クリスマス停戦」合意が発効",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-          "publishedAt": "2026-12-24T06:55:18+08:00",
-          "verifiedAt": "2026-12-24T10:45:38+08:00"
+          "articleTitle": "「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97250",
+          "publishedAt": "2026-12-25T05:08:00+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
+        },
+        {
+          "refId": "GL-022",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "烏克蘭與俄羅斯實施耶誕停火 雙方互控違規",
+          "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+          "publishedAt": "2026-12-25T02:49:36+08:00",
+          "verifiedAt": "2026-12-25T10:39:05+08:00"
+        },
+        {
+          "refId": "GL-024",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "publishedAt": "2026-12-25T01:14:35+08:00",
+          "verifiedAt": "2026-12-25T10:39:04+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-24T07:56:42+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-25T05:08:00+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "國際",
-      "title": "聯合國秘書長接班陷入僵局 波拉德暫代領導職至2月底",
+      "category": "科技",
+      "title": "荷蘭法院禁售Meta智慧眼鏡 認定錄影隱私防護不足恐釀偷拍",
       "summaryBullets": [
-        "聯合國秘書長人選歷經數月外交協商仍無共識，聯合國大會決議任命資深官員波拉德暫代領導職位。",
-        "其暫代任期將持續至明年2月底，創下聯合國組織高層人事交接僵局中的罕見安排。"
+        "荷蘭法院裁定禁止在荷蘭境內銷售具攝影功能的Meta智慧眼鏡，判決指出該裝置容易在未被察覺情況下拍攝他人。",
+        "法官強調該硬體將侵害大眾自在生活的隱私權；Meta則表態將提起上訴，堅稱判決誤判了產品的隱私保護設計。"
       ],
-      "context": "面對多邊外交分歧與複雜的地緣政治角力，聯合國領導階層的順利交接面臨挑戰。暫代人選的出爐暫時化解了短期的行政空窗，但也反映出國際社會在關鍵國際組織治理上的歧見。",
+      "context": "智慧眼鏡與邊緣AI穿戴裝置加速普及，使歐盟對個資與公共隱私的監管紅線再度緊縮。此項荷蘭判決可能在歐盟境內引發骨牌效應，對Meta及全球積極布局AI智慧眼鏡的科技巨頭敲響硬體合規警鐘。",
       "sources": [
         {
-          "refId": "GL-004",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "聯合國秘書長接班陷僵 波拉德暫代領導人至明年2月底",
-          "url": "https://www.cna.com.tw/news/aopl/202612240022.aspx",
-          "publishedAt": "2026-12-24T08:17:49+08:00",
-          "verifiedAt": "2026-12-24T10:45:39+08:00"
-        },
-        {
-          "refId": "GL-010",
+          "refId": "GL-014",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "国連 暫定事務総長にポラード事務次長 トップに初の女性",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de96607",
-          "publishedAt": "2026-12-24T07:53:50+08:00",
-          "verifiedAt": "2026-12-24T10:45:37+08:00"
+          "articleTitle": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97270",
+          "publishedAt": "2026-12-25T06:20:24+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
+        },
+        {
+          "refId": "GL-026",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "publishedAt": "2026-12-25T00:40:54+08:00",
+          "verifiedAt": "2026-12-25T10:39:04+08:00"
+        },
+        {
+          "refId": "GL-037",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "publishedAt": "2026-12-24T22:01:14+08:00",
+          "verifiedAt": "2026-12-25T10:39:04+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-24T08:17:49+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-25T06:20:24+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
       "category": "科技",
-      "title": "SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除",
+      "title": "美新晶片法案擴及DUV與售後維修 艾司摩爾擬遊說爭取服務權",
       "summaryBullets": [
-        "美國太空探索科技公司首度承認，曾對烏克蘭境內星鏈終端機進行限速以阻擋未經許可的無人機使用。",
-        "公司同時表示，為協助保護平民免受俄軍攻擊，目前已針對部分區域解除相關限制。"
+        "美出口管制法案將荷蘭設備大廠艾司摩爾納入關鍵防堵對象，公司憂心中國成熟製程DUV設備的維護與零件供應權遭阻斷。",
+        "產業研調指出，中國DUV技術仍嚴重落後且受限於零組件短缺，艾司摩爾正研擬遊說爭取維修既有在華設備的彈性空間。"
       ],
-      "context": "衛星通訊在現代衝突中扮演極其關鍵的角色，商用科技企業如何拿捏地緣政治、國安需求與人道關懷之間的界線，一直是全球科技與法律界討論的焦點，此次公開坦承限速再度引發對科技巨頭權力的省思。",
+      "context": "半導體禁令已由先進EUV機台進一步擴展至成熟製程的DUV生態鏈與售後服務合約。這不僅重擊艾司摩爾在中國的裝機營收基本盤，也凸顯半導體設備自主化難度極高，西方同盟在商業利益與國安圍堵間的矛盾日益加劇。",
       "sources": [
         {
-          "refId": "GL-009",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-          "publishedAt": "2026-12-24T07:54:02+08:00",
-          "verifiedAt": "2026-12-24T10:45:37+08:00"
-        },
-        {
-          "refId": "GL-018",
+          "refId": "TW-018",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除",
-          "url": "https://www.cna.com.tw/news/aopl/202612240015.aspx",
-          "publishedAt": "2026-12-24T06:08:30+08:00",
-          "verifiedAt": "2026-12-24T10:45:40+08:00"
+          "articleTitle": "美通過AI晶片管制案牽連艾司摩爾 擬遊說爭取中國設備維修權",
+          "url": "https://www.cna.com.tw/news/ait/202612250018.aspx",
+          "publishedAt": "2026-12-25T08:43:12+08:00",
+          "verifiedAt": "2026-12-25T10:39:02+08:00"
+        },
+        {
+          "refId": "TW-023",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "美晶片出口管制，分析：中國 DUV 製造技術仍遠落後",
+          "url": "https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/",
+          "publishedAt": "2026-12-25T08:20:38+08:00",
+          "verifiedAt": "2026-12-25T10:39:03+08:00"
+        },
+        {
+          "refId": "GL-003",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
+          "publishedAt": "2026-12-25T10:20:28+08:00",
+          "verifiedAt": "2026-12-25T10:39:01+08:00"
+        },
+        {
+          "refId": "GL-059",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+          "publishedAt": "2026-12-24T17:46:32+08:00",
+          "verifiedAt": "2026-12-25T10:39:07+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-24T07:54:02+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2026-12-25T10:20:28+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "國際",
-      "title": "巴西南馬托格羅索州豪雨成災 洪災釀2死逾430人撤離",
+      "category": "財經",
+      "title": "英美菸草巨頭傳300億英鎊併購帝國品牌 倫敦富時百老字號恐退市",
       "summaryBullets": [
-        "巴西南馬托格羅索州連日遭受劇烈豪雨侵襲引發嚴重洪災，已造成至少2人死亡、超過430人被迫撤離。",
-        "鄰近地區交通中斷，救難人員出動直升機搜救受困民眾，大型水力發電廠也採取大規模洩洪措施。"
+        "英美菸草巨擘帝國品牌（Imperial Brands）傳出考慮接受競爭對手高達302億英鎊的第5次收購邀約。",
+        "擁有大衛杜夫等品牌的帝國品牌一旦同意出售，將成為近年來又一家離開倫敦富時100指數的重要英國老牌企業。"
       ],
-      "context": "極端氣候對南美洲造成的衝擊日益顯著，暴雨與隨之而來的洪水癱瘓了部分地區的基礎設施與居民生活。隨著氣候變遷加劇，各國對於水資源管理與災害應變的壓力也隨之升高。",
+      "context": "傳統菸草巨頭面臨全球吸菸人口縮減與減害菸品法規挑戰，行業整合成為縮減成本的必然途徑。然而，高達300億英鎊的跨境收購案若成真，也將再次重創倫敦股市的流動性與老牌藍籌股陣容，引發市場廣泛討論。",
       "sources": [
         {
-          "refId": "GL-002",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "巴西南部暴雨釀洪災2死逾430人撤離 伊泰普水壩大洩洪",
-          "url": "https://www.cna.com.tw/news/aopl/202612240024.aspx",
-          "publishedAt": "2026-12-24T08:41:53+08:00",
-          "verifiedAt": "2026-12-24T10:45:37+08:00"
+          "refId": "GL-029",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+          "publishedAt": "2026-12-24T23:28:06+08:00",
+          "verifiedAt": "2026-12-25T10:39:04+08:00"
+        },
+        {
+          "refId": "GL-044",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+          "publishedAt": "2026-12-24T21:33:50+08:00",
+          "verifiedAt": "2026-12-25T10:39:05+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-24T08:41:53+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-24T23:28:06+08:00"
     }
   ]
 }
