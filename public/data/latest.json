@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-28",
-  "editionLabel": "2026年12月28日 週一",
-  "generatedAt": "2026-12-28T10:20:41+08:00",
+  "editionDate": "2026-12-29",
+  "editionLabel": "2026年12月29日 週二",
+  "generatedAt": "2026-12-29T12:16:23+08:00",
   "generator": {
-    "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 193,
-    "totalVerifiedUrls": 193,
+    "model": "gemini-3.5-flash-lite",
+    "totalCandidatesFetched": 192,
+    "totalVerifiedUrls": 180,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,144 +14,135 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "科技",
-      "title": "華邦電部分資訊系統遭駭客未授權存取 緊急啟動資安應變調查",
+      "category": "財經",
+      "title": "卓榮泰：明年經濟成長率估6.51% 有望超越全球平均1倍",
       "summaryBullets": [
-        "記憶體大廠華邦電公告於12月27日發現部分資訊系統遭不明人士未經授權存取，隨即啟動應變程序處置。",
-        "公司評估截至目前對財務及營運無重大影響，至於是否涉及資料外洩與具體波及範圍仍在深入調查清查中。"
+        "行政院長卓榮泰表示，今年全年經濟成長率預估達13.28%，創下48年來最佳紀錄。",
+        "預估明年台灣經濟成長率將達6.51%，表現可望超越全球平均水準的1倍以上。"
       ],
-      "context": "近期科技產業面臨新一波進階持續性威脅（APT）與勒索威脅，半導體關鍵供應鏈更是駭客鎖定的高價值目標。身為全球主要利基型記憶體製造商，華邦電系統安全不僅牽動自身營運穩定，亦攸關下游客戶交期與工廠自動化控制，後續調查進度與補強作為備受產業供應鏈關注。",
+      "context": "台灣近年在半導體與高科技供應鏈的強勁帶動下，總體經濟展現高度韌性。行政院於商業領袖座談會中公布最新經濟預測，除凸顯出口與科技產業的爆發力外，產業界也持續呼籲政府應同步重視傳統產業與服務業的均衡發展，確保國內就業與內需市場的穩定。",
       "sources": [
         {
-          "refId": "TW-021",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "華邦電資訊系統遭駭 資料是否外洩在調查評估中",
-          "url": "https://money.udn.com/money/story/5612/9965482",
-          "publishedAt": "2026-12-28T08:30:36+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
-        },
-        {
-          "refId": "TW-025",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "華邦電資訊系統遭駭 資料是否外洩在調查評估中",
-          "url": "https://www.cna.com.tw/news/afe/202612280015.aspx",
-          "publishedAt": "2026-12-28T08:23:01+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
+          "articleTitle": "卓榮泰：明年經濟成長率估6.51% 有望逾全球平均1倍",
+          "url": "https://money.udn.com/money/story/5612/9968207",
+          "publishedAt": "2026-12-29T12:07:32+08:00",
+          "verifiedAt": "2026-12-29T12:15:08+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-28T08:30:36+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-29T12:07:32+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "產業",
-      "title": "CES 2027即將在美登場 聚焦AI與機器人等五大技術點亮台廠",
+      "category": "政策",
+      "title": "全國23家醫院今起實現電子病歷互通 跨院就醫免帶病歷",
       "summaryBullets": [
-        "2027年美國消費性電子展（CES）將於1月6日至9日在美西拉斯維加斯揭幕，年度展會主題定為「智慧時代」。",
-        "大會鎖定AI、機器人、數位健康、智慧移動與太空技術等五大主軸，鴻海、聯發科及宏碁等科技台廠將大秀前瞻技術實力。"
+        "衛福部推動跨院病歷互通，全國23家醫院自即日起正式實施，打破不同醫療體系的資訊隔閡。",
+        "參與計畫包含21家醫學中心，以及部立台北醫院與彰化員榮醫院，助益縮短數位落差並落實健康平權。"
       ],
-      "context": "CES向來是全球科技業年度趨勢風向球。隨著生成式AI與實體AI逐步走入終端落地應用，台灣科技供應鏈從晶片算力、伺服器系統整合到車用電子皆扮演不可或缺的基石，本次大展將成為檢視各廠在邊緣AI與智慧終端商業化進程的重要指標窗口。",
+      "context": "過去民眾跨院就診時，常需自行攜帶紙本或光碟病歷，不僅繁瑣且可能影響醫療時效。衛福部整合各大醫學中心與部分區域、地區醫院，推動病歷跟著病人走的數位化服務，未來有助於提升急慢性病患轉診效率，並為我國醫療大數據與智慧醫療的互通奠定重要基石。",
       "sources": [
         {
-          "refId": "TW-043",
+          "refId": "TW-004",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "CES 展下月6日登場 聚焦五大技術 點亮鴻海、上銀等台廠",
-          "url": "https://money.udn.com/money/story/5612/9965249",
-          "publishedAt": "2026-12-28T02:43:43+08:00",
-          "verifiedAt": "2026-12-28T10:13:41+08:00"
+          "articleTitle": "跨院就醫免帶病歷！全國23家醫院今起互通「病歷將跟著病人走」",
+          "url": "https://money.udn.com/money/story/122328/9967938",
+          "publishedAt": "2026-12-29T12:03:59+08:00",
+          "verifiedAt": "2026-12-29T12:15:08+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-28T02:43:43+08:00"
+      "latestPublishedAt": "2026-12-29T12:03:59+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "政經",
-      "title": "美方反對中國於台以東海域專項執法 國安局全面清查衛星基準站",
+      "category": "社會",
+      "title": "最新癌症登記報告出爐 肺癌連四年居首、每3分47秒一人罹癌",
       "summaryBullets": [
-        "美國國務院針對中國在台灣以東海域進行海上交通專項執法並呼叫商船一事，明確批評北京刻意脅迫並破壞區域穩定。",
-        "國安局長蔡明彥指出，全台可支援北斗系統之47處GNSS基準站已全數移除，並將針對鄰近營區站點強化通報防護機制。"
+        "最新癌症登記報告顯示，全癌症發生年齡中位數為65歲，癌症時鐘比前一年快轉1秒，平均每3分47秒就有1人罹癌。",
+        "十大癌症新發生人數中，肺癌連續四年居首位，攝護腺癌則首度超越肝癌躍居第四位。"
       ],
-      "context": "面對中國常態化、多樣化的灰色地帶侵擾與電子訊號情蒐，台海安全已從純軍事對峙擴及海事管轄權法律戰與太空定位通訊防禦。美方高調表態支持航行自由，國安單位亦同步清理具有潛在國安風險之地面通訊設施，展現對關鍵數位基礎設施的嚴格管控。",
+      "context": "隨著人口高齡化與生活環境變遷，癌症防制始終是台灣公衛體系的核心挑戰。本次統計顯示全癌症標準化發生率出現近3年首度下降，但肺癌與攝護腺癌的趨勢變化反映出國人好發疾病的結構轉移，也提醒相關醫療資源配置與篩檢政策需持續調整。",
       "sources": [
         {
-          "refId": "TW-002",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "國安局：部分衛星定位站鄰近軍事營區 將強化通報機制",
-          "url": "https://money.udn.com/money/story/7307/9965616",
-          "publishedAt": "2026-12-28T10:00:41+08:00",
-          "verifiedAt": "2026-12-28T10:13:39+08:00"
-        },
-        {
-          "refId": "TW-006",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
-          "url": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
-          "publishedAt": "2026-12-28T09:18:19+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
+          "refId": "TW-016",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首",
+          "url": "https://news.pts.org.tw/article/842078",
+          "publishedAt": "2026-12-29T11:43:28+08:00",
+          "verifiedAt": "2026-12-29T12:15:08+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-28T10:00:41+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-29T11:43:28+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "科技",
-      "title": "後量子密碼與QKD成新防駭顯學 台灣高階IC設計廠全力卡位",
+      "category": "產業",
+      "title": "美晶片出口管制法案將迎生效 經長：AI趨勢不變、訂單持續",
       "summaryBullets": [
-        "量子運算發展加速主流密碼破解風險，帶動後量子密碼（PQC）與量子金鑰分發（QKD）成為科技界安全新焦點。",
-        "信驊、聯發科旗下達發等高價IC設計業者強攻PQC架構，扮演軟硬整合核心樞紐，中小型晶片廠亦加速導入以防堵資安威脅。"
+        "美國參眾兩院通過的晶片出口管制法案預計於2027年1月2日正式生效，引發產業界高度關注。",
+        "經濟部長龔明鑫表示，法案對台影響屬中性，主要在於強化違規轉運查核並增加業者行政成本，但AI長線趨勢不變。"
       ],
-      "context": "傳統公鑰加密體系正面臨量子電腦問世後的潛在顛覆性威脅，國際標準制定機構正加速轉型進程。台灣IC設計業具備靈活架構設計與製程整合優勢，在硬體安全模組、網路控制晶片中率先植入抗量子演算法，不僅能提高產品毛利，亦有助爭取全球高階網通與伺服器市場的防護標案。",
+      "context": "面對美國對中晶片出口管制的再度收緊，台灣半導體與科技供應鏈面臨更嚴格的客戶查證與合規責任。經濟部強調將全力協助國內業者遵守國際規範並加強查緝，確保我國在非紅民主供應鏈中的關鍵戰略地位，同時維持台廠在全球AI硬體製造的領先優勢。",
       "sources": [
         {
-          "refId": "TW-045",
+          "refId": "TW-029",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "資安議題升溫 後量子密碼成為新顯學 高價 IC 設計五虎強攻 PQC",
-          "url": "https://money.udn.com/money/story/5612/9965240",
-          "publishedAt": "2026-12-28T02:29:14+08:00",
-          "verifiedAt": "2026-12-28T10:13:41+08:00"
+          "articleTitle": "美晶片出口管制法案將生效 經長：AI趨勢不變、訂單持續",
+          "url": "https://money.udn.com/money/story/5612/9967773",
+          "publishedAt": "2026-12-29T10:01:33+08:00",
+          "verifiedAt": "2026-12-29T12:15:10+08:00"
+        },
+        {
+          "refId": "TW-030",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "美晶片出口管制法案將生效 經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "publishedAt": "2026-12-29T09:54:38+08:00",
+          "verifiedAt": "2026-12-29T12:15:11+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-28T02:29:14+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-29T10:01:33+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
       "category": "政策",
-      "title": "內政部公布2027年元旦四大新制 調高基層補助並放寬僑生居留",
+      "title": "因應少子化挑戰 台灣116年將推動育兒新制延長產假至14週",
       "summaryBullets": [
-        "內政部規劃將村里長與議員助理補助費調高4%，警校生生活津貼調幅達22.7%突破2萬元，擴大深夜危勞勤務津貼。",
-        "因應產業跨國攬才競爭，政府放寬畢業僑外生申請永久居留之認定條件，新制估計將有約6.8萬名基層人員受惠。"
+        "為支持家庭生養，116年起將實施多項友善育兒新制，包含女性產假延長至14週、配偶陪產假增至14日。",
+        "育嬰留職停薪適用對象將放寬至8歲以下兒童，且育兒假天數加倍為60天，助家長兼顧職場與育兒。"
       ],
-      "context": "隨著高齡化與少子化趨勢加劇，台灣基層治理與警消人力維繫壓力日增。內政部選在年底釋出具體待遇調升與法規鬆綁措施，旨在改善公眾安全體系基層福利，並藉由放寬高素質僑外生留台門檻，為台灣科技與各級產業補充穩定技術人力儲備。",
+      "context": "少子化危機為台灣長遠發展的重大國安議題，政府持續透過制度改革來減輕年輕家庭的照顧負擔。透過延長產假、放寬育嬰假年齡限制及增加天數等配套措施，期望打造更具彈性與支持性的職場環境，鼓勵國人生育並提升勞動參與的穩定度。",
       "sources": [
         {
-          "refId": "TW-004",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "內政部明年四大新制 警校生月領逾2萬元、村里長補助擬增4%",
-          "url": "https://money.udn.com/money/story/7307/9965585",
-          "publishedAt": "2026-12-28T09:49:25+08:00",
-          "verifiedAt": "2026-12-28T10:13:39+08:00"
+          "refId": "TW-036",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "116年育兒新制懶人包 產假14週、育兒假60天",
+          "url": "https://www.cna.com.tw/news/ahel/202612290023.aspx",
+          "publishedAt": "2026-12-29T08:53:16+08:00",
+          "verifiedAt": "2026-12-29T12:15:14+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-28T09:49:25+08:00"
+      "latestPublishedAt": "2026-12-29T08:53:16+08:00"
     }
   ],
   "world": [
@@ -160,152 +151,161 @@
       "rank": 1,
       "region": "world",
       "category": "國際",
-      "title": "川普拒簽AI晶片出口管制強化法案 稱避免損害美中關係及農業",
+      "title": "美軍空襲古巴哈瓦那港摧毀無人機設施 引發國際強烈震盪",
       "summaryBullets": [
-        "美國總統川普宣布不會簽署國會通過的嚴格AI晶片出口管制法案，認為該案不必要且會損害美中經貿關係與美國農民利益。",
-        "儘管川普拒絕背書簽署，但其示意不會動用否決權，在眾議院先前一致通過下，該管制法案預計將於1月2日自動生效。"
+        "美國總統川普下令美軍針對古巴首都哈瓦那港的軍事設施與造船廠發動精準打擊，摧毀多個無人機與飛彈倉庫。",
+        "古巴政府強烈譴責美方行徑並宣布與美國斷交，聯合國安理會及多國隨後對此局勢表達嚴重關切與高度警戒。"
       ],
-      "context": "這起立法爭端凸顯出白宮與國會對中科技圍堵政策的節奏拉鋸。川普政府擔憂過於激進的單邊晶片限制會引發北京對美國農產品等傳統出口項目的報復反制，但在兩黨強烈維護國家科技主權共識下，先進半導體出口禁令仍將透過立法程序依法落實，牽動全球晶片巨頭的市場布局。",
+      "context": "美國此舉為近年對西半球地緣政治的最大膽介入，川普政府藉由防範直接國安威脅與引用門戶開放政策來合理化軍事行動。然而此舉不僅遭到古巴強烈反彈並宣告斷交，國際社會包括歐洲聯盟、多個拉美與亞洲國家也紛紛呼籲各方克制並尊重國際法，聯合國安理會更緊急召開會議因應後續衝擊。",
       "sources": [
         {
-          "refId": "GL-002",
+          "refId": "GL-003",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
-          "publishedAt": "2026-12-28T09:36:50+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
+          "articleTitle": "米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+          "publishedAt": "2026-12-29T10:39:00+08:00",
+          "verifiedAt": "2026-12-29T12:15:09+08:00"
         },
         {
-          "refId": "GL-009",
+          "refId": "GL-004",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "川普不簽署也不否決 AI晶片管制法案仍將於1/2生效",
-          "url": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
-          "publishedAt": "2026-12-28T07:56:55+08:00",
-          "verifiedAt": "2026-12-28T10:13:41+08:00"
+          "articleTitle": "美軍空襲古巴 菲律賓表關切籲遵守國際法",
+          "url": "https://www.cna.com.tw/news/aopl/202612290044.aspx",
+          "publishedAt": "2026-12-29T10:38:02+08:00",
+          "verifiedAt": "2026-12-29T12:15:10+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-28T09:36:50+08:00"
+      "latestPublishedAt": "2026-12-29T10:39:00+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
       "category": "國際",
-      "title": "塞爾維亞大總統選舉生變 學生運動支持之化學教授高票勝出",
+      "title": "俄羅斯飛彈侵犯芬蘭領空遭擊落 普丁致歉坦承技術故障",
       "summaryBullets": [
-        "塞爾維亞舉行總統選舉，由學生主導的「學生名單」運動所支持之大學化學教授賽契奇宣布在首輪投票中獲勝。",
-        "初步計票顯示賽契奇拿下逾八成選票，一舉終結強人武契奇所屬陣營長達14年的執政版圖，賽契奇誓言徹底重塑國家價值體系。"
+        "芬蘭總統與俄羅斯總統普丁進行電話會談，針對日前俄國巡弋飛彈闖入芬蘭領空一事進行交涉。",
+        "普丁罕見認責並向芬方致歉，解釋事件是由於技術故障導致飛彈偏離原定航線，芬蘭則將與盟友研議後續處置。"
       ],
-      "context": "塞爾維亞近年歷經多起重大工安意外與制度僵化引發的全國性示威，以青年學生為核心的反對浪潮迅速席捲巴爾幹半島。賽契奇以溫和學者身分凝聚民間反腐與親歐訴求成功入主總統府，象徵東歐地緣政治迎來世代交替，其未來的外交取向亦將深刻牽動歐盟與俄羅斯在該區的競逐。",
+      "context": "在區域安全情勢緊繃之際，俄羅斯飛行器侵犯北歐國家領空引發高度緊張。雖然莫斯科官方迅速定調為技術問題並表達歉意，但在地緣政治高度敏感的背景下，此事仍對歐洲各國的防空警覺與邊境安全帶來實質壓力，相關盟國也持續密切評估其潛在的戰略意涵。",
       "sources": [
         {
-          "refId": "GL-001",
+          "refId": "GL-012",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
-          "publishedAt": "2026-12-28T09:41:00+08:00",
-          "verifiedAt": "2026-12-28T10:13:39+08:00"
+          "articleTitle": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
+          "publishedAt": "2026-12-29T09:29:00+08:00",
+          "verifiedAt": "2026-12-29T12:15:12+08:00"
         },
         {
-          "refId": "GL-003",
+          "refId": "GL-019",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "化學教授變身塞爾維亞總統 賽契奇矢言改變國家價值觀",
-          "url": "https://www.cna.com.tw/news/aopl/202612280024.aspx",
-          "publishedAt": "2026-12-28T09:21:21+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
+          "articleTitle": "俄羅斯飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障",
+          "url": "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+          "publishedAt": "2026-12-29T08:16:05+08:00",
+          "verifiedAt": "2026-12-29T12:15:19+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-28T09:41:00+08:00"
+      "latestPublishedAt": "2026-12-29T09:29:00+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "國際",
-      "title": "美軍加勒比海軍事施壓古巴引擔憂 國會議員反對且加共體願斡旋",
+      "category": "產業",
+      "title": "星國檢方正式起訴Megaspeed 涉嫌非法轉運輝達AI晶片",
       "summaryBullets": [
-        "美軍在加勒比海頻繁展開軍事演習施壓古巴政權，川普政府傳出研擬軍事行動，但遭美參眾兩院多位跨黨派議員強烈反對。",
-        "古巴總統宣稱絕不投降，加勒比海共同體（CARICOM）各國領導人發表聯合聲明表達嚴重關切，並主動表態願出面居中調解。"
+        "新加坡檢方與執法單位正式起訴當地科技公司Megaspeed，指控其涉嫌透過違規管道轉運高階AI晶片與伺服器。",
+        "此案凸顯全球晶片出口管制漏洞，跨國供應鏈對於高階半導體流向的審查與合規壓力正全面升高。"
       ],
-      "context": "受到嚴格能源制裁與內部經濟危機影響，古巴情勢日益脆弱，美方部分官員認為這是瓦解哈瓦那共黨政權的契機，並指控其部署飛彈與無人機造成威脅。然而國會反戰陣營與區域周邊國家擔憂軍事干預將引發大規模人道災難與難民潮，區域局勢迅速升溫至冷戰以來的新高點。",
+      "context": "隨著美國持續加大對先進AI晶片出口至特定地區的限制，國際地下轉運與違規貿易網路成為各國監管機構的頭號目標。新加坡此次採取司法行動起訴涉案企業，顯示東南亞樞紐在防範高科技敏感物資走私與落實國際合規上面臨更嚴峻的挑戰。",
       "sources": [
         {
-          "refId": "GL-011",
-          "outletKey": "nhk",
-          "outletName": "NHK",
-          "articleTitle": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
-          "publishedAt": "2026-12-28T07:03:04+08:00",
-          "verifiedAt": "2026-12-28T10:13:41+08:00"
+          "refId": "GL-039",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "publishedAt": "2026-12-28T22:35:19+08:00",
+          "verifiedAt": "2026-12-29T12:15:19+08:00"
         },
         {
-          "refId": "GL-018",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "川普政府考慮對古巴動武 民主黨議員齊聲反對",
-          "url": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
-          "publishedAt": "2026-12-28T05:17:42+08:00",
-          "verifiedAt": "2026-12-28T10:13:41+08:00"
+          "refId": "GL-052",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "メガスピードをサーバー違法移転関与で起訴 シンガポール当局",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261228de99082",
+          "publishedAt": "2026-12-28T18:45:06+08:00",
+          "verifiedAt": "2026-12-29T12:15:22+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-28T07:03:04+08:00"
+      "latestPublishedAt": "2026-12-28T22:35:19+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "財經",
-      "title": "川普再度重砲抨擊聯準會 稱降息步伐遲緩已成為美國最危險敵人",
+      "category": "能源",
+      "title": "河內空污頻登全球前五名 宣布明年實施假日大眾運輸免費",
       "summaryBullets": [
-        "美國總統川普於社群發文點名聯準會（Fed）是美國「最危險的敵人」，直言其對經濟的威脅遠高於中國或俄羅斯等外部競爭者。",
-        "川普再次向貨幣政策主管機關強力施壓，公開敦促聯邦準備理事會應迅速並擴大調降政策基準利率以提振整體經濟動能。"
+        "受逆溫現象與城市碳排雙重夾擊，越南河內市近期多次登上全球空氣汙染最嚴重城市前五名，PM2.5嚴重超標。",
+        "為加速綠色減碳轉型並減少私人燃油車輛污染，河內當局宣布明年起在國定假日提供公車與捷運免費搭乘措施。"
       ],
-      "context": "美國總統公開將央行定調為國家敵人的極端言論，直接對聯準會長年維護的獨立運作機制帶來重大挑戰。隨著高利率環境對民間借貸成本造成持續壓力，白宮積極尋求降息刺激景氣，但政策過早轉向亦引發通膨反撲隱憂，行政權與央行之間的博弈已成為全球金融市場2027年最大變數。",
+      "context": "東南亞快速發展的大型城市普遍面臨嚴峻的空氣品質挑戰。河內市透過擴大低排放區與祭出大眾運輸免費優惠，試圖引導市民改變通勤習慣並降低交通碳排。此政策不僅是短期對抗嚴重霾害的緊急應變，也是該國推動長期氣候變遷調適與永續交通的重要試驗。",
       "sources": [
         {
-          "refId": "GL-006",
+          "refId": "GL-007",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "川普稱聯準會是美國頭號敵人 危險程度更勝中俄",
-          "url": "https://www.cna.com.tw/news/aopl/202612280019.aspx",
-          "publishedAt": "2026-12-28T09:06:10+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
+          "articleTitle": "河內空污全球前5 祭假日免費大眾運輸推減碳轉型",
+          "url": "https://www.cna.com.tw/news/aopl/202612290038.aspx",
+          "publishedAt": "2026-12-29T10:16:49+08:00",
+          "verifiedAt": "2026-12-29T12:15:15+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-28T09:06:10+08:00"
+      "latestPublishedAt": "2026-12-29T10:16:49+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "國際",
-      "title": "美伊戰事延燒近十個月 伊朗堅稱其核設施活動運作比以往更強大",
+      "title": "喀麥隆首都演唱會發生嚴重推擠意外 造成多人不幸死傷",
       "summaryBullets": [
-        "伊朗原子能組織主席艾斯拉米公開宣稱，儘管遭遇美方主導的軍事打擊，伊朗目前的各項核活動仍正常推進且實力更甚以往。",
-        "美軍自2月發動對伊軍事行動試圖瓦解其核能力，戰事歷時近十個月仍無收尾跡象，最新機密報告亦暴露出初期作戰失誤。"
+        "喀麥隆雅溫得一處體育場舉辦大型演唱會時湧入過多歌迷，導致場外入口處發生嚴重人群踩踏與推擠災難。",
+        "這起意外造成至少21人死亡、31人受傷，當地政府與安全部門已緊急介入並拘留相關活動組織者進行調查。"
       ],
-      "context": "這場以防堵中東核擴散為由發動的跨國戰事已陷入長期消耗僵局。伊朗未因軍事打擊妥協，反而加快核濃縮進程以作為地緣談判籌碼；而中東航道不穩與能源設施遭遇襲擊的潛在風險，持續壓抑全球航運安全並推升油價通膨預期，戰局走向牽動國際安全架構。",
+      "context": "大型公共活動的安全管理與場館容留人數控管一直是全球大型文娛活動的重大考驗。此次喀麥隆演唱會因入場人潮過度擁擠且現場通道狹窄而釀成慘劇，凸顯部分開發中國家在大型活動的安全規範落實與人流疏導機制上仍有改善空間，也引發國際社會對大型集會安全的關注。",
       "sources": [
         {
-          "refId": "GL-005",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "美伊開戰近10個月 伊朗稱核活動「比以前更強大」",
-          "url": "https://www.cna.com.tw/news/aopl/202612280021.aspx",
-          "publishedAt": "2026-12-28T09:10:15+08:00",
-          "verifiedAt": "2026-12-28T10:13:40+08:00"
+          "refId": "GL-065",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "publishedAt": "2026-12-28T09:13:42+08:00",
+          "verifiedAt": "2026-12-29T12:15:25+08:00"
+        },
+        {
+          "refId": "GL-072",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "publishedAt": "2026-12-28T00:48:23+08:00",
+          "verifiedAt": "2026-12-29T12:15:25+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-28T09:10:15+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-28T09:13:42+08:00"
     }
   ]
 }
