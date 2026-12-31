@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2026-12-30",
-  "editionLabel": "2026年12月30日 週三",
-  "generatedAt": "2026-12-30T10:49:59+08:00",
+  "editionDate": "2026-12-31",
+  "editionLabel": "2026年12月31日 週四",
+  "generatedAt": "2026-12-31T10:53:24+08:00",
   "generator": {
     "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 194,
-    "totalVerifiedUrls": 194,
+    "totalCandidatesFetched": 197,
+    "totalVerifiedUrls": 197,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,171 +14,171 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "政策",
-      "title": "數發部MyData平台遭AI滲透 45.8萬戶戶籍資料恐外洩",
+      "category": "政經",
+      "title": "美總統川普簽署豪豬法案 台灣享有北約+待遇加速軍售審批",
       "summaryBullets": [
-        "數發部證實駭客利用AI工具繞過身分驗證機制，自11月初起以少量多次手法竊取個人資料。",
-        "外洩規模約達45.8萬戶戶籍與身分證資料，佔全台灣總戶數約4.6%，官方已全面強化驗證並致歉。"
+        "白宮聲明證實川普已正式簽署「豪豬法案」，全面簡化對台軍售的行政與認證審查流程。",
+        "依據法案規範，台灣軍購比照「北約+（NATO+）」成員國待遇，大幅壓縮防衛武器交付時程。"
       ],
-      "context": "公部門平台屢成資安攻擊目標，本次事件凸顯生成式AI工具被用於突破既有驗證防線的新型態威脅。數發部除了補強身分認證機制外，在野黨亦對通報時程提出質疑，後續政府各項數位整合系統的資安防禦標準與通報透明度將面臨全面檢視。",
+      "context": "面對台海軍事防衛需求緊迫，美方藉由豪豬法案將台灣地位提升至等同非北約主要盟友層級，旨在縮短過去繁瑣的跨部會審查與交貨延宕，加快台灣建構不對稱作戰能力。",
       "sources": [
         {
-          "refId": "TW-050",
+          "refId": "TW-025",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "川普簽署豪豬法案，加速對台軍售流程",
+          "url": "https://technews.tw/2026/12/31/trump-signs-porcupine-act-accelerate-taiwan-arms-sales/",
+          "publishedAt": "2026-12-31T09:15:01+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
+        },
+        {
+          "refId": "TW-038",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "政府平台遭駭 數發部啟動應變",
-          "url": "https://money.udn.com/money/story/7307/9969599",
-          "publishedAt": "2026-12-30T02:30:56+08:00",
-          "verifiedAt": "2026-12-30T10:47:28+08:00"
+          "articleTitle": "川普簽署豪豬法案 加速對台軍售流程",
+          "url": "https://money.udn.com/money/story/7307/9972167",
+          "publishedAt": "2026-12-31T06:01:36+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
         },
         {
-          "refId": "TW-061",
+          "refId": "TW-041",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "MyData爆資安事件 在野質疑數發部延遲公布要求徹查",
-          "url": "https://www.cna.com.tw/news/aipl/202612290329.aspx",
-          "publishedAt": "2026-12-29T22:00:23+08:00",
-          "verifiedAt": "2026-12-30T10:47:29+08:00"
-        },
-        {
-          "refId": "TW-075",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "平台遭駭釀45萬筆戶籍資料外流 數發部致歉30日開放民眾查詢",
-          "url": "https://news.pts.org.tw/article/842221",
-          "publishedAt": "2026-12-29T20:22:22+08:00",
-          "verifiedAt": "2026-12-30T10:47:29+08:00"
+          "articleTitle": "川普簽署豪豬法案 加速對台軍售流程",
+          "url": "https://www.cna.com.tw/news/aipl/202612310016.aspx",
+          "publishedAt": "2026-12-31T05:52:56+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-30T02:30:56+08:00"
+      "latestPublishedAt": "2026-12-31T09:15:01+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
-      "category": "政經",
-      "title": "美國防部發布中國軍力報告 指北京未改對台動武方針",
+      "category": "財經",
+      "title": "聯準會釋鷹派紀要憂通膨停滯 2027年恐再升息兩次衝擊台股",
       "summaryBullets": [
-        "五角大廈最新報告指中國未改變對台動武意圖，正加速軍事現代化以在2027年建立三大戰略能力。",
-        "目標包括在美國介入衝突的情況下，北京仍能以可承受的代價取得入侵台灣等軍事行動勝利。"
+        "聯準會最新公布的會議紀錄顯示，官員普遍認為通膨向2%目標回落受阻，為2027年升息兩次預留空間。",
+        "鷹派訊號與美股走跌引發連鎖反應，台指期夜盤重挫720點，台股封關日早盤開跌逾170點。"
       ],
-      "context": "該報告是美方評估台海軍事平衡的核心依據，2027年節點正值解放軍建軍百年。面對美中地緣博弈加劇與國會訪團頻繁重申對台承諾，美軍對解放軍反介入與區域拒止能力的評估，將直接牽動台美軍事採購、不對稱作戰部署與印太防衛同盟的協調節奏。",
+      "context": "隨著美國通膨韌性超出預期，市場對降息時程的樂觀預期迅速修正。升息陰影疊加AI資本支出效益疑慮，使全球風險資產承壓，台股市場短期進入築底與資金重定價階段。",
       "sources": [
         {
-          "refId": "TW-005",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "美國防部「中國軍力報告」：中國未改變可能對台動武方針",
-          "url": "https://money.udn.com/money/story/7307/9970140",
-          "publishedAt": "2026-12-30T10:01:01+08:00",
-          "verifiedAt": "2026-12-30T10:47:25+08:00"
+          "refId": "TW-030",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "聯準會官員憂通膨壓力持續，2027 年可能再升息兩次",
+          "url": "https://finance.technews.tw/2026/12/31/fed-signals-more-hikes-in-2027-amid-sticky-inflation-pressure/",
+          "publishedAt": "2026-12-31T09:00:18+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
         },
         {
-          "refId": "TW-009",
+          "refId": "TW-035",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美國防部「中國軍力報告」：中國未改變可能對台動武方針",
-          "url": "https://www.cna.com.tw/news/aipl/202612300039.aspx",
-          "publishedAt": "2026-12-30T09:48:44+08:00",
-          "verifiedAt": "2026-12-30T10:47:26+08:00"
+          "articleTitle": "聯準會官員憂通膨壓力持續 2027年可能再升息兩次",
+          "url": "https://www.cna.com.tw/news/aopl/202612310022.aspx",
+          "publishedAt": "2026-12-31T08:13:13+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-30T10:01:01+08:00"
+      "latestPublishedAt": "2026-12-31T09:00:18+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
-      "category": "產業",
-      "title": "漢翔結盟氫谷動能 布局氫能巴士輕量化與能源系統整合",
+      "category": "科技",
+      "title": "Google遭駭與AI洩密連環爆 產業陷入信任危機台廠資安受矚目",
       "summaryBullets": [
-        "漢翔簽署合作備忘錄跨足非航太領域，攜手氫谷動能推動氫能載具自主研發與關鍵次系統國產化。",
-        "雙方建立交流機制，將以航太級輕量化車體製造技術切入氫能巴士，並推進本土能源供應鏈整合。"
+        "Google旗下AI模型程式碼於耶誕假期遭駭外流，Anthropic亦傳出成功攔截針對其系統的攻擊。",
+        "微軟高層示警2027年恐現嚴重AI失控事件，AI大廠頻爆漏洞帶動資安防禦需求激增。"
       ],
-      "context": "在全球淨零碳排趨勢下，航太製造龍頭漢翔積極將複材結構與精密系統整合能量外溢至綠能載具。此項結盟不僅呼應政府推動公共運輸電動化與氫能示範運行政策，亦有助於台灣商用車供應鏈提升自製率，擺脫核心次系統高度仰賴進口的結構性限制。",
+      "context": "生成式AI技術快速普及之際，模型權重與訓練程式碼屢遭鎖定，引發全球科技業對資料自主與安全防護的重度關切，促使台灣金融業與資安硬體供應鏈加速布建次世代防禦網。",
       "sources": [
         {
-          "refId": "TW-001",
+          "refId": "TW-022",
+          "outletKey": "technews",
+          "outletName": "科技新報",
+          "articleTitle": "Anthropic 傳成功擋駭 Google 模型權重是否遭竊成謎",
+          "url": "https://infosecu.technews.tw/2026/12/31/what-we-know-about-the-hack-that-hit-googles-ai-models/",
+          "publishedAt": "2026-12-31T09:30:55+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
+        },
+        {
+          "refId": "TW-043",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+          "url": "https://www.cna.com.tw/news/ait/202612310013.aspx",
+          "publishedAt": "2026-12-31T05:32:49+08:00",
+          "verifiedAt": "2026-12-31T10:50:08+08:00"
+        },
+        {
+          "refId": "TW-047",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "布局能源業務 漢翔與氫谷動能簽合作備忘錄",
-          "url": "https://money.udn.com/money/story/5612/9970281",
-          "publishedAt": "2026-12-30T10:45:12+08:00",
-          "verifiedAt": "2026-12-30T10:47:25+08:00"
+          "articleTitle": "Google 遭駭 AI 廠陷信任危機 台系相關概念股全面走強",
+          "url": "https://money.udn.com/money/story/5612/9971916",
+          "publishedAt": "2026-12-31T03:18:17+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-30T10:45:12+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-31T09:30:55+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
-      "category": "市場",
-      "title": "中研院估明年CPI年增2.04% 國內通膨率將連兩年越警戒線",
+      "category": "產業",
+      "title": "長榮海運發放年終獎金 平均約18個月重返2024年榮景水準",
       "summaryBullets": [
-        "中研院經濟所發布最新經濟預測，估計今、明兩年CPI年增率分別為2.07%與2.04%。",
-        "通膨連續突破2%央行警戒線，反映出核心物價僵固性與服務類價格調漲壓力仍在持續發酵。"
+        "長榮海運2026年前三季每股盈餘繳出32.77元佳績，獲利表現大幅推升員工年終待遇。",
+        "業界估算今年平均年終獎金落在約18個月水準，依個人考績差異有人領取達20個月。"
       ],
-      "context": "物價漲幅持續越過央行防線，凸顯民生消費端承壓未減。在外需科技出口維持熱度的同時，內需高物價恐進一步抑制實質薪資成長，成為中央銀行後續貨幣政策是否維持緊縮或調整利率的重要決策變數。",
+      "context": "受地緣政治航線繞道及全球供應鏈運價支撐影響，航運三雄獲利豐厚，長榮海運連續數年維持高額分紅，展現海運景氣波動循環下的超額獲利能力。",
       "sources": [
         {
-          "refId": "TW-051",
+          "refId": "TW-004",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "明年通膨仍會超過警戒線 中研院估物價漲幅達2.04%",
-          "url": "https://money.udn.com/money/story/10869/9969592",
-          "publishedAt": "2026-12-30T02:30:28+08:00",
-          "verifiedAt": "2026-12-30T10:47:28+08:00"
+          "articleTitle": "長榮海運前3季賺逾3股本 年終獎金傳平均18個月",
+          "url": "https://money.udn.com/money/story/5612/9972465",
+          "publishedAt": "2026-12-31T10:30:52+08:00",
+          "verifiedAt": "2026-12-31T10:50:05+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-30T02:30:28+08:00"
+      "latestPublishedAt": "2026-12-31T10:30:52+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "國際",
-      "title": "空軍駐美兩架F-16訓練滑行碰撞 機體受損人員均安由美方調查",
+      "category": "產業",
+      "title": "投審會核准鴻海等赴美布局AI 經研機構示警明年兩大營運變數",
       "summaryBullets": [
-        "我國派駐美國亞利桑那州莫里斯基地的2架F-16戰機，於例行訓練地面滑行時發生碰撞事故。",
-        "空軍司令部證實單、雙座各1架機體受損但人員均安，美國聯邦航空總署與美方軍方已展開調查。"
+        "經濟部投審會核准鴻海、台達電、緯創等11件重大投資，加速赴美建置AI伺服器與研發基地。",
+        "中經院指出台灣經濟明年維持增長，但須緊盯美出口管制法令明朗化與雲端巨頭資本支出是否修正。"
       ],
-      "context": "莫里斯基地為台灣空軍執行高階戰術培訓與對美換裝訓練的重要駐地。戰機在地面滑行發生擦撞受損，雖未造成人員傷亡，但後續機體檢修耗時及訓練進度調配，將受到台美軍事合作管道的密切關注與調查釐清。",
+      "context": "在美中科技對抗與供應鏈在地化趨勢下，台廠AI伺服器供應鏈集結赴美投資重組；然而全球雲端巨頭未來的資本支出是否下修，已成為牽動台灣出口與科技業動能的核心觀察指標。",
       "sources": [
         {
-          "refId": "TW-012",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "我駐美F-16戰機地面相撞 空軍司令部：人員均安",
-          "url": "https://news.pts.org.tw/article/842267",
-          "publishedAt": "2026-12-30T09:36:36+08:00",
-          "verifiedAt": "2026-12-30T10:47:25+08:00"
-        },
-        {
-          "refId": "TW-022",
+          "refId": "TW-050",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "空軍2架駐美 F-16戰機地面滑行碰撞 機體受損人員均安",
-          "url": "https://money.udn.com/money/story/7307/9970001",
-          "publishedAt": "2026-12-30T08:45:19+08:00",
-          "verifiedAt": "2026-12-30T10:47:26+08:00"
-        },
-        {
-          "refId": "TW-023",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "2架駐美F-16戰機地面滑行碰撞 空軍：人員均安",
-          "url": "https://www.cna.com.tw/news/aipl/202612300023.aspx",
-          "publishedAt": "2026-12-30T08:36:09+08:00",
-          "verifiedAt": "2026-12-30T10:47:27+08:00"
+          "articleTitle": "輝達、鴻海投資案 經部通過",
+          "url": "https://money.udn.com/money/story/7307/9971937",
+          "publishedAt": "2026-12-31T02:52:08+08:00",
+          "verifiedAt": "2026-12-31T10:50:08+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-30T09:36:36+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2026-12-31T02:52:08+08:00"
     }
   ],
   "world": [
@@ -187,161 +187,197 @@
       "rank": 1,
       "region": "world",
       "category": "國際",
-      "title": "聯合國安理會緊急審議美空襲古巴 英法盟邦拒背書分歧擴大",
+      "title": "川普正式通報空襲古巴引各方質疑 迪亞斯卡內爾誓言絕不投降",
       "summaryBullets": [
-        "聯合國安理會召開緊急會議，秘書長古提瑞斯指責美軍攻擊違反國際憲章，中俄亦強烈抨擊華府。",
-        "英法等傳統歐洲盟邦在會中罕見拒絕表態支持美方動武，美大使則提出古巴須承諾大選等四項條件。"
+        "川普向美國國會正式通報對古巴軍事行動，但CIA評估古巴無人機無力威脅美本土，引發開戰正當性爭議。",
+        "古巴總統迪亞斯卡內爾強烈譴責美軍空襲哈瓦那造船廠，誓言絕不向美帝屈服，巴西等國亦在安理會抨擊。"
       ],
-      "context": "美國單方面空襲哈瓦那引發跨大西洋夥伴關係震撼，多國對華府宣稱的「迫切威脅」正當性存疑。此舉除使加勒比海地緣局勢驟然升溫外，也暴露出美國與主要西方盟友在涉外軍事干預準則上的結構性裂痕。",
+      "context": "美國在美伊軍事對峙未平之際突襲古巴，激化拉美地緣政治動盪，華郵民調顯示近六成美民反對開闢新戰場，美國會野黨亦研議提出限權決議阻止衝突進一步擴大。",
       "sources": [
         {
-          "refId": "GL-006",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
-          "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
-          "publishedAt": "2026-12-30T09:41:39+08:00",
-          "verifiedAt": "2026-12-30T10:47:26+08:00"
-        },
-        {
-          "refId": "GL-010",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "publishedAt": "2026-12-30T09:21:28+08:00",
-          "verifiedAt": "2026-12-30T10:47:25+08:00"
-        },
-        {
-          "refId": "GL-018",
+          "refId": "GL-001",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-          "publishedAt": "2026-12-30T08:24:01+08:00",
-          "verifiedAt": "2026-12-30T10:47:27+08:00"
+          "articleTitle": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+          "publishedAt": "2026-12-31T10:46:47+08:00",
+          "verifiedAt": "2026-12-31T10:50:05+08:00"
+        },
+        {
+          "refId": "GL-012",
+          "outletKey": "cna",
+          "outletName": "中央社",
+          "articleTitle": "CIA評估指古巴無人機無法飛抵美本土 川普攻擊正當性受挑戰",
+          "url": "https://www.cna.com.tw/news/aopl/202612310023.aspx",
+          "publishedAt": "2026-12-31T08:58:16+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
+        },
+        {
+          "refId": "GL-031",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "publishedAt": "2026-12-31T03:22:49+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
         }
       ],
       "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-30T09:41:39+08:00"
+      "latestPublishedAt": "2026-12-31T10:46:47+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "科技",
-      "title": "谷歌核心AI模型程式碼遭竊 矽谷巨頭首度揭露前瞻技術失竊",
+      "category": "國際",
+      "title": "俄烏跨年48小時停火協議正式生效 雙方完成換俘各350人",
       "summaryBullets": [
-        "Google證實旗下Gemini 4 Hydrogen與Carbon兩款先進AI模型的程式碼複本於耶誕期間遭駭客竊取。",
-        "此為美國科技巨擘首波公開承認的重大AI技術竊案，引發市場對高階演算法智慧財產防護的憂慮。"
+        "俄烏兩國達成新年暫時停火協議並於31日生效，兩軍在白俄羅斯邊境順利完成大規模互換350名戰俘。",
+        "停火生效前數小時雙方仍發動致命無人機與飛彈互擊，造成逾十人傷亡，停火前景依然脆弱。"
       ],
-      "context": "隨著生成式AI成為大國科技戰與商業競爭核心，演算法原始碼與訓練架構已成最高價值攻擊標的。本次竊案不僅暴露出雲端與AI開發環境的資安缺口，更可能加速各國監管機構對AI模型開發商施加更嚴格的資安稽核要求。",
+      "context": "歷經近五年拉鋸戰，美俄領袖展開熱線接觸，此次元旦停火為雙方戰事爆發以來少有的換俘與和談契機，但前線戰事互信薄弱，各界正高度關注停火能否轉化為實質談判起點。",
       "sources": [
         {
-          "refId": "GL-003",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-          "publishedAt": "2026-12-30T10:07:18+08:00",
-          "verifiedAt": "2026-12-30T10:47:25+08:00"
+          "refId": "TW-033",
+          "outletKey": "pts",
+          "outletName": "公視新聞",
+          "articleTitle": "俄烏配合跨年停火換戰俘各350人 美俄領袖通話準備重啟和談",
+          "url": "https://news.pts.org.tw/article/842455",
+          "publishedAt": "2026-12-31T08:45:23+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
         },
         {
-          "refId": "TW-053",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "Google資料外洩 駭客竊取兩款Gemini模型程式碼",
-          "url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
-          "publishedAt": "2026-12-30T02:04:24+08:00",
-          "verifiedAt": "2026-12-30T10:47:28+08:00"
+          "refId": "GL-022",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+          "publishedAt": "2026-12-31T05:59:00+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
+        },
+        {
+          "refId": "GL-025",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "publishedAt": "2026-12-31T05:03:27+08:00",
+          "verifiedAt": "2026-12-31T10:50:07+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-30T10:07:18+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-31T08:45:23+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
       "category": "科技",
-      "title": "美眾院強化AI監管審查 馬斯克與阿特曼等科技領袖明年二月作證",
+      "title": "Google證實尖端AI程式碼遭竊駭客入侵 凸顯科技巨頭防禦漏洞",
       "summaryBullets": [
-        "美國國會預計於明年2月9日傳喚包括馬斯克、祖克柏、阿特曼與阿莫迪等五位AI企業執行長。",
-        "聽證會由民主黨主導推動，將檢驗國會對大模型安全風險、版權濫用與壟斷現象的立法監管力道。"
+        "Google證實其Gemini生成式AI系統核心程式碼在耶誕假期遭駭客攻擊外洩，呼籲業界聯防強化AI安全。",
+        "本起外洩事件加劇了近期頂尖AI實驗室系統遭滲透的浪潮，凸顯核心模型資產正面臨嚴峻防護挑戰。"
       ],
-      "context": "AI巨頭近期在美國多州面臨安全管理不當與公共妨害集體訴訟，科技界與監管層矛盾激化。國會傳喚指標性企業負責人，標誌著美國對AI的政策正從早期的自由創新寬鬆扶植，轉向強化法律責任與安全合規的嚴格監管期。",
+      "context": "AI大模型架構與原始碼成為各方爭奪的核心戰略資產，Google系統遭破門失竊反映出雲端與模型安全防線出現破口，勢必促使全球對AI智慧財產權與供應鏈資安展開法規收緊。",
       "sources": [
         {
-          "refId": "TW-038",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "民主黨擬加強AI審查 馬斯克等科技大咖明年2/9赴眾院作證",
-          "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
-          "publishedAt": "2026-12-30T03:08:27+08:00",
-          "verifiedAt": "2026-12-30T10:47:28+08:00"
+          "refId": "GL-018",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+          "publishedAt": "2026-12-31T07:51:00+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
         },
         {
-          "refId": "GL-038",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-          "publishedAt": "2026-12-30T02:11:47+08:00",
-          "verifiedAt": "2026-12-30T10:47:28+08:00"
+          "refId": "GL-061",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "publishedAt": "2026-12-30T18:47:35+08:00",
+          "verifiedAt": "2026-12-31T10:50:09+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2026-12-30T03:08:27+08:00"
+      "latestPublishedAt": "2026-12-31T07:51:00+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "財經",
-      "title": "美11月商品貿易逆差擴至1627億美元 創年增近一倍歷史新高",
+      "category": "國際",
+      "title": "暴風雪強襲美西致交通跨年停擺 加州玫瑰花車遊行創137年首延期",
       "summaryBullets": [
-        "美國人口調查與統計局數據顯示，11月商品貿易赤字月增8.7%至1627億美元，逆差年增近一倍。",
-        "商品進口顯著擴張而出口動能下滑，加上地緣軍事支出壓力，促使美債殖利率反彈並壓抑美股。"
+        "強烈冬季風暴伴隨豪雨暴雪橫掃美國西岸，洛杉磯取消跨年晚會，加州知名玫瑰花車遊行137年來首度延期。",
+        "舊金山灣區洪水侵入市區且太浩湖至少8處滑雪場關閉，陸空交通癱瘓重創年末連假觀光活動。"
       ],
-      "context": "逆差急遽擴張反映美國國內消費結構性失衡與海外商品需求韌性。貿易失衡加深配合財政赤字隱憂，正在推升市場對通膨死灰復燃及聯準會後續降息路徑受阻的預期，對全球資金流向產生外溢壓力。",
+      "context": "極端氣候在聖嬰現象助長下持續肆虐太平洋沿岸，劇烈風暴打亂美西年節航運與基礎建設運作，也令跨年治安防護與民生疏運面臨極端考驗。",
       "sources": [
         {
-          "refId": "TW-025",
+          "refId": "GL-003",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "California's Rose Parade postponed for first time ever over relentless storm",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "publishedAt": "2026-12-31T10:19:56+08:00",
+          "verifiedAt": "2026-12-31T10:50:05+08:00"
+        },
+        {
+          "refId": "GL-014",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美11月商品貿易逆差擴大至1627億美元 年增將近1倍",
-          "url": "https://www.cna.com.tw/news/aopl/202612300019.aspx",
-          "publishedAt": "2026-12-30T08:08:00+08:00",
-          "verifiedAt": "2026-12-30T10:47:27+08:00"
+          "articleTitle": "加州將遇強烈風暴 CNN：玫瑰花車遊行史上首度延期",
+          "url": "https://www.cna.com.tw/news/aopl/202612310021.aspx",
+          "publishedAt": "2026-12-31T08:06:11+08:00",
+          "verifiedAt": "2026-12-31T10:50:06+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-30T08:08:00+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2026-12-31T10:19:56+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
       "category": "市場",
-      "title": "日韓三大車廠今年美國總銷量 預料首度超越底特律傳統三巨頭",
+      "title": "精品巨頭開雲執行長失言稱客有病 集團股價下挫緊急道歉滅火",
       "summaryBullets": [
-        "研調機構預測，豐田、本田與現代汽車集團今年在美新車銷量總和將超越底特律三大車廠。",
-        "這是通用、福特與斯特蘭蒂斯在美國本土市場競爭中，首次失去長久維持的銷量主導地位。"
+        "開雲集團（Kering）執行長德梅奧遭外洩影片曝光，其嘲弄砸重金購買精品的VIP客戶「像乳牛般被榨取」。",
+        "貶損言論引爆公關災難致開雲股價大跌，母公司隨後緊急澄清並表示言論不代表官方立場以圖止血。"
       ],
-      "context": "美國車市競爭版圖迎來歷史性翻轉。受燃油車油電混合轉型節奏、供應鏈管理效率以及定價策略差異影響，日韓車廠憑藉混合動力車款的高接受度迅速蠶食市占，底特律三巨頭的電動化過渡陣痛期正轉化為競爭對手的市占紅利。",
+      "context": "全球精品市場受通膨與高利率拖累正面臨成長停滯，Gucci等主力品牌正力圖挽救買氣，執行長的私下諷刺言論無疑重創其高端顧客信任度，使品牌轉型面臨嚴厲考驗。",
       "sources": [
         {
-          "refId": "TW-013",
+          "refId": "TW-058",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "美車市迎歷史性轉折 日韓3大廠美國銷量預料首超底特律3巨頭",
-          "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
-          "publishedAt": "2026-12-30T09:34:33+08:00",
-          "verifiedAt": "2026-12-30T10:47:26+08:00"
+          "articleTitle": "開雲執行長據報嘲諷客戶 稱花大錢買精品「有毛病」",
+          "url": "https://www.cna.com.tw/news/aopl/202612300321.aspx",
+          "publishedAt": "2026-12-30T22:50:03+08:00",
+          "verifiedAt": "2026-12-31T10:50:08+08:00"
+        },
+        {
+          "refId": "GL-038",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+          "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+          "publishedAt": "2026-12-31T02:02:05+08:00",
+          "verifiedAt": "2026-12-31T10:50:08+08:00"
+        },
+        {
+          "refId": "GL-042",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "publishedAt": "2026-12-31T00:27:31+08:00",
+          "verifiedAt": "2026-12-31T10:50:08+08:00"
         }
       ],
-      "distinctOutletCount": 1,
-      "latestPublishedAt": "2026-12-30T09:34:33+08:00"
+      "distinctOutletCount": 3,
+      "latestPublishedAt": "2026-12-31T02:02:05+08:00"
     }
   ]
 }
