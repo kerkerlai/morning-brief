@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "editionDate": "2027-01-01",
-  "editionLabel": "2027年1月1日 週五",
-  "generatedAt": "2027-01-01T10:54:08+08:00",
+  "editionDate": "2027-01-02",
+  "editionLabel": "2027年1月2日 週六",
+  "generatedAt": "2027-01-02T10:45:25+08:00",
   "generator": {
-    "model": "gemini-3.8-flash",
-    "totalCandidatesFetched": 195,
-    "totalVerifiedUrls": 195,
+    "model": "gemini-3.5-flash-lite",
+    "totalCandidatesFetched": 193,
+    "totalVerifiedUrls": 193,
     "feedCount": 17
   },
   "taiwan": [
@@ -14,162 +14,126 @@
       "id": "tw-1",
       "rank": 1,
       "region": "taiwan",
-      "category": "政策",
-      "title": "賴總統發表2027新年談話：核三重啟依法推進並轉向淨零目標",
+      "category": "財經",
+      "title": "新台幣匯率難脫偏弱格局 2027年首季AI前景成關鍵",
       "summaryBullets": [
-        "賴總統宣示淨零永續為新年核心方向，將推動修法以溫室氣體淨零轉型取代非核家園方針。",
-        "強調核三廠重啟正依法定程序進行，並將全面重新檢視能源轉型與綠能基礎建設發展路徑。"
+        "2026年新台幣匯率以33.088元封關，寫下23年來最低封關價紀錄。",
+        "專家分析指出，今年第1季新台幣匯率短期內仍難擺脫偏弱格局，而AI產業後續發展將是影響升貶的重要關鍵。"
       ],
-      "context": "台灣長期深陷能源配比與核電存廢爭議。隨著AI產業擴張對電力穩定性要求劇增，賴政府在新年談話中正式定調以務實淨零取代傳統非核教條，為核能重啟法制化開啟重要窗口，後續立法院修法進度與電力基載調整將是焦點。",
+      "context": "回顧2026年，新台幣在匯市中面臨沉重壓力，最終以23年最低的封關價作收。隨著2027年第一季揭開序幕，市場普遍預期匯市結構性偏弱的態勢將延續一段時間。由於台灣經濟與出口高度依賴科技供應鏈，特別是人工智慧（AI）相關產業的景氣動向與實際投資效益，將直接牽動外資動向與國內匯市的實質供需，成為左右新台幣未來升貶走勢的核心變數。",
       "sources": [
         {
-          "refId": "TW-003",
+          "refId": "TW-001",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行",
-          "url": "https://money.udn.com/money/story/7307/9974576",
-          "publishedAt": "2027-01-01T10:42:08+08:00",
-          "verifiedAt": "2027-01-01T10:52:12+08:00"
-        },
-        {
-          "refId": "TW-014",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "賴總統：2050淨零轉型堅定不移 重新檢視能源轉型",
-          "url": "https://www.cna.com.tw/news/aipl/202701010053.aspx",
-          "publishedAt": "2027-01-01T10:00:08+08:00",
-          "verifiedAt": "2027-01-01T10:52:12+08:00"
+          "articleTitle": "2027年首季新台幣難脫偏弱格局 AI前景成升貶關鍵",
+          "url": "https://money.udn.com/money/story/5612/9975855",
+          "publishedAt": "2027-01-02T10:30:28+08:00",
+          "verifiedAt": "2027-01-02T10:44:49+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2027-01-01T10:42:08+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2027-01-02T10:30:28+08:00"
     },
     {
       "id": "tw-2",
       "rank": 2,
       "region": "taiwan",
       "category": "產業",
-      "title": "台達電創辦人鄭崇華辭世享耆壽92歲　奠定綠能與電源霸業",
+      "title": "AI引領高階需求 台灣PCB廠2027年迎最大擴產潮",
       "summaryBullets": [
-        "被譽為台灣「環保節能教父」的台達電創辦人鄭崇華於2026年12月30日辭世，享耆壽92歲。",
-        "台達電已順利完成兩階段世代交替，新經營團隊將帶領集團在AI電源與散熱領域持續擴展。"
+        "儘管市場對AI前景仍存雜音，但高階製程產品持續供不應求，帶動台灣PCB載板產業投資規模在2027年創新高。",
+        "包含欣興、景碩、南電與臻鼎等指標大廠，合計整體投資規模預估將突破數千億元，堪稱史上最大規模投資潮。"
       ],
-      "context": "鄭崇華白手起家創立台達電，開創電源供應器跨足綠能系統先河，並生前多次對台灣電力政策直言進諫。如今交棒完成的台達電在AI伺服器電源占據關鍵地位，其傳承治理模式也被視為台灣科技製造業的典範案例。",
+      "context": "在人工智慧（AI）應用強勁驅動下，高階印刷電路板（PCB）與載板的需求顯著上揚。面對全球供應鏈競爭，台灣各大PCB廠在2027年展現強烈企圖心，紛紛投入重金擴產。這波大規模資本支出不僅反映出業者對前沿科技應用的信心，也同步帶動國內相關設備供應鏈的營運成長動能，成為支撐台灣產業實體投資的重要支柱。",
       "sources": [
         {
-          "refId": "TW-051",
+          "refId": "TW-041",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "台灣環保節能教父 台達電鄭崇華辭世",
-          "url": "https://money.udn.com/money/story/5612/9974038",
-          "publishedAt": "2027-01-01T03:20:31+08:00",
-          "verifiedAt": "2027-01-01T10:52:15+08:00"
-        },
-        {
-          "refId": "TW-074",
-          "outletKey": "pts",
-          "outletName": "公視新聞",
-          "articleTitle": "台達電創辦人鄭崇華辭世 掌舵41年享耆壽92歲",
-          "url": "https://news.pts.org.tw/article/842591",
-          "publishedAt": "2026-12-31T20:31:35+08:00",
-          "verifiedAt": "2027-01-01T10:52:16+08:00"
+          "articleTitle": "不畏 AI 前景雜音 PCB 大廠照樣火力全開拚擴廠",
+          "url": "https://money.udn.com/money/story/5612/9975476",
+          "publishedAt": "2027-01-02T03:15:07+08:00",
+          "verifiedAt": "2027-01-02T10:44:53+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2027-01-01T03:20:31+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2027-01-02T03:15:07+08:00"
     },
     {
       "id": "tw-3",
       "rank": 3,
       "region": "taiwan",
       "category": "政經",
-      "title": "賴總統新年回應美方涉台晶片論述　重申台美投資互利與主權地位",
+      "title": "賴清德發表新年談話 願在對等尊嚴下與陸健康有序交流",
       "summaryBullets": [
-        "針對川普指稱台灣搶走美晶片生意，賴總統嚴正駁斥並指出台積電赴美設廠正體現台美深厚合作。",
-        "強調台灣製造與中國製造截然不同，並透露美對台投資採購四年內累計將突破新台幣15兆元。"
+        "總統賴清德於元旦談話中表示，願意在對等、尊嚴及尊重台灣人民意願的基礎上，與中國大陸進行健康、有序的交流。",
+        "強調台灣人民追求自由民主與人權的生活方式不應被視為挑釁，並期盼未來經濟發展能從一枝獨秀走向百花齊放。"
       ],
-      "context": "面對美國川普政府對全球供應鏈及晶片製造的反覆施壓，台灣執政高層在元旦公開劃清界線，旨在向華府決策圈及國際投資人傳遞台灣作為民主可信賴科技夥伴的訊號，同時鞏固台積電海外布局的正當性與戰略價值。",
+      "context": "面對複雜的兩岸關係與國際地緣政治局勢，總統賴清德在2027年新年談話中定調兩岸互動基調，重申互利與尊嚴的必要性。同時，針對過去一年亮眼的經濟成長數據，政府期盼透過均衡產業發展與照顧基層勞工，讓經濟轉型成果由各行各業共同共享，進一步化解社會對結構性貧富差距與區域發展不均的疑慮。",
       "sources": [
         {
-          "refId": "TW-010",
+          "refId": "TW-037",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "回應川普涉台言論 賴總統：描述非事實、台灣並非中國",
-          "url": "https://money.udn.com/money/story/7307/9974515",
-          "publishedAt": "2027-01-01T10:10:16+08:00",
-          "verifiedAt": "2027-01-01T10:52:12+08:00"
-        },
-        {
-          "refId": "TW-020",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "總統：台積電到美國投資 足以證明台灣就是台灣",
-          "url": "https://www.cna.com.tw/news/aipl/202701010044.aspx",
-          "publishedAt": "2027-01-01T09:33:48+08:00",
-          "verifiedAt": "2027-01-01T10:52:13+08:00"
+          "articleTitle": "總統元旦談話 願與陸健康有序交流",
+          "url": "https://money.udn.com/money/story/7307/9975509",
+          "publishedAt": "2027-01-02T03:47:41+08:00",
+          "verifiedAt": "2027-01-02T10:44:52+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2027-01-01T10:10:16+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2027-01-02T03:47:41+08:00"
     },
     {
       "id": "tw-4",
       "rank": 4,
       "region": "taiwan",
       "category": "民生",
-      "title": "全民普發1萬元最快1月26日入帳　逾458萬符合資格者免登記",
+      "title": "強烈大陸冷氣團今明發威 全台氣溫驟降迎入冬低溫",
       "summaryBullets": [
-        "財政部公布普發現金1萬元時程，1月20日啟動預登記，首批款項預計在1月26日農曆年前撥款。",
-        "約458萬弱勢與特定族群直接入帳免登記，ATM領現與郵局發放分別於2月中下旬陸續開跑。"
+        "受強烈大陸冷氣團影響，氣象署發布低溫特報，中部以北與東北部天氣非常寒冷，部分地區恐出現10度以下低溫。",
+        "專家預警竹苗平地低溫甚至可能下探8度以下，民眾應加強保暖並留意氣溫變化。"
       ],
-      "context": "政府依據稅收超徵與振興需求推動現金普發措施。此次發放時間點刻意鎖定農曆年前，預期將直接刺激年節民間消費與內需服務業，但在通膨壓力未解之際，其對物價波動的後續效應亦受到央行與智庫密切追蹤。",
+      "context": "元旦連假期間全台明顯感受到隆冬寒意。氣象專家指出，這波強烈大陸冷氣團威力不容小覷，入夜至清晨時段在輻射冷卻效應下，局部平地氣溫將跌破個位數。相關單位呼籲民眾注意保暖，農漁養殖業也應嚴防寒害，同時留意後續波段冷空氣可能再度南下的影響。",
       "sources": [
         {
-          "refId": "TW-002",
+          "refId": "TW-025",
           "outletKey": "udn-money",
           "outletName": "經濟日報",
-          "articleTitle": "普發1萬元最快1月26日入帳！財長莊翠雲揭458萬人免登記",
-          "url": "https://money.udn.com/money/story/5648/9974577",
-          "publishedAt": "2027-01-01T10:42:19+08:00",
-          "verifiedAt": "2027-01-01T10:52:12+08:00"
+          "articleTitle": "強烈大陸冷氣團今明探8度 吳德榮：下週冷空氣更強",
+          "url": "https://money.udn.com/money/story/5648/9975726",
+          "publishedAt": "2027-01-02T08:36:29+08:00",
+          "verifiedAt": "2027-01-02T10:44:51+08:00"
         }
       ],
       "distinctOutletCount": 1,
-      "latestPublishedAt": "2027-01-01T10:42:19+08:00"
+      "latestPublishedAt": "2027-01-02T08:36:29+08:00"
     },
     {
       "id": "tw-5",
       "rank": 5,
       "region": "taiwan",
-      "category": "政經",
-      "title": "台灣推進台日經濟架構協議談判　積極累積爭取加入CPTPP動能",
+      "category": "政策",
+      "title": "禁廚餘養豬新制上路首日 聯合稽查首波查獲3家違規",
       "summaryBullets": [
-        "賴總統宣示台日經濟架構協議簽署後，雙方工作小組將展開逐項補充協議談判深化經貿對接。",
-        "政府透過雙邊高標準自由貿易協商，全力為台灣加入跨太平洋夥伴全面進步協定累積實質籌碼。"
+        "全面禁止廚餘養豬新制於元旦正式上路，環境部跨部會攜手農業部與地方政府展開高風險養豬場聯合稽查。",
+        "稽查首日共計查獲3家違規養豬場，其中包含1家為累犯，相關單位皆已依法進行告發。"
       ],
-      "context": "全球地緣政治與貿易保護主義升溫下，台灣正加速突破區域經濟整合瓶頸。透過台日雙邊實質協議的深化，台灣除可鞏固高階半導體與關鍵零組件的民主供應鏈合作，更能爭取日方在CPTPP審查中的實質主導支持。",
+      "context": "為防範非洲豬瘟及確保國內肉品安全，政府自2027年1月1日起全面禁止使用廚餘養豬。新制上路首日，中央與地方主管機關不敢大意，針對全國高風險養豬場展開為期數天的密集聯合稽查。透過嚴格執法與源頭管控，期能徹底杜絕防疫破口，確保台灣好不容易維持的非疫區成果不受動搖。",
       "sources": [
         {
-          "refId": "TW-013",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "賴總統：台日簽署經濟架構協議 累積加入CPTPP動能",
-          "url": "https://money.udn.com/money/story/7307/9974486",
-          "publishedAt": "2027-01-01T10:01:25+08:00",
-          "verifiedAt": "2027-01-01T10:52:12+08:00"
-        },
-        {
-          "refId": "TW-016",
+          "refId": "TW-054",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "賴總統：台日簽署經濟架構協議 累積加入CPTPP動能",
-          "url": "https://www.cna.com.tw/news/aipl/202701010050.aspx",
-          "publishedAt": "2027-01-01T09:55:01+08:00",
-          "verifiedAt": "2027-01-01T10:52:13+08:00"
+          "articleTitle": "禁廚餘養豬新制首日 聯合稽查揪3家違規",
+          "url": "https://www.cna.com.tw/news/ahel/202701010218.aspx",
+          "publishedAt": "2027-01-01T21:43:18+08:00",
+          "verifiedAt": "2027-01-02T10:44:55+08:00"
         }
       ],
-      "distinctOutletCount": 2,
-      "latestPublishedAt": "2027-01-01T10:01:25+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2027-01-01T21:43:18+08:00"
     }
   ],
   "world": [
@@ -178,206 +142,170 @@
       "rank": 1,
       "region": "world",
       "category": "國際",
-      "title": "美調高加國汽車關稅至35%引反彈　加總理卡尼批違約揚言反制",
+      "title": "美以聯手再度對伊朗發動大規模空襲 戰事恐持續數天",
       "summaryBullets": [
-        "白宮宣布自元旦起將進口加拿大汽車及零組件關稅自25%大幅拉高至35%，全面加劇北美貿易爭端。",
-        "加拿大總理卡尼批評此項單邊懲罰措施毫無正當理由且違反美墨加協定，揚言啟動對等報復行動。"
+        "美國與以色列於新年首日再度聯手對伊朗多處目標發動大規模空襲與飛彈攻擊，德黑蘭等地傳出劇烈爆炸聲。",
+        "美軍中央司令部證實正對伊斯蘭革命衛隊展開作戰， CNN報導指出軍事行動預計將持續數天，引發全球高度關注。"
       ],
-      "context": "美加汽車供應鏈高度一體化，川普再次祭出關稅重拳，直接衝擊北美第二大汽車製造生態系。此舉不僅將使兩國整車組裝與零部件成本激增，更象徵美墨加貿易協定（USMCA）的合作基石面臨嚴重撕裂風險。",
+      "context": "在荷莫茲海峽與核子計畫談判陷入長期僵局後，美以同盟再度對伊朗採取重大軍事行動。此次跨年之際的空襲讓中東緊張局勢急遽升溫，伊朗官方已揚言讓美以承擔嚴重後果。國際社會擔憂此波衝突若持續擴大，恐進一步衝擊全球能源供應鏈與地緣政治穩定，為新年度的全球經濟增添強烈的不確定性。",
       "sources": [
         {
-          "refId": "GL-006",
+          "refId": "GL-002",
+          "outletKey": "nhk",
+          "outletName": "NHK",
+          "articleTitle": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+          "publishedAt": "2027-01-02T10:34:00+08:00",
+          "verifiedAt": "2027-01-02T10:44:49+08:00"
+        },
+        {
+          "refId": "GL-005",
           "outletKey": "cna",
           "outletName": "中央社",
-          "articleTitle": "加總理批美提高汽車關稅「毫無正當理由」 揚言反制",
-          "url": "https://www.cna.com.tw/news/aopl/202701010043.aspx",
-          "publishedAt": "2027-01-01T09:30:46+08:00",
-          "verifiedAt": "2027-01-01T10:52:13+08:00"
-        },
-        {
-          "refId": "GL-015",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-          "publishedAt": "2027-01-01T07:49:15+08:00",
-          "verifiedAt": "2027-01-01T10:52:13+08:00"
-        },
-        {
-          "refId": "GL-018",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "publishedAt": "2027-01-01T07:20:27+08:00",
-          "verifiedAt": "2027-01-01T10:52:14+08:00"
+          "articleTitle": "CNN：美首對伊朗投炸彈之母 估軍事行動持續數天",
+          "url": "https://www.cna.com.tw/news/aopl/202701020034.aspx",
+          "publishedAt": "2027-01-02T09:51:08+08:00",
+          "verifiedAt": "2027-01-02T10:44:50+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2027-01-01T09:30:46+08:00"
+      "distinctOutletCount": 2,
+      "latestPublishedAt": "2027-01-02T10:34:00+08:00"
     },
     {
       "id": "world-2",
       "rank": 2,
       "region": "world",
-      "category": "產業",
-      "title": "川普簽署法案禁止中國汽車在美銷售　封鎖期限至少持續至2042年",
+      "category": "政策",
+      "title": "美簽署法案禁中俄等國車輛技術 川普調高加拿大關稅",
       "summaryBullets": [
-        "美國總統川普正式簽署重大法案，原則上全面禁止中國品牌汽車在美國本土生產與銷售。",
-        "法案禁令期限長達十餘年，華府以國家資通訊安全及保護本土車廠製造就業為由建立長期防火牆。"
+        "美國總統川普簽署《2026年聯網汽車安全法》，禁止進口、製造與銷售來自中國、俄羅斯等國的電動車相關技術達15年。",
+        "同時，美方宣布將加拿大進口汽車與零件的關稅稅率由25%調高至35%，再度掀起北美貿易戰端。"
       ],
-      "context": "中國平價電動車在全球市場攻城掠地之際，美國採取數十年來最嚴厲的產業阻絕法規。這項長期禁令徹底阻斷中國車企進入全球利潤最豐厚的北美市場，亦將促使全球汽車零組件供應鏈與車載軟體體系進一步走向陣營分化。",
+      "context": "美國在貿易與科技領域持續採取強硬保護主義措施。最新生效的網聯汽車安全法案明顯針對中俄等主要競爭國，企圖在關鍵車載科技與供應鏈上築起防線。另一方面，川普政府無預警調高加拿大汽車及零組件關稅，已引發加拿大官方與業界的高度擔憂，恐對高度整合的北美汽車產業供應鏈造成嚴重衝擊與成本壓力。",
       "sources": [
         {
-          "refId": "GL-059",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-          "publishedAt": "2026-12-31T18:27:05+08:00",
-          "verifiedAt": "2027-01-01T10:52:16+08:00"
-        },
-        {
-          "refId": "GL-063",
+          "refId": "GL-039",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "トランプ大統領 中国車などの販売を禁止する法案に署名",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
-          "publishedAt": "2026-12-31T17:24:32+08:00",
-          "verifiedAt": "2027-01-01T10:52:18+08:00"
+          "articleTitle": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+          "publishedAt": "2027-01-01T19:17:38+08:00",
+          "verifiedAt": "2027-01-02T10:44:55+08:00"
         },
         {
-          "refId": "GL-069",
+          "refId": "GL-056",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Trump signs legislation to ban Chinese cars from US market",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-          "publishedAt": "2026-12-31T15:20:23+08:00",
-          "verifiedAt": "2027-01-01T10:52:17+08:00"
+          "articleTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "publishedAt": "2027-01-01T12:10:27+08:00",
+          "verifiedAt": "2027-01-02T10:44:56+08:00"
+        },
+        {
+          "refId": "GL-062",
+          "outletKey": "guardian",
+          "outletName": "The Guardian",
+          "articleTitle": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "publishedAt": "2027-01-01T07:20:27+08:00",
+          "verifiedAt": "2027-01-02T10:44:56+08:00"
+        },
+        {
+          "refId": "GL-065",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "A Pennsylvania butcher shop gets creative to deal with high costs",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs",
+          "publishedAt": "2027-01-01T05:22:56+08:00",
+          "verifiedAt": "2027-01-02T10:44:56+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2026-12-31T18:27:05+08:00"
+      "distinctOutletCount": 4,
+      "latestPublishedAt": "2027-01-01T19:17:38+08:00"
     },
     {
       "id": "world-3",
       "rank": 3,
       "region": "world",
-      "category": "能源",
-      "title": "美伊開戰陰影推升國際油價急漲　全年漲逾40%創2021年來新高",
+      "category": "社會",
+      "title": "極端氣候重創美加西岸 洛杉磯百年來首次延期花車遊行",
       "summaryBullets": [
-        "川普國安團隊研議重啟對伊朗的大規模軍事打擊，引發德黑蘭強硬警告已做好備戰反擊部署。",
-        "中東戰雲密布加上葉門叛軍襲擊沙國，布蘭特原油年漲幅突破40%，創下2021年以來最大紀錄。"
+        "強烈冬季風暴侵襲美國洛杉磯，挾帶暴雨與龍捲風威脅，導致跨年晚會被迫取消。",
+        "擁有百餘年歷史的傳統「元旦玫瑰花車遊行」更因此宣佈延期，創下活動史上首例因天候因素改期的紀錄。"
       ],
-      "context": "中東地緣政治再度陷入全面動盪，原油運輸喉管荷姆茲海峽的潛在封鎖威脅讓能源市場極度不安。油價高企不僅加深歐美通膨反彈風險，也讓原本預期降息的全球主要央行陷入更嚴重的利率決策兩難。",
+      "context": "極端氣候在2027年之初便展現強大威力。美國西岸遭到罕見的劇烈冬季風暴正面襲擊，多處傳出淹水與災情，迫使地方政府進行疏散。歷史悠久的洛杉磯玫瑰花車遊行因安全考量被迫破例延期，凸顯全球氣候變遷加劇下，大型公共活動面臨的氣象風險與應變挑戰正逐年攀升。",
       "sources": [
         {
-          "refId": "TW-045",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "美伊戰爭推升油價 全年漲幅逾40%創2021年以來最大",
-          "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
-          "publishedAt": "2027-01-01T05:34:45+08:00",
-          "verifiedAt": "2027-01-01T10:52:15+08:00"
-        },
-        {
-          "refId": "GL-040",
-          "outletKey": "guardian",
-          "outletName": "The Guardian",
-          "articleTitle": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-          "publishedAt": "2027-01-01T01:05:15+08:00",
-          "verifiedAt": "2027-01-01T10:52:15+08:00"
-        },
-        {
-          "refId": "GL-051",
+          "refId": "GL-022",
           "outletKey": "bbc",
           "outletName": "BBC News",
-          "articleTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-          "publishedAt": "2026-12-31T20:33:17+08:00",
-          "verifiedAt": "2027-01-01T10:52:16+08:00"
+          "articleTitle": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "publishedAt": "2027-01-02T05:48:47+08:00",
+          "verifiedAt": "2027-01-02T10:44:52+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2027-01-01T05:34:45+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2027-01-02T05:48:47+08:00"
     },
     {
       "id": "world-4",
       "rank": 4,
       "region": "world",
-      "category": "市場",
-      "title": "川普元旦起對進口精煉銅課徵15%關稅　國際銅價飆漲引發短缺疑慮",
+      "category": "社會",
+      "title": "印屬喀什米爾遭強烈暴雪襲擊 引發大規模雪崩釀65死",
       "summaryBullets": [
-        "美國宣布自2027年元旦起針對進口精煉銅加徵15%關稅，並預告2028年進一步提升至30%。",
-        "關稅政策引發大量精煉銅流向美國境內囤積，直接導致全球銅價大漲並加劇亞洲等市場短缺。"
+        "印度喀什米爾地區因連續暴雪引發大規模雪崩，遠端村莊與多處道路遭到慘重掩埋。",
+        "目前已知至少造成65人不幸罹難，並有多人失蹤，惡劣天候嚴重阻礙直升機與救援部隊進入災區。"
       ],
-      "context": "銅為電網更新、資料中心建設與電動車的關鍵工業金屬。美國單邊關稅重構了全球大宗商品流向，導致美國境內與海外市場出現巨大價差，推升下游製造業成本之餘，也衝擊了全球能源轉型的基建推進速度。",
+      "context": "南亞地區在新年伊始傳出重大自然災害。喀什米爾山區因暴雪導致雪崩災情擴大，甚至有完整村莊遭冰雪吞噬。由於通訊中斷且聯外道路柔腸寸斷，搜救行動面臨極大考驗，當地民眾與家屬對救援進度感到焦急。印度總理莫迪已公開表達哀悼，並指示全力調度資源協助災後搶通與失聯人員搜救。",
       "sources": [
         {
-          "refId": "TW-055",
-          "outletKey": "udn-money",
-          "outletName": "經濟日報",
-          "articleTitle": "線纜台系鏈 擁抱利多",
-          "url": "https://money.udn.com/money/story/5612/9974043",
-          "publishedAt": "2027-01-01T03:03:50+08:00",
-          "verifiedAt": "2027-01-01T10:52:15+08:00"
+          "refId": "GL-018",
+          "outletKey": "npr",
+          "outletName": "NPR",
+          "articleTitle": "Avalanches kill dozens in the Indian Himalayas",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+          "publishedAt": "2027-01-02T07:13:48+08:00",
+          "verifiedAt": "2027-01-02T10:44:52+08:00"
         },
         {
-          "refId": "GL-009",
-          "outletKey": "cna",
-          "outletName": "中央社",
-          "articleTitle": "川普對進口精煉銅課徵15%關稅 全球銅價飆漲供應恐更吃緊",
-          "url": "https://www.cna.com.tw/news/aopl/202701010025.aspx",
-          "publishedAt": "2027-01-01T08:16:07+08:00",
-          "verifiedAt": "2027-01-01T10:52:14+08:00"
+          "refId": "GL-028",
+          "outletKey": "bbc",
+          "outletName": "BBC News",
+          "articleTitle": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "publishedAt": "2027-01-02T01:37:50+08:00",
+          "verifiedAt": "2027-01-02T10:44:53+08:00"
         }
       ],
       "distinctOutletCount": 2,
-      "latestPublishedAt": "2027-01-01T08:16:07+08:00"
+      "latestPublishedAt": "2027-01-02T07:13:48+08:00"
     },
     {
       "id": "world-5",
       "rank": 5,
       "region": "world",
-      "category": "國際",
-      "title": "俄烏啟動新年48小時暫時停戰　持續互控違規但落實新一輪換俘",
+      "category": "政策",
+      "title": "歐盟全面禁止進口俄羅斯LNG 持續加大對俄經濟施壓",
       "summaryBullets": [
-        "俄烏兩軍在跨年期間進入為期兩日的臨時停火，雖然雙方零星互控違規，但大規模飛彈襲擊已暫歇。",
-        "兩國在停火架構下順利完成新一波戰俘交換，後續東正教聖誕節是否能維持停火協議成為關鍵指標。"
+        "為了持續對俄羅斯持續一年的軍事侵略施加經濟壓力，歐盟正式於1月1日起全面禁止俄羅斯產液化天然氣進口。",
+        "此舉象徵歐洲在能源自主與脫離對俄供應依賴的道路上邁出關鍵一步，但也考驗冬季能源市場的穩定度。"
       ],
-      "context": "這場即將邁入第五年的軍事衝突在冬季迎來短暫喘息。儘管雙方在戰略底線上依然毫無妥協空間，但在國際斡旋下的節日停火與實質換俘，仍是外界觀察兩國前線實際控制力與未來潛在談判彈性的重要窗口。",
+      "context": "面對俄烏戰事持續延燒，歐洲聯盟選擇在新年第一天祭出更嚴厲的能源制裁手段，全面封殺俄羅斯產的液化天然氣（LNG）。這項禁令是歐洲長期能源轉型與去俄化政策的重要里程碑。儘管此舉有助於進一步斬斷俄國經濟命脈，但在冬季用氣高峰期，歐洲各國仍需密切關注區域內能源價格波動與替代供應來源的調度能力。",
       "sources": [
         {
-          "refId": "GL-025",
+          "refId": "GL-060",
           "outletKey": "nhk",
           "outletName": "NHK",
-          "articleTitle": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99829",
-          "publishedAt": "2027-01-01T04:34:00+08:00",
-          "verifiedAt": "2027-01-01T10:52:15+08:00"
-        },
-        {
-          "refId": "GL-029",
-          "outletKey": "bbc",
-          "outletName": "BBC News",
-          "articleTitle": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "publishedAt": "2027-01-01T04:15:31+08:00",
-          "verifiedAt": "2027-01-01T10:52:14+08:00"
-        },
-        {
-          "refId": "GL-062",
-          "outletKey": "npr",
-          "outletName": "NPR",
-          "articleTitle": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "publishedAt": "2026-12-31T17:56:52+08:00",
-          "verifiedAt": "2027-01-01T10:52:17+08:00"
+          "articleTitle": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+          "publishedAt": "2027-01-01T08:10:16+08:00",
+          "verifiedAt": "2027-01-02T10:44:56+08:00"
         }
       ],
-      "distinctOutletCount": 3,
-      "latestPublishedAt": "2027-01-01T04:34:00+08:00"
+      "distinctOutletCount": 1,
+      "latestPublishedAt": "2027-01-01T08:10:16+08:00"
     }
   ]
 }
